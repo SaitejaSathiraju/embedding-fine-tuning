@@ -1,0 +1,1056 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter III: General Exceptions (Sections 14-44)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 14",
+            "anchor": "A soldier fires on a crowd on lawful orders. Is he guilty of any offence?",
+            "positive": "Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be, bound by law to do it.",
+            "negative": "Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact in good faith believes himself to be justified by law, in doing it."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "A police officer arrests the wrong person mistaking them for a named accused. Is the mistake of fact a valid exception?",
+            "positive": "An officer of a Court, ordered to arrest Y, and after due enquiry believing Z to be Y, arrests Z — this is an act done by a person who by reason of a mistake of fact (not mistake of law) in good faith believes himself bound by law, and is therefore no offence.",
+            "negative": "Nothing is an offence which is done in pursuance of, or which is warranted by, the judgment or order of a Court, even if the Court may have had no jurisdiction, provided the person acts in good faith."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "What is the distinction between a mistake of fact and a mistake of law under Section 14?",
+            "positive": "Section 14 only protects acts done under a mistake of fact, not a mistake of law. A person must genuinely believe, based on a factual misapprehension, that they are bound by law to do the act.",
+            "negative": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable as if he had the same knowledge as when sober."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "Essential ingredients: what must a defendant prove to claim the Section 14 exception?",
+            "positive": "To claim the Section 14 exception, the person must show either that they were actually bound by law to do the act, or that by reason of a mistake of fact (and not a mistake of law) they in good faith believed themselves bound by law to do it.",
+            "negative": "Nothing is an offence by reason that it causes, or that it is intended to cause, or that it is known to be likely to cause, any harm, if that harm is so slight that no person of ordinary sense and temper would complain of such harm."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "Section 14 vs Section 17 — how does 'bound by law' differ from 'justified by law'?",
+            "positive": "Section 14 protects a person who is, or in good faith and by mistake of fact believes himself to be, bound by law to do an act — such as a soldier under orders or a court officer executing a warrant.",
+            "negative": "Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith, believes himself to be justified by law, in doing it — for example, a private person apprehending a person they believe in good faith to be a murderer."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "If a soldier honestly but mistakenly believes an order is lawful and fires on a crowd, does Section 14 cover him even if the order was actually unlawful?",
+            "positive": "A, a soldier, fires on a mob by the order of his superior officer, in conformity with the commands of the law. A has committed no offence — the exception covers a person bound by law, or who by mistake of fact (not law) in good faith believes himself bound by law to do the act.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "criminal law mistake of fact exception bound by law illustration officer arrest wrong person",
+            "positive": "A, an officer of a Court, being ordered by that Court to arrest Y, and, after due enquiry, believing Z to be Y, arrests Z. A has committed no offence — this illustrates the mistake-of-fact protection under Section 14 for persons bound by law.",
+            "negative": "A enters by night a house which he is legally entitled to enter. Z, in good faith, taking A for a house-breaker, attacks A. Here Z, by attacking A under this misconception, commits no offence, but A has the same right of private defence against Z which he would have if Z were not acting under that misconception."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "Does Section 14 require that the act actually be lawful, or only that the person believed it was required of them?",
+            "positive": "Section 14 applies to a person who is bound by law to do an act, OR who by reason of a mistake of fact (not a mistake of law) in good faith believes himself to be bound by law to do it — so an honest factual mistake suffices even if no actual legal duty existed.",
+            "negative": "Where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "A revenue official seizes goods believing in good faith, due to a factual error, that the law required him to do so. Which BNS provision could shield him, and how is it different from the judicial-order protection?",
+            "positive": "Section 14 shields a person bound, or by mistake of fact believing himself bound, by law to do an act — this applies to officials acting under a genuine factual misapprehension about their legal duty, distinct from the protection given to those acting under an actual court order.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction."
+        },
+        {
+            "target_section_id": "Section 14",
+            "anchor": "Title and heading of the BNS section dealing with acts done by a person bound by law or under mistaken belief of being so bound",
+            "positive": "Section 14, titled 'Act done by a person bound, or by mistake of fact believing himself bound, by law', provides that nothing is an offence which is done by a person who is, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be, bound by law to do it.",
+            "negative": "Section 17, titled 'Act done by a person justified, or by mistake of fact believing himself justified, by law', provides that nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith, believes himself to be justified by law, in doing it."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "Can a judge be prosecuted for an order passed in judicial proceedings that turns out to be wrong?",
+            "positive": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by, the judgment or order of a Court is an offence, notwithstanding the Court may have had no jurisdiction."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "What protection does Section 15 offer to judges?",
+            "positive": "A judge acting judicially is protected from criminal liability for any act done in exercise of any power — real or in good faith believed to be given by law. The judicial immunity applies to judicial acts, not administrative ones.",
+            "negative": "Nothing is an offence which is done by a person who is bound by law to do it, or who by reason of a mistake of fact believes himself to be bound."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "A magistrate, believing in good faith that he has the power to do so, orders the seizure of property in a pending case, but it later emerges he lacked that power. Is he liable?",
+            "positive": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law — so an honest belief in the existence of the power suffices even if the power did not in fact exist.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "essential ingredients of the judicial act exception under Section 15 of the BNS",
+            "positive": "Section 15 requires: (1) the actor must be a Judge; (2) he must be acting judicially (in the discharge of judicial functions); and (3) the power exercised must either actually be given to him by law, or he must in good faith believe it to be so given.",
+            "negative": "Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be, bound by law to do it."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "Does Section 15 protect a judge for administrative decisions, such as staff recruitment, made while holding judicial office?",
+            "positive": "Section 15 protects acts done by a Judge 'when acting judicially' — that is, in the exercise of judicial power that is, or is believed in good faith to be, given to him by law; it does not extend generally to non-judicial or purely administrative acts of the person holding judicial office.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "Section 15 vs Section 16 — does the immunity attach to the judge personally or to those who carry out the court's order?",
+            "positive": "Section 15 grants immunity to a Judge for acts done when acting judicially in exercise of a power that is, or in good faith is believed to be, given to him by law.",
+            "negative": "Section 16 grants immunity to a person who acts in pursuance of, or as warranted by, the judgment or order of a Court while that judgment or order remains in force, even if the Court had no jurisdiction, provided that person in good faith believes the Court had such jurisdiction."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "judicial immunity good faith exercise of power given by law BNS provision text",
+            "positive": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "Distinguish the protection given to a Judge under Section 15 from the protection given to a person bound by law under Section 14",
+            "positive": "Section 15 is a specialised exception applying only to a Judge acting judicially, premised on actual or good-faith belief in possessing the relevant judicial power.",
+            "negative": "Section 14 applies more broadly to any person who is, or who by mistake of fact (not law) in good faith believes himself to be, bound by law to do an act — e.g., a soldier acting on orders or a court officer executing an arrest warrant."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "If a judge wrongly believes a statute confers a sentencing power on him and passes a sentence accordingly, is the order itself void, and is the judge personally liable for an offence?",
+            "positive": "Section 15 addresses the Judge's personal criminal liability: nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law — so a good-faith belief in the existence of the power shields the Judge.",
+            "negative": "Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith, believes himself to be justified by law, in doing it."
+        },
+        {
+            "target_section_id": "Section 15",
+            "anchor": "layperson scenario: a person feels a judge's ruling against them was wrong and wants to file a criminal complaint against the judge personally for passing that order",
+            "positive": "Under Section 15, nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law — meaning a judge cannot be criminally prosecuted merely for a judicial order passed in good faith exercise of believed judicial power.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "A court officer acts on an order of a court that later turns out to lack jurisdiction. Can the officer be convicted?",
+            "positive": "Nothing which is done in pursuance of, or warranted by, the judgment or order of a Court is an offence — even if the Court had no jurisdiction — provided the person doing the act in good faith believes the Court had such jurisdiction.",
+            "negative": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "essential ingredients to claim protection under Section 16 for acting pursuant to a court order",
+            "positive": "Section 16 requires: (1) the act must be done in pursuance of, or warranted by, the judgment or order of a Court; (2) the judgment or order must remain in force at the time of the act; and (3) the person must in good faith believe that the Court had jurisdiction to pass it, even if it actually had none.",
+            "negative": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "A bailiff executes a decree to evict a tenant, acting in good faith, but the decree is later set aside for want of jurisdiction. Was the eviction an offence at the time it was carried out?",
+            "positive": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction.",
+            "negative": "Nothing which is done in pursuance of, or which is warranted by, the judgment or order of a Court, even if the Court may have had no jurisdiction, provided the person acts in good faith."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "Section 16 vs Section 14 — protection for executing a court order versus protection for a person bound by law generally",
+            "positive": "Section 16 protects acts done in pursuance of, or warranted by, the judgment or order of a Court while that judgment or order remains in force, even if the Court lacked jurisdiction, provided the actor in good faith believed the Court had jurisdiction.",
+            "negative": "Section 14 protects a person who is, or who by mistake of fact (not law) in good faith believes himself to be, bound by law to do an act — a broader category not limited to acting under a court's judgment or order."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "If the judgment or order of the Court has already been set aside or has lapsed, does Section 16 still protect a person who acts on it?",
+            "positive": "The Section 16 exception applies only 'if done whilst such judgment or order remains in force' — protection is conditioned on the order being operative at the time of the act, in addition to the person's good faith belief in the Court's jurisdiction.",
+            "negative": "Nothing is an offence which is done in the exercise of the right of private defence."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "court order lacking jurisdiction good faith belief judgment remains in force no offence text of provision",
+            "positive": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction.",
+            "negative": "Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith, believes himself to be justified by law, in doing it."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "A jail warden detains a prisoner under a remand order passed by a court that, unbeknownst to anyone, had no territorial jurisdiction over the case. Is the warden's act an offence?",
+            "positive": "Nothing which is done in pursuance of, or which is warranted by the judgment or order of, a Court; if done whilst such judgment or order remains in force, is an offence, notwithstanding the Court may have had no jurisdiction to pass such judgment or order, provided the person doing the act in good faith believes that the Court had such jurisdiction.",
+            "negative": "Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact and not by reason of a mistake of law in good faith believes himself to be, bound by law to do it."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "Does Section 16 require the executing person to believe the order is legally correct on its merits, or only that the Court had jurisdiction to pass it?",
+            "positive": "Section 16's good-faith requirement is specifically about the Court's jurisdiction to pass the judgment or order — the person must in good faith believe the Court had such jurisdiction, not that the order is substantively correct.",
+            "negative": "Nothing is an offence which is done by a Judge when acting judicially in the exercise of any power which is, or which in good faith he believes to be, given to him by law."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "What is the heading and core text of the BNS provision that shields persons acting pursuant to a judgment or order of a Court of doubtful jurisdiction?",
+            "positive": "Section 16, 'Act done pursuant to judgment or order of Court', provides that nothing done in pursuance of, or warranted by, the judgment or order of a Court, while it remains in force, is an offence notwithstanding the Court's lack of jurisdiction, provided the person acted in good-faith belief that the Court had jurisdiction.",
+            "negative": "Section 17, 'Act done by a person justified, or by mistake of fact believing himself justified, by law', provides that nothing is an offence which is done by any person who is justified by law, or who by mistake of fact in good faith believes himself to be justified by law, in doing it."
+        },
+        {
+            "target_section_id": "Section 16",
+            "anchor": "layperson scenario: a sub-inspector seizes a vehicle as directed by a magistrate's written order, but the order is later found invalid for lack of jurisdiction — is the sub-inspector guilty of wrongful seizure?",
+            "positive": "Under Section 16, nothing done in pursuance of, or warranted by, the judgment or order of a Court while that order remains in force is an offence, even if the Court had no jurisdiction to pass it, provided the person acted in good faith believing the Court had such jurisdiction.",
+            "negative": "Nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "A woodcutter's axe-head flies off and kills a bystander. Is the woodcutter criminally liable?",
+            "positive": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution.",
+            "negative": "Nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if done without criminal intention for the purpose of preventing other harm."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "What four conditions must coexist for the 'accident' exception to apply?",
+            "positive": "The act must be: (1) by accident or misfortune; (2) without criminal intention or knowledge; (3) in doing a lawful act in a lawful manner by lawful means; and (4) with proper care and caution.",
+            "negative": "Nothing is an offence which is done by a person who, at the time, by reason of unsoundness of mind, is incapable of knowing the nature of the act or that it is wrong."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "While properly using a power saw with all safety precautions, a sudden equipment malfunction causes injury to a co-worker. Does Section 18 cover the operator?",
+            "positive": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution.",
+            "negative": "Nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if it be done without any criminal intention to cause harm, and in good faith for the purpose of preventing or avoiding other harm to person or property."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "Section 18 accident exception text and illustration regarding a hatchet head flying off",
+            "positive": "A is at work with a hatchet; the head flies off and kills a man who is standing by. Here, if there was no want of proper caution on the part of A, his act is excusable and not an offence — this illustrates the accident exception under Section 18, which requires the act be lawful, done lawfully, with proper care and caution, and without criminal intention or knowledge.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "If a person was careless or negligent while performing an otherwise lawful act and it results in harm, can they still claim the Section 18 accident defence?",
+            "positive": "Section 18 requires that the lawful act be done 'with proper care and caution' — an act done by accident but with a want of proper caution falls outside the protection, as the illustration of the hatchet makes clear ('if there was no want of proper caution on the part of A, his act is excusable').",
+            "negative": "Nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "Section 18 vs Section 19 — accidental harm during a lawful act versus harm knowingly risked to prevent greater harm",
+            "positive": "Section 18 excuses harm that is genuinely accidental or by misfortune, occurring without any criminal intention or knowledge, while doing a lawful act in a lawful manner by lawful means with proper care and caution.",
+            "negative": "Section 19 excuses harm done with the knowledge that it is likely to cause harm, where there is no criminal intention to cause that harm and the act is done in good faith to prevent or avoid other harm to person or property — i.e., a deliberate but justified risk, not an unforeseen accident."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "What does it mean for an act to be 'lawful' for purposes of the Section 18 accident exception — does an unlicensed activity disqualify the actor even if the harm was accidental?",
+            "positive": "Section 18 protects only acts that are themselves lawful, done in a lawful manner, by lawful means, and with proper care and caution — accident or misfortune occurring during an unlawful activity would fall outside this exception.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "essential elements that distinguish 'accident' under Section 18 from an act done with knowledge of likely harm",
+            "positive": "Under Section 18, the key element is the absence of 'any criminal intention or knowledge' — the harm must arise by accident or misfortune, unforeseen, while doing a lawful act lawfully and with proper care.",
+            "negative": "Nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if it be done without any criminal intention to cause harm, and in good faith for the purpose of preventing or avoiding other harm to person or property."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "A licensed pest-control technician spraying chemicals correctly and with all precautions accidentally causes a fatal allergic reaction in a bystander whose condition was unknown. What exception might apply?",
+            "positive": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution — this is the Section 18 accident exception.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent."
+        },
+        {
+            "target_section_id": "Section 18",
+            "anchor": "What is the heading and full text of the BNS provision dealing with accident in doing a lawful act?",
+            "positive": "Section 18, 'Accident in doing a lawful act', provides: nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution.",
+            "negative": "Section 33, 'Act causing slight harm', provides: nothing is an offence by reason that it causes, or that it is intended to cause, or that it is known to be likely to cause, any harm, if that harm is so slight that no person of ordinary sense and temper would complain of such harm."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "A captain changes course to avoid hitting a crowded boat and strikes a smaller one. Is the captain guilty?",
+            "positive": "Nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if done without criminal intention to cause harm, and in good faith for the purpose of preventing or avoiding other harm to person or property.",
+            "negative": "Nothing is an offence which is done by accident or misfortune and without criminal intention or knowledge in doing a lawful act in a lawful manner by lawful means and with proper care."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "During a fire, a person demolishes a neighbour's wall to create a firebreak and prevent the fire from spreading to occupied homes. Is this an offence?",
+            "positive": "A, in a great fire, pulls down houses in order to prevent the conflagration from spreading. He does this with the intention in good faith of saving human life or property. Here, if it be found that the harm to be prevented was of such a nature and so imminent as to excuse A's act, A is not guilty of the offence — this falls under Section 19.",
+            "negative": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "essential ingredients of the 'prevention of other harm' exception under Section 19",
+            "positive": "Section 19 requires: (1) the act is done with knowledge that it is likely to cause harm; (2) there is no criminal intention to cause that harm; and (3) the act is done in good faith for the purpose of preventing or avoiding other harm to person or property. Whether the harm prevented was of such a nature and so imminent as to justify the risk is a question of fact.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "Is it relevant under Section 19 whether the harm actually prevented was proportionate to the harm caused, or only whether the actor believed it was?",
+            "positive": "The Explanation to Section 19 states it is a question of fact whether the harm to be prevented or avoided was of such a nature and so imminent as to justify or excuse the risk of doing the act with the knowledge that it was likely to cause harm — so an objective proportionality assessment is required, not merely the actor's belief.",
+            "negative": "Nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "Section 19 vs Section 18 — knowingly risking harm to avert a disaster compared with a genuinely unforeseen accident during a lawful act",
+            "positive": "Section 19 applies where the actor knows the act is likely to cause harm but does it without criminal intention and in good faith to prevent or avoid other harm to person or property — the harm is foreseen but accepted as a lesser evil.",
+            "negative": "Section 18 applies where the harm is not foreseen at all — it occurs by accident or misfortune during a lawful act done in a lawful manner, by lawful means, with proper care and caption, without criminal intention or knowledge."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "ship captain alters course knowing it may run down a smaller boat in order to avoid a larger collision — BNS provision and illustration",
+            "positive": "A, the captain of a vessel, suddenly and without any fault or negligence on his part, finds himself in such a position that he must inevitably run down a boat B with twenty or thirty passengers, unless he changes course and incurs risk of running down a boat C with only two passengers. If A alters course without intention to run down boat C, and in good faith to avoid the danger to boat B's passengers, he is not guilty of an offence, provided the danger he sought to avoid was such as to excuse the risk — this illustrates Section 19.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "Does Section 19 apply if the actor intended to cause the harm, rather than merely knowing it was a likely side-effect of preventing a greater harm?",
+            "positive": "Section 19 applies only where the act is done 'without any criminal intention to cause harm' — it covers acts done with knowledge that harm is likely, not acts done with the intention of causing that harm, even if done to prevent a greater harm.",
+            "negative": "Nothing is an offence which is done in the exercise of the right of private defence."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "What is the full heading and operative text of the BNS section addressing acts likely to cause harm but done without criminal intent to prevent other harm?",
+            "positive": "Section 19, 'Act likely to cause harm, but done without criminal intent, and to prevent other harm', provides: nothing is an offence merely by reason of its being done with the knowledge that it is likely to cause harm, if it be done without any criminal intention to cause harm, and in good faith for the purpose of preventing or avoiding other harm to person or property.",
+            "negative": "Section 18, 'Accident in doing a lawful act', provides: nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "A doctor administers an emergency dose of a medication knowing it carries a risk of a dangerous side effect, in order to save the patient from a more serious immediate threat. Could Section 19 apply even without the patient's specific consent for that risk?",
+            "positive": "Section 19 excuses an act done with knowledge that it is likely to cause harm, provided there is no criminal intention to cause that harm and it is done in good faith for the purpose of preventing or avoiding other harm to person or property — consent of the person is not a stated requirement of this exception.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 19",
+            "anchor": "Under Section 19, who bears the burden of showing that the harm prevented was sufficiently serious and imminent to justify the risk taken?",
+            "positive": "The Explanation to Section 19 frames this as a question of fact: whether the harm to be prevented or avoided was of such a nature and so imminent as to justify or excuse the risk of doing the act with knowledge that it was likely to cause harm.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "Can a child of six years be held criminally liable under the BNS?",
+            "positive": "No. Nothing is an offence which is done by a child under seven years of age.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "essential ingredients of the doli incapax rule for children under seven under the BNS",
+            "positive": "Section 20 lays down an absolute, age-based exemption: nothing is an offence which is done by a child under seven years of age. No inquiry into maturity, intention, or understanding is required — age alone is conclusive.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "Section 20 vs Section 21 — is the immunity for a six-year-old conditional on proof of immaturity, unlike the immunity for a child aged seven to twelve?",
+            "positive": "Section 20 provides an absolute exemption for a child under seven years of age — no further proof of maturity or understanding is needed.",
+            "negative": "Section 21 provides only a conditional exemption for a child above seven and under twelve, which applies only if that child has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "If a five-year-old child causes the death of another child while playing with a knife, can criminal proceedings be initiated against the five-year-old?",
+            "positive": "No. Nothing is an offence which is done by a child under seven years of age — Section 20 provides an absolute bar to criminal liability for children below this age.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "child under seven years of age no offence absolute exemption text of BNS provision",
+            "positive": "Nothing is an offence which is done by a child under seven years of age.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "How is the age threshold of seven years calculated — does a child who turns seven on the date of the act fall within or outside the Section 20 exemption?",
+            "positive": "Section 20 exempts a child 'under seven years of age' from criminal liability entirely — the exemption applies strictly to children below the age of seven at the time of the act.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "What is the heading and operative text of the BNS provision exempting young children from criminal liability?",
+            "positive": "Section 20, 'Act of a child under seven years of age', provides: nothing is an offence which is done by a child under seven years of age.",
+            "negative": "Section 22, 'Act of a person of unsound mind', provides: nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "Does Section 20 apply to civil liability of the child's parents or guardians for damage caused by the child, or only to the child's own criminal liability?",
+            "positive": "Section 20 is a general exception within the Sanhita providing that nothing is an offence which is done by a child under seven years of age — it operates to negate the criminality of the act itself as done by that child, addressing criminal liability.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "A six-year-old sets fire to a neighbour's shed out of curiosity, causing significant property damage. Can the child or anyone else be prosecuted for this act under the BNS as the child's act?",
+            "positive": "Nothing is an offence which is done by a child under seven years of age — under Section 20, the act of the six-year-old cannot constitute an offence regardless of the consequences caused.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 20",
+            "anchor": "comparison: complete childhood immunity vs partial immunity dependent on maturity assessment within Chapter III general exceptions",
+            "positive": "Section 20 establishes a bright-line, age-based, complete immunity for children below seven years, requiring no factual inquiry into the individual child's capacity.",
+            "negative": "Section 21 establishes a fact-dependent, conditional immunity for children between seven and twelve, requiring the court to assess whether that particular child had attained sufficient maturity of understanding to judge the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "A ten-year-old child commits an act that would otherwise be an offence. What is the legal position?",
+            "positive": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "What determines whether the exception for a child aged 7-12 applies?",
+            "positive": "The test is subjective maturity: whether the child had attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that particular occasion.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "A nine-year-old, after careful planning, steals money from a relative's purse and hides it, showing clear awareness that this was wrong. Does Section 21 exempt this child?",
+            "positive": "Section 21 exempts a child above seven and under twelve years of age only if he 'has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion' — evidence of planning and awareness of wrongdoing would tend to show the child had attained such maturity, defeating the exemption.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "essential ingredients of the immature understanding exception for children aged seven to twelve",
+            "positive": "Section 21 requires: (1) the child is above seven years and under twelve years of age; and (2) the child has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that particular occasion.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "Section 21 vs Section 22 — immature understanding of a child compared with unsoundness of mind of an adult",
+            "positive": "Section 21 turns on the child's age (above seven, under twelve) and lack of sufficient maturity of understanding to judge the nature and consequences of his conduct on that occasion.",
+            "negative": "Section 22 turns on unsoundness of mind at the time of the act, rendering the person incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law — irrespective of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "child above seven and under twelve years of age immature understanding nature and consequences of conduct text of provision",
+            "positive": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "Is the assessment under Section 21 a fixed rule based on the child's age alone, or does it depend on the specific occasion and the individual child's development?",
+            "positive": "Section 21's exemption is occasion-specific and individualised — it applies if the child 'has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion', requiring a factual assessment of that particular child's maturity at that particular time.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "What is the heading and full operative text of the BNS provision concerning children of immature understanding aged seven to twelve?",
+            "positive": "Section 21, 'Act of a child above seven and under twelve years of age of immature understanding', provides: nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion.",
+            "negative": "Section 20, 'Act of a child under seven years of age', provides: nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "If a person of unsound mind commits an offence against an eleven-year-old child who lacked maturity of understanding, can the eleven-year-old's family exercise private defence on the child's behalf even though the assailant's act is not technically an 'offence' due to unsoundness of mind?",
+            "positive": "Section 36 provides that when an act, which would otherwise be a certain offence, is not that offence by reason of, among other things, want of maturity of understanding (as under Section 21) or unsoundness of mind (as under Section 22), every person has the same right of private defence against that act which he would have if the act were that offence.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 21",
+            "anchor": "layperson scenario: an eight-year-old child causes serious injury to a playmate during a game and the victim's family wants to know if the child can be held criminally responsible",
+            "positive": "Under Section 21, nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion — so the eight-year-old would not be criminally liable unless it is shown the child had attained such maturity.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "A person with a severe mental disorder kills someone without knowing what they were doing. Are they guilty?",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law.",
+            "negative": "Nothing is an offence which is done by a person who is compelled to do it by threats which reasonably cause apprehension that instant death will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "What two incapacities qualify for the unsoundness of mind exception?",
+            "positive": "The person must be incapable either of: (1) knowing the nature of the act; or (2) knowing that the act is wrong or contrary to law — by reason of unsoundness of mind at the time of doing it.",
+            "negative": "Nothing is an offence which is done by a child above seven and under twelve who has not attained sufficient maturity of understanding to judge of the nature and consequences of the act."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "essential ingredients required to establish the unsoundness of mind defence under Section 22 (the M'Naghten-type test)",
+            "positive": "Section 22 requires: (1) the person was, at the time of doing the act, of unsound mind; and (2) by reason of that unsoundness, was incapable either of knowing the nature of the act, or of knowing that the act was wrong or contrary to law.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "Section 22 vs Section 23 — unsoundness of mind versus involuntary intoxication as causes of incapacity",
+            "positive": "Section 22 excuses an act done by a person who, at the time, by reason of unsoundness of mind, is incapable of knowing the nature of the act or that it is wrong or contrary to law — the cause of incapacity is mental disorder.",
+            "negative": "Section 23 excuses an act done by a person who, at the time, by reason of intoxication, is incapable of knowing the nature of the act or that it is wrong or contrary to law — but only where the intoxicant was administered without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "If a person knew that their act was physically what it appeared to be (e.g., stabbing someone) but, due to a delusional disorder, believed it was morally justified or commanded by God, does Section 22 apply?",
+            "positive": "Section 22 applies if the person, by reason of unsoundness of mind, was incapable of knowing either the nature of the act OR that he was doing what is either wrong or contrary to law — incapacity as to wrongfulness alone, even with awareness of the physical nature of the act, can satisfy the exception.",
+            "negative": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "unsoundness of mind incapable of knowing nature of act or that it is wrong or contrary to law BNS provision text",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "Is the relevant point in time for assessing 'unsoundness of mind' under Section 22 the time of trial or the time of the act?",
+            "positive": "Section 22 focuses on the person's mental state 'at the time of doing' the act — the incapacity to know the nature of the act or that it was wrong or contrary to law must exist at the time the act was committed, not merely at a later stage such as trial.",
+            "negative": "Nothing is an offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct on that occasion."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "What is the heading and operative text of the BNS provision dealing with acts of persons of unsound mind?",
+            "positive": "Section 22, 'Act of a person of unsound mind', provides: nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law.",
+            "negative": "Section 23, 'Act of a person incapable of judgment by reason of intoxication caused against his will', provides: nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the intoxicant was administered without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "Under Section 36, if a person of unsound mind attacks someone such that the attacker's act is excused under Section 22, does the victim still retain a right of private defence?",
+            "positive": "Z, a person of unsound mind, attempts to kill A; Z is guilty of no offence under Section 22. But A has the same right of private defence which he would have if Z were sane — this is the effect of Section 36 read with Section 22.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 22",
+            "anchor": "layperson scenario: a person suffering from untreated schizophrenia, during a psychotic episode, causes serious injury to a family member without any apparent awareness of what they were doing",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law — Section 22 may exempt such a person from criminal liability if these conditions are established.",
+            "negative": "Nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "A person is drugged without their knowledge and commits an act that would be an offence. What is the legal position?",
+            "positive": "Nothing is an offence which is done by a person who, at the time, is by reason of intoxication incapable of knowing the nature of the act or that it is wrong, provided the intoxicant was administered without his knowledge or against his will.",
+            "negative": "In cases where an act is not an offence unless done with particular knowledge or intent, a person who acts in a state of intoxication shall be liable as if he had the same knowledge as if not intoxicated."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "essential ingredients for the involuntary intoxication exception under Section 23",
+            "positive": "Section 23 requires: (1) the person was, at the time of the act, by reason of intoxication, incapable of knowing the nature of the act, or that he was doing what is either wrong or contrary to law; and (2) the intoxicant was administered to him without his knowledge or against his will.",
+            "negative": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "Section 23 vs Section 24 — does Section 23 ever apply to a person who voluntarily consumed alcohol at a party?",
+            "positive": "Section 23 applies only where the intoxicant 'was administered to him without his knowledge or against his will' — a person who voluntarily consumed alcohol cannot claim this exception.",
+            "negative": "Section 24 applies where an act requiring particular knowledge or intent is committed by a voluntarily intoxicated person, who shall be liable as if he had the same knowledge as he would have had if not intoxicated, unless the intoxication itself was involuntary."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "If someone secretly spikes a person's drink at a gathering and that person, while incapacitated by the unknown intoxicant, commits an act that would otherwise be a serious offence, what defence might apply?",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will — this is the Section 23 exception.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "intoxication administered without knowledge or against will incapable of knowing nature of act text of provision",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "Does the level of incapacity required under Section 23 mirror the test for unsoundness of mind under Section 22?",
+            "positive": "Section 23 uses the same incapacity formulation as Section 22 — incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law — but the cause must be intoxication administered without the person's knowledge or against his will, rather than unsoundness of mind.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "What is the heading and complete operative text of the BNS provision on intoxication caused against a person's will?",
+            "positive": "Section 23, 'Act of a person incapable of judgment by reason of intoxication caused against his will', provides: nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will.",
+            "negative": "Section 24, 'Offence requiring a particular intent or knowledge committed by one who is intoxicated', provides that in such cases a person who does the act in a state of intoxication shall be liable as if he had the same knowledge as he would have had if not intoxicated, unless the intoxicant was administered without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "A patient is given anaesthesia for surgery by a fraudulent practitioner who instead administers a different mind-altering substance without consent, and while affected the patient assaults a nurse without realizing what they were doing. Could Section 23 provide a defence?",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will — Section 23 could apply on these facts since the substance was administered without the patient's knowledge.",
+            "negative": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "comparison: how does the BNS treat incapacity from intoxication differently depending on whether the intoxication was voluntary or involuntary, across Sections 23 and 24",
+            "positive": "Section 23 provides a complete exception where involuntary intoxication causes incapacity to know the nature of the act or its wrongfulness — the person who did not choose to become intoxicated is treated like a person of unsound mind for that act.",
+            "negative": "Section 24 denies any such excuse for voluntary intoxication in offences requiring particular knowledge or intent — the voluntarily intoxicated person is fixed with the knowledge they would have had while sober."
+        },
+        {
+            "target_section_id": "Section 23",
+            "anchor": "layperson scenario: someone's drink is laced with an unknown substance at a bar without their consent, and they later cannot recall committing an act that injured another patron",
+            "positive": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will — this is the protection available under Section 23.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "A voluntarily drunk person commits an offence that requires specific intent. Can they escape liability by pleading drunkenness?",
+            "positive": "No. Where an act is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable as if he had the same knowledge as he would have had if not intoxicated — unless the intoxication was involuntary.",
+            "negative": "Nothing is an offence which is done by a person who, by reason of intoxication, is incapable of knowing the nature of the act, provided the thing which intoxicated him was administered without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "essential ingredients of the rule fixing voluntarily intoxicated offenders with sober-state knowledge under Section 24",
+            "positive": "Section 24 applies where: (1) an act is not an offence unless done with a particular knowledge or intent; and (2) the person does the act in a state of intoxication. In such a case, the person shall be liable as if he had the same knowledge as he would have had if not intoxicated, unless the intoxicant was administered without his knowledge or against his will.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "Section 24 vs Section 23 — is Section 24 actually an 'exception' that excuses conduct, or does it operate to fix liability?",
+            "positive": "Section 24 operates to impose liability: a person who commits an act in a state of voluntary intoxication, where the offence requires particular knowledge or intent, shall be dealt with as if he had the sober-state knowledge — unless the intoxication was itself involuntary.",
+            "negative": "Section 23 operates to excuse conduct entirely: nothing is an offence which is done by a person who, by reason of intoxication administered without his knowledge or against his will, is incapable of knowing the nature of the act or that it is wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "An accused who voluntarily consumed alcohol claims that, due to drunkenness, they lacked the intent required for the specific offence charged. How does Section 24 treat this claim?",
+            "positive": "Under Section 24, where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated — so voluntary intoxication does not negate the required mental element.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "offence requiring particular knowledge or intent committed by intoxicated person liable as if not intoxicated text of provision",
+            "positive": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "Does Section 24's proviso for intoxicants administered without knowledge or against the person's will create an overlap with Section 23?",
+            "positive": "Section 24's closing words — 'unless the thing which intoxicated him was administered to him without his knowledge or against his will' — mirror the condition in Section 23, meaning that where intoxication is involuntary, the person is not fixed with sober-state knowledge under Section 24 and may instead fall under the complete exception in Section 23 if sufficiently incapacitated.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "What is the heading and full text of the BNS provision concerning offences requiring particular intent or knowledge committed while intoxicated?",
+            "positive": "Section 24, 'Offence requiring a particular intent or knowledge committed by one who is intoxicated', provides: in cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will.",
+            "negative": "Section 23, 'Act of a person incapable of judgment by reason of intoxication caused against his will', provides that nothing is an offence done by a person who, by reason of intoxication administered without his knowledge or against his will, is incapable of knowing the nature of the act or that it is wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "If a voluntarily intoxicated person commits an act that would be an offence regardless of any particular knowledge or intent (a strict offence), does Section 24 have any role to play?",
+            "positive": "Section 24 is specifically framed for cases 'where an act done is not an offence unless done with a particular knowledge or intent' — its operation is to fix the intoxicated person with sober-state knowledge for assessing that particular knowledge or intent requirement.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "layperson scenario: a person who had been drinking heavily at a bar voluntarily gets into a fight and is later charged with an offence requiring proof of intention to cause a specific kind of injury, and argues they were too drunk to form that intention",
+            "positive": "Under Section 24, where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of voluntary intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 24",
+            "anchor": "Under Section 28(b), if a person's consent to an act was given while of unsound mind or intoxicated such that they could not understand its nature, how does this interact with the intoxication-related exceptions in Sections 23 and 24?",
+            "positive": "Section 28(b) provides that a consent is not such consent as is intended by any section of the Sanhita if it is given by a person who, from unsoundness of mind or intoxication, is unable to understand the nature and consequence of that to which he gives his consent — this is a distinct rule about the validity of consent, separate from Sections 23 and 24 which address the intoxicated actor's own liability for their acts.",
+            "negative": "In cases where an act done is not an offence unless done with a particular knowledge or intent, a person who does the act in a state of intoxication shall be liable to be dealt with as if he had the same knowledge as he would have had if he had not been intoxicated, unless the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "Two adults mutually agree to spar with sticks and one is injured. Is the injuring party guilty?",
+            "positive": "Nothing which is not intended to cause death or grievous hurt is an offence by reason of harm which it may cause to any person above eighteen years of age who has given consent, whether express or implied, to suffer that harm or to take the risk.",
+            "negative": "Nothing which is not intended to cause death is an offence by reason of harm which it may cause to any person for whose benefit it is done in good faith, and who has given consent to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "essential ingredients of the consent-to-harm exception under Section 25 for adults engaging in risky consensual activities",
+            "positive": "Section 25 requires: (1) the act is not intended to cause death or grievous hurt, and is not known by the doer to be likely to cause death or grievous hurt; (2) the harm is caused or intended to, or known to be likely to be caused, to a person above eighteen years of age; and (3) that person has given consent, express or implied, to suffer the harm or to take the risk of it.",
+            "negative": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "fencing match agreement implied consent to harm without foul play illustration of Section 25",
+            "positive": "A and Z agree to fence with each other for amusement. This agreement implies the consent of each to suffer any harm which, in the course of such fencing, may be caused without foul play; and if A, while playing fairly, hurts Z, A commits no offence — illustrating Section 25.",
+            "negative": "A, a surgeon, knowing that a particular operation is likely to cause the death of Z, who suffers under the painful complaint, but not intending to cause Z's death, and intending, in good faith, Z's benefit, performs that operation on Z, with Z's consent. A has committed no offence — illustrating Section 26."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "Does Section 25 protect a person who, during a consensual contact sport, deliberately fouls another player intending to cause grievous hurt?",
+            "positive": "Section 25 only protects acts 'not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt' — an act intended to cause grievous hurt falls outside the exception even if the victim consented to ordinary risks of the sport.",
+            "negative": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "Section 25 vs Section 26 — consent for one's own recreational risk-taking versus consent to a procedure done for the consenting person's own benefit",
+            "positive": "Section 25 covers harm to a consenting adult (above eighteen) in activities not intended or known likely to cause death or grievous hurt — e.g., recreational sparring — without requiring the act to be for that person's 'benefit'.",
+            "negative": "Section 26 covers harm not intended to cause death, done with the consent of the person for whose benefit it is done in good faith — the 'good faith for the person's benefit' element is central and the age-eighteen threshold of Section 25 is not stated."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "If a seventeen-year-old consents to participate in a risky stunt that causes injury but not death or grievous hurt, can the other participant rely on Section 25?",
+            "positive": "Section 25 applies only to harm caused to 'any person, above eighteen years of age, who has given consent' — a seventeen-year-old's consent would not satisfy this age requirement under Section 25.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "What is the heading and full operative text of the BNS provision on harm not intended or known likely to cause death or grievous hurt, done with consent?",
+            "positive": "Section 25, 'Act not intended and not known to be likely to cause death or grievous hurt, done by consent', provides: nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm; or by reason of any harm which it may be known by the doer to be likely to cause to any such person who has consented to take the risk of that harm.",
+            "negative": "Section 26, 'Act not intended to cause death, done by consent in good faith for person's benefit', provides: nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "How does Section 28 affect the validity of consent relied upon under Section 25 if that consent was obtained through fear of injury?",
+            "positive": "Under Section 28(a), a consent is not such consent as is intended by any section of the Sanhita if it is given by a person under fear of injury, or under a misconception of fact, and the person doing the act knows or has reason to believe the consent was given in consequence of such fear or misconception — this would vitiate reliance on consent under Section 25.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "layperson scenario: two adult friends agree to a boxing match for fun, with no professional supervision, and one suffers a black eye from a fair punch",
+            "positive": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm — Section 25 would likely cover a fair punch causing a black eye in a consensual boxing match between adults.",
+            "negative": "Nothing is an offence by reason that it causes, or that it is intended to cause, or that it is known to be likely to cause, any harm, if that harm is so slight that no person of ordinary sense and temper would complain of such harm."
+        },
+        {
+            "target_section_id": "Section 25",
+            "anchor": "Under Section 29, can the exceptions in Section 25 ever apply to an act that is independently an offence apart from the harm it causes to the consenting person?",
+            "positive": "Section 29 provides that the exceptions in sections 25, 26 and 27 do not extend to acts which are offences independently of any harm which they may cause, or be intended or known likely to cause, to the consenting person — so consent under Section 25 cannot legalise an act that is criminal for reasons unrelated to that harm.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "A surgeon performs a risky operation with the patient's consent knowing it may cause death but intending the patient's benefit. Is the surgeon guilty?",
+            "positive": "Nothing which is not intended to cause death is an offence by reason of harm which it may cause to any person for whose benefit it is done in good faith, and who has given consent — whether express or implied — to suffer that harm.",
+            "negative": "Nothing which is not intended to cause death or grievous hurt is an offence by reason of harm to any person above eighteen who has consented to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "essential ingredients of the good-faith-benefit-with-consent exception under Section 26",
+            "positive": "Section 26 requires: (1) the act is not intended to cause death; (2) it is done in good faith for the benefit of the person harmed; and (3) that person has given consent, express or implied, to suffer the harm or to take the risk of it — even if the doer knew the act was likely to cause that harm.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm; or by reason of any harm which it may be known by the doer to be likely to cause to any such person who has consented to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "surgeon performs operation likely to cause death of patient suffering from painful complaint, not intending death, intending benefit, with patient's consent — illustration",
+            "positive": "A, a surgeon, knowing that a particular operation is likely to cause the death of Z, who suffers under the painful complaint, but not intending to cause Z's death, and intending, in good faith, Z's benefit, performs that operation on Z, with Z's consent. A has committed no offence — this illustrates Section 26.",
+            "negative": "Z is thrown from his horse, and is insensible. A, a surgeon, finds that Z requires to be trepanned. A, not intending Z's death, but in good faith, for Z's benefit, performs the trepan before Z recovers his power of judging for himself. A has committed no offence — this illustrates Section 30."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "Section 26 vs Section 25 — does Section 26 contain an age threshold like the 'above eighteen years' requirement in Section 25?",
+            "positive": "Section 26 protects an act not intended to cause death, done in good faith for the benefit of, and with the consent of, 'any person' — it does not specify an age-eighteen threshold as Section 25 does for risk-taking activities.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "Can Section 26 protect a doctor who, with a patient's consent, performs an operation that is in fact NOT for the patient's benefit but for some other purpose, even though death was not intended?",
+            "positive": "Section 26 requires the act to be 'done in good faith for [the] person's benefit' — an operation with consent but not done for the patient's benefit in good faith would not satisfy this exception, even if death was not intended.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "act not intended to cause death done by consent in good faith for person's benefit text of provision",
+            "positive": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "What is the heading and complete operative text of the BNS provision permitting good-faith, consented acts done for a person's benefit not intended to cause death?",
+            "positive": "Section 26, 'Act not intended to cause death, done by consent in good faith for person's benefit', provides: nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm.",
+            "negative": "Section 27, 'Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian', provides protections for persons under twelve or of unsound mind acting through, or with the consent of, their guardian, subject to provisos excluding intentional causing of death or grievous hurt."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "If the operation in the surgeon illustration of Section 26 had actually been intended to cause the patient's death (e.g., euthanasia performed with consent), would Section 26 still apply?",
+            "positive": "Section 26 only protects acts 'not intended to cause death' — an act intended to cause death, even with consent and in good faith for the person's benefit, falls outside Section 26's protection.",
+            "negative": "Except murder, and offences against the State punishable with death, nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "Under Section 29, would Section 26 protect a doctor performing an illegal organ-removal procedure on a consenting patient, purely because the patient consented and the doctor acted in good faith for the patient's benefit?",
+            "positive": "Section 29 makes clear that the exceptions in sections 25, 26 and 27 do not extend to acts which are offences independently of any harm caused to the consenting person — an act that is independently criminal (such as an illegal procedure) would not be excused by Section 26 merely on the basis of the patient's consent and the doctor's good faith.",
+            "negative": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 26",
+            "anchor": "layperson scenario: an adult patient consents to a high-risk experimental treatment that the doctor genuinely believes, in good faith, may help the patient, but the treatment is not expected to cause death",
+            "positive": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm — Section 26 would likely cover such a scenario.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent, and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time for the thing to be done with benefit."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "A guardian consents to surgery on an eleven-year-old that carries risk of death. Is the surgeon protected?",
+            "positive": "Nothing done in good faith for the benefit of a person under twelve years of age, by, or by consent of, the guardian having lawful charge, is an offence by reason of harm it may cause — provided it does not involve intentional causing of death or grievous hurt except to cure a grievous disease.",
+            "negative": "Nothing is an offence by reason of any harm done in good faith for the benefit of a person, even without consent, if circumstances make consent impossible and there is no guardian from whom consent can be obtained in time."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "essential ingredients and provisos of the guardian-consent exception under Section 27 for children under twelve and persons of unsound mind",
+            "positive": "Section 27 protects acts done in good faith for the benefit of a person under twelve years of age, or a person of unsound mind, by, or by consent (express or implied) of, the guardian or other person having lawful charge of that person — but the exception does NOT extend to: (a) intentional causing of, or attempt to cause, death; (b) doing anything known likely to cause death for any purpose other than preventing death or grievous hurt, or curing a grievous disease or infirmity; (c) voluntary causing of, or attempt to cause, grievous hurt, unless for the purpose of preventing death or grievous hurt, or curing a grievous disease or infirmity; or (d) abetment of any offence to which the exception would not extend.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent, and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time for the thing to be done with benefit."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "father has child operated on for stone, knowing operation likely to cause death but not intending it, for cure — illustration",
+            "positive": "A, in good faith, for his child's benefit without his child's consent, has his child cut for the stone by a surgeon knowing it to be likely that the operation will cause the child's death, but not intending to cause the child's death. A is within the exception, in as much as his object was the cure of the child — illustrating the proviso in Section 27 permitting acts known likely to cause death where the purpose is curing a grievous disease or infirmity.",
+            "negative": "A, a surgeon, knowing that a particular operation is likely to cause the death of Z, who suffers under the painful complaint, but not intending to cause Z's death, and intending, in good faith, Z's benefit, performs that operation on Z, with Z's consent. A has committed no offence — illustrating Section 26."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "Section 27 vs Section 30 — guardian consent for a minor versus no-consent emergency benefit where no guardian is available in time",
+            "positive": "Section 27 applies where a guardian or person having lawful charge of a child under twelve, or a person of unsound mind, gives consent (express or implied) for a good-faith beneficial act.",
+            "negative": "Section 30 applies where it is impossible for the person to signify consent, or that person is incapable of consenting and has NO guardian from whom consent can be obtained in time — i.e., where guardian consent under Section 27 is unavailable."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "Would Section 27 protect a guardian who consents to an operation on a child that the operating doctor knows is likely to cause grievous hurt, for a purpose unrelated to curing any disease?",
+            "positive": "The proviso to Section 27 excludes from the exception 'the voluntary causing of grievous hurt, or to the attempting to cause grievous hurt, unless it be for the purpose of preventing death or grievous hurt, or the curing of any grievous disease or infirmity' — so an operation known likely to cause grievous hurt, for a purpose unrelated to such prevention or cure, would not be protected.",
+            "negative": "Nothing which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "act done in good faith for benefit of child under twelve or person of unsound mind by consent of guardian provisos exclusion text",
+            "positive": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause, or be intended by the doer to cause or be known by the doer to be likely to cause to that person: Provided that this exception shall not extend to (a) the intentional causing of death, or to the attempting to cause death; (b) the doing of anything which the person doing it knows to be likely to cause death, for any purpose other than the preventing of death or grievous hurt, or the curing of any grievous disease or infirmity; (c) the voluntary causing of grievous hurt, or to the attempting to cause grievous hurt, unless it be for the purpose of preventing death or grievous hurt, or the curing of any grievous disease or infirmity; (d) the abetment of any offence, to the committing of which offence it would not extend.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "What is the heading and full operative text including provisos of the BNS provision on acts for the benefit of a child or person of unsound mind done with guardian's consent?",
+            "positive": "Section 27, 'Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian', protects good-faith beneficial acts done by, or with consent of, the guardian or person having lawful charge of a child under twelve or a person of unsound mind, subject to provisos excluding intentional causing of death, acts known likely to cause death other than to prevent death/grievous hurt or cure grievous disease, voluntary grievous hurt other than for such preventive/curative purposes, and abetment beyond the exception's scope.",
+            "negative": "Section 26, 'Act not intended to cause death, done by consent in good faith for person's benefit', provides: nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "Under Section 28(c), is the consent given by an eleven-year-old child themselves (as opposed to their guardian) generally treated as valid consent under the BNS?",
+            "positive": "Section 28(c) provides that, unless the contrary appears from the context, a consent is not such consent as is intended by any section of the Sanhita if it is given by a person who is under twelve years of age — reinforcing why Section 27 requires the consent (express or implied) of the guardian or person having lawful charge for beneficial acts concerning a child under twelve.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause, or be intended by the doer to cause or be known by the doer to be likely to cause to that person."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "If a guardian's consent under Section 27 was procured by the doctor through misrepresentation of the risks involved, would the protection of Section 27 still be available, considering Section 28(a)?",
+            "positive": "Section 28(a) provides that a consent is not such consent as is intended by any section of the Sanhita if it is given under a misconception of fact and the person doing the act knows or has reason to believe the consent was given in consequence of such misconception — this could vitiate the guardian's consent relied upon under Section 27.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause, or be intended by the doer to cause or be known by the doer to be likely to cause to that person."
+        },
+        {
+            "target_section_id": "Section 27",
+            "anchor": "layperson scenario: parents consent to a risky but medically necessary heart surgery for their ten-year-old child, which the surgeon knows carries a real risk of causing the child's death, performed in order to save the child's life",
+            "positive": "A, in good faith, for his child's benefit without his child's consent, has his child cut for the stone by a surgeon knowing it to be likely that the operation will cause the child's death, but not intending to cause the child's death. A is within the exception, in as much as his object was the cure of the child — under Section 27, such a life-saving surgery with guardian consent would be protected even though death was a known risk, because the purpose was curative.",
+            "negative": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent, and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time for the thing to be done with benefit."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "An unconscious accident victim needs emergency surgery and cannot consent. The surgeon operates in good faith. Is this an offence?",
+            "positive": "Nothing is an offence by reason of harm which it may cause to a person for whose benefit it is done in good faith, even without consent, if it is impossible for that person to signify consent, or if that person is incapable of giving consent and has no guardian from whom consent can be obtained in time.",
+            "negative": "Nothing done in good faith for the benefit of a person under twelve or of unsound mind, by or with consent of the guardian, is an offence by reason of any harm which it may cause."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "essential ingredients and provisos of the no-consent emergency benefit exception under Section 30",
+            "positive": "Section 30 requires: (1) the act is done in good faith for the benefit of a person; (2) without that person's consent; and (3) it is impossible for that person to signify consent, or that person is incapable of giving consent and has no guardian or other person in lawful charge from whom consent can be obtained in time. Provisos exclude: (a) intentional causing of, or attempt to cause, death; (b) acts known likely to cause death for purposes other than preventing death/grievous hurt or curing grievous disease/infirmity; (c) voluntary causing of, or attempt to cause, hurt for purposes other than preventing death or hurt; and (d) abetment of any offence to which the exception would not extend.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause, or be intended by the doer to cause or be known by the doer to be likely to cause to that person."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "tiger carries off Z, A fires at tiger knowing shot may kill Z, not intending to kill, in good faith intending Z's benefit — illustration",
+            "positive": "Z is carried off by a tiger. A fires at the tiger knowing it to be likely that the shot may kill Z, but not intending to kill Z, and in good faith intending Z's benefit. A's bullet gives Z a mortal wound. A has committed no offence — illustrating Section 30.",
+            "negative": "A, the captain of a vessel, suddenly and without any fault or negligence on his part, finds himself in such a position that, before he can stop his vessel, he must inevitably run down a boat B, with twenty or thirty passengers on board, unless he changes the course of his vessel — illustrating Section 19."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "Section 30 vs Section 27 — when is guardian consent required for a beneficial act on a child, and when can the act proceed without any consent at all?",
+            "positive": "Section 30 dispenses with consent altogether where it is impossible for the person to signify consent, or the person is incapable of consenting AND has no guardian from whom consent can be obtained in time — e.g., an emergency operation on an unconscious accident victim with no guardian present.",
+            "negative": "Section 27 requires the consent (express or implied) of the guardian or person having lawful charge of a child under twelve or person of unsound mind for a good-faith beneficial act — applicable where such a guardian is available to give or withhold consent."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "A surgeon, treating a child for a sudden life-threatening accident with no time to reach the child's guardian, performs an operation against the child's own protests, intending the child's benefit in good faith. Is this covered?",
+            "positive": "A, a surgeon, sees a child suffer an accident which is likely to prove fatal unless an operation be immediately performed. There is no time to apply to the child's guardian. A performs the operation in spite of the entreaties of the child, intending, in good faith, the child's benefit. A has committed no offence — illustrating Section 30.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause, or be intended by the doer to cause or be known by the doer to be likely to cause to that person."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "act done in good faith for benefit of a person without consent impossible to signify consent no guardian provisos text",
+            "positive": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent, and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time for the thing to be done with benefit: Provided that this exception shall not extend to (a) the intentional causing of death, or the attempting to cause death; (b) the doing of anything which the person doing it knows to be likely to cause death, for any purpose other than the preventing of death or grievous hurt, or the curing of any grievous disease or infirmity; (c) the voluntary causing of hurt, or to the attempting to cause hurt, for any purpose other than the preventing of death or hurt; (d) the abetment of any offence, to the committing of which offence it would not extend.",
+            "negative": "Nothing which is done in good faith for the benefit of a person under twelve years of age, or person of unsound mind, by, or by consent, either express or implied, of the guardian or other person having lawful charge of that person, is an offence by reason of any harm which it may cause."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "What does the Explanation to Section 30 say about 'pecuniary benefit', and which other sections does it also govern?",
+            "positive": "The Explanation following Section 30 states: mere pecuniary benefit is not benefit within the meaning of sections 26, 27 and this section (Section 30) — purely financial advantage to the person harmed does not satisfy the 'benefit' requirement under these three sections.",
+            "negative": "Nothing, which is not intended to cause death, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, or be known by the doer to be likely to cause, to any person for whose benefit it is done in good faith, and who has given a consent, whether express or implied, to suffer that harm, or to take the risk of that harm."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "What is the heading and full text including provisos of the BNS provision permitting beneficial acts done without consent in emergencies?",
+            "positive": "Section 30, 'Act done in good faith for benefit of a person without consent', protects acts done in good faith for a person's benefit without their consent where it is impossible for them to signify consent, or they are incapable of consenting and have no guardian available in time — subject to provisos excluding intentional causing of death, acts known likely to cause death other than for preventing death/grievous hurt or curing grievous disease, voluntary hurt other than to prevent death or hurt, and abetment beyond the exception's scope.",
+            "negative": "Section 27, 'Act done in good faith for benefit of child or person of unsound mind, by, or by consent of guardian', protects good-faith beneficial acts done by, or with consent of, the guardian or person having lawful charge of a child under twelve or a person of unsound mind, subject to similar but distinct provisos."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "A is in a house on fire with Z, a child; people below hold out a blanket; A drops the child knowing the fall may kill the child but not intending to, intending the child's benefit — illustration and which proviso of Section 30 is relevant",
+            "positive": "A is in a house which is on fire, with Z, a child. People below hold out a blanket. A drops the child from the house top, knowing it to be likely that the fall may kill the child, but not intending to kill the child, and intending, in good faith, the child's benefit. Here, even if the child is killed by the fall, A has committed no offence — this falls within the proviso to Section 30 permitting acts known likely to cause death where the purpose is preventing death.",
+            "negative": "A, a surgeon, knowing that a particular operation is likely to cause the death of Z, who suffers under the painful complaint, but not intending to cause Z's death, and intending, in good faith, Z's benefit, performs that operation on Z, with Z's consent. A has committed no offence — illustrating Section 26."
+        },
+        {
+            "target_section_id": "Section 30",
+            "anchor": "layperson scenario: a bystander performs CPR with some force on an unconscious stranger who has collapsed in the street, fracturing a rib in the process, with no family member present to ask for permission",
+            "positive": "Nothing is an offence by reason of any harm which it may cause to a person for whose benefit it is done in good faith, even without that person's consent, if the circumstances are such that it is impossible for that person to signify consent, or if that person is incapable of giving consent, and has no guardian or other person in lawful charge of him from whom it is possible to obtain consent in time for the thing to be done with benefit — Section 30 would likely protect such an act of CPR.",
+            "negative": "Nothing which is not intended to cause death, or grievous hurt, and which is not known by the doer to be likely to cause death or grievous hurt, is an offence by reason of any harm which it may cause, or be intended by the doer to cause, to any person, above eighteen years of age, who has given consent, whether express or implied, to suffer that harm."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "A gang forces a blacksmith at gunpoint to break open a house. Is the blacksmith guilty?",
+            "positive": "Except murder and offences against the State punishable with death, nothing is an offence which is done by a person compelled by threats which reasonably cause the apprehension of instant death — provided the person did not voluntarily place himself in that situation.",
+            "negative": "Nothing is an offence which is done by a person who, by reason of unsoundness of mind, is incapable of knowing the nature of the act."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "essential ingredients and limits of the duress (compulsion by threats) exception under Section 32",
+            "positive": "Section 32 requires: (1) the person was compelled to do the act by threats; (2) those threats, at the time of doing the act, reasonably caused apprehension that instant death to that person would otherwise be the consequence; and (3) the person did not, of his own accord or from a reasonable apprehension of harm to himself short of instant death, place himself in the situation giving rise to such constraint. The exception does NOT cover murder, or offences against the State punishable with death.",
+            "negative": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "smith seized by dacoits and forced by threat of instant death to break open door of house — illustration entitled to Section 32 exception",
+            "positive": "Explanation 2 to Section 32: A person seized by a gang of dacoits, and forced, by threat of instant death, to do a thing which is an offence by law; for example, a smith compelled to take his tools and to force the door of a house for the dacoits to enter and plunder it, is entitled to the benefit of this exception.",
+            "negative": "Nothing is an offence which is done in the exercise of the right of private defence."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "If a person voluntarily joins a criminal gang knowing its violent character, and is later threatened with beating if they refuse to commit a crime, can they claim the Section 32 duress exception?",
+            "positive": "Explanation 1 to Section 32: A person who, of his own accord, or by reason of a threat of being beaten, joins a gang of dacoits, knowing their character, is not entitled to the benefit of this exception, on the ground of his having been compelled by his associates to do anything that is an offence by law.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "Does the Section 32 exception for compulsion by threats apply to a charge of murder?",
+            "positive": "Section 32 expressly carves out murder, and offences against the State punishable with death, from its scope — 'Except murder, and offences against the State punishable with death, nothing is an offence which is done by a person who is compelled to do it by threats...' — so duress is not a defence to murder under this section.",
+            "negative": "Nothing is an offence which is done in the exercise of the right of private defence."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "compulsion by threats reasonably causing apprehension of instant death except murder and offences against state punishable with death text of provision",
+            "positive": "Except murder, and offences against the State punishable with death, nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence: Provided that the person doing the act did not of his own accord, or from a reasonable apprehension of harm to himself short of instant death, place himself in the situation by which he became subject to such constraint.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, is, by reason of intoxication, incapable of knowing the nature of the act, or that he is doing what is either wrong, or contrary to law; provided that the thing which intoxicated him was administered to him without his knowledge or against his will."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "Section 32 vs Section 19 — being compelled by another's threat of instant death versus acting to prevent other harm known likely to result from one's own act",
+            "positive": "Section 32 excuses a person who commits an act because they were compelled to do so by another's threats reasonably causing apprehension of instant death to themselves — the criminality is negated due to lack of free will under extreme duress.",
+            "negative": "Section 19 excuses a person who, with knowledge their act is likely to cause harm, does it without criminal intention to cause that harm, and in good faith to prevent or avoid other harm to person or property — the actor here is making a voluntary choice to take a calculated risk, not acting under threat."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "What is the heading, full text, and explanations of the BNS provision on acts to which a person is compelled by threats?",
+            "positive": "Section 32, 'Act to which a person is compelled by threats', provides: except murder and offences against the State punishable with death, nothing is an offence done by a person compelled by threats reasonably causing apprehension of instant death, provided he did not voluntarily place himself in that situation. Explanation 1 excludes a person who joins a gang of dacoits knowing their character, even if later threatened with beating. Explanation 2 includes a person seized by dacoits and forced by threat of instant death to commit an offence, such as a smith compelled to break open a door for them.",
+            "negative": "Section 34, 'Things done in private defence', provides: nothing is an offence which is done in the exercise of the right of private defence."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "If threats cause a person reasonable apprehension of grievous hurt (but not instant death) and they commit an offence as a result, does Section 32 apply?",
+            "positive": "Section 32 requires that the threats 'reasonably cause the apprehension that instant death to that person will otherwise be the consequence' — apprehension of harm short of instant death (such as grievous hurt) does not satisfy this exception; indeed, the proviso treats a person who placed himself in the situation 'from a reasonable apprehension of harm to himself short of instant death' as disentitled to the exception.",
+            "negative": "The right of private defence of the body extends, under the restrictions specified in section 37, to the voluntary causing of death or of any other harm to the assailant, if the offence which occasions the exercise of the right be such an assault as may reasonably cause the apprehension that grievous hurt will otherwise be the consequence of such assault."
+        },
+        {
+            "target_section_id": "Section 32",
+            "anchor": "layperson scenario: armed robbers hold a gun to a shopkeeper's head and tell him he will be shot immediately if he does not hand over the contents of the safe to them, and the shopkeeper complies",
+            "positive": "Except murder, and offences against the State punishable with death, nothing is an offence which is done by a person who is compelled to do it by threats, which, at the time of doing it, reasonably cause the apprehension that instant death to that person will otherwise be the consequence — Section 32 may protect the shopkeeper's act of handing over the safe's contents under such compulsion.",
+            "negative": "Nothing is an offence which is done by accident or misfortune, and without any criminal intention or knowledge in the doing of a lawful act in a lawful manner by lawful means and with proper care and caution."
+        },
+        {
+            "target_section_id": "Section 34",
+            "anchor": "An act done in exercise of the right of private defence — is it an offence?",
+            "positive": "Nothing is an offence which is done in the exercise of the right of private defence.",
+            "negative": "The right of private defence in no case extends to the inflicting of more harm than it is necessary to inflict for the purpose of defence."
+        },
+        {
+            "target_section_id": "Section 37",
+            "anchor": "In what situations does the right of private defence NOT exist?",
+            "positive": "There is no right of private defence: (a) against an act by a public servant acting in good faith under colour of office if it does not cause reasonable apprehension of death or grievous hurt; (b) against an act directed by such public servant in like circumstances; (c) when there is time to seek protection from public authorities.",
+            "negative": "The right of private defence of body extends to voluntarily causing death to the assailant if the assault may reasonably cause apprehension that death or grievous hurt will be the consequence."
+        },
+        {
+            "target_section_id": "Section 38",
+            "anchor": "Under what circumstances can a person exercising private defence of their body cause the attacker's death?",
+            "positive": "The right of private defence of body extends to voluntarily causing death if the assault may reasonably cause apprehension of: death; grievous hurt; rape; gratifying unnatural lust; kidnapping/abduction; wrongful confinement (without access to public authorities); or acid attack.",
+            "negative": "The right of private defence of property extends to voluntarily causing death if the offence is robbery, house-breaking after sunset, mischief by fire or explosive, or theft/mischief/house-trespass likely to cause death or grievous hurt."
+        },
+        {
+            "target_section_id": "Section 41",
+            "anchor": "Can a person kill an intruder who breaks into their house after sunset to commit robbery?",
+            "positive": "Yes. The right of private defence of property extends to voluntarily causing death where the offence is robbery, house-breaking after sunset and before sunrise, mischief by fire/explosive on a dwelling, or theft/mischief under circumstances causing reasonable apprehension of death or grievous hurt.",
+            "negative": "The right of private defence of body extends to voluntarily causing death if the assault may reasonably cause apprehension of death, grievous hurt, rape, kidnapping, or acid attack."
+        },
+        {
+            "target_section_id": "Section 43",
+            "anchor": "When does the right of private defence of property against theft begin and end?",
+            "positive": "The right of private defence of property against theft commences when a reasonable apprehension of danger to the property commences, and continues until the offender has effected his retreat with the property, or assistance of public authorities is obtained, or the property has been recovered.",
+            "negative": "The right of private defence of body commences as soon as a reasonable apprehension of danger to the body arises from an attempt or threat to commit the offence and continues as long as such apprehension continues."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 14 – Act done under mistake of fact (bound by law)",
+            "section_b": "Section 17 – Act done under mistake of fact (justified by law)",
+            "text_a": "Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact in good faith believes himself to be, bound by law to do it.",
+            "text_b": "Nothing is an offence which is done by any person who is justified by law, or who by reason of a mistake of fact in good faith believes himself to be justified by law, in doing it.",
+            "label": "similar",
+            "explanation": "Both sections protect persons acting under a genuine mistake of fact — the difference is that Section 14 applies to persons bound by law (e.g., soldiers, officers), while Section 17 applies to persons merely justified or permitted by law (e.g., a bystander apprehending a criminal)."
+        },
+        {
+            "section_a": "Section 20 – Child under seven",
+            "section_b": "Section 21 – Child aged seven to twelve",
+            "text_a": "Nothing is an offence which is done by a child under seven years of age.",
+            "text_b": "Nothing is an offence which is done by a child above seven years of age and under twelve, who has not attained sufficient maturity of understanding to judge of the nature and consequences of his conduct.",
+            "label": "similar",
+            "explanation": "Both sections create age-based exemptions, but Section 20 grants absolute immunity below seven years, whereas Section 21 grants conditional immunity for ages 7-12 subject to a maturity-of-understanding test."
+        },
+        {
+            "section_a": "Section 22 – Unsoundness of mind",
+            "section_b": "Section 23 – Involuntary intoxication",
+            "text_a": "Nothing is an offence which is done by a person who, at the time, by reason of unsoundness of mind, is incapable of knowing the nature of the act or that it is wrong.",
+            "text_b": "Nothing is an offence done by a person who, at the time, is by reason of intoxication incapable of knowing the nature of the act or that it is wrong — provided the intoxicant was administered without his knowledge or against his will.",
+            "label": "similar",
+            "explanation": "Both sections negate criminal liability based on incapacity to know the nature/wrongfulness of the act, but Section 22 applies to mental disorder while Section 23 applies specifically to involuntary intoxication."
+        },
+        {
+            "section_a": "Section 23 – Involuntary intoxication (complete defence)",
+            "section_b": "Section 24 – Voluntary intoxication (partial consideration)",
+            "text_a": "Nothing is an offence done by a person who is incapable of knowing the act is wrong by reason of intoxication, provided the intoxicant was administered without his knowledge or against his will.",
+            "text_b": "Where an offence requires particular knowledge or intent, a person acting in voluntary intoxication shall be liable as if he had the same knowledge as when sober — unless intoxication was involuntary.",
+            "label": "different",
+            "explanation": "Section 23 provides a complete defence for involuntary intoxication; Section 24 creates liability for voluntary intoxication by treating the intoxicated person as if they had sober-state knowledge."
+        },
+        {
+            "section_a": "Section 25 – Consent to risk of harm (non-grievous)",
+            "section_b": "Section 26 – Consent for benefit (not intending death)",
+            "text_a": "Nothing not intended to cause death or grievous hurt is an offence by reason of harm to a person above eighteen who consented to take the risk of that harm.",
+            "text_b": "Nothing not intended to cause death is an offence by reason of harm caused to any person for whose benefit it is done in good faith, and who has given consent to suffer that harm.",
+            "label": "similar",
+            "explanation": "Both sections protect harm done with consent, but Section 25 is broader (any consenting adult, any purpose) while Section 26 additionally requires that the act be done in good faith for the person's benefit."
+        },
+        {
+            "section_a": "Section 26 – Harm with consent for benefit (adult)",
+            "section_b": "Section 27 – Harm for benefit of child/unsound mind with guardian's consent",
+            "text_a": "Nothing not intended to cause death is an offence by reason of harm to a person for whose benefit it is done in good faith, where that person has consented.",
+            "text_b": "Nothing done in good faith for the benefit of a child under twelve or person of unsound mind, by or with consent of the guardian, is an offence by reason of any harm — subject to provisos excluding intentional death or grievous hurt.",
+            "label": "similar",
+            "explanation": "Both sections protect good-faith beneficial acts with consent, but Section 26 applies where the person can personally consent, while Section 27 operates where the person lacks capacity and a guardian consents on their behalf."
+        },
+        {
+            "section_a": "Section 38 – Private defence of body extending to death",
+            "section_b": "Section 41 – Private defence of property extending to death",
+            "text_a": "The right of private defence of body extends to causing death if the assault may reasonably cause apprehension of death, grievous hurt, rape, kidnapping, wrongful confinement, or acid attack.",
+            "text_b": "The right of private defence of property extends to causing death if the offence is robbery, house-breaking after sunset, mischief by fire/explosive on dwelling, or theft/mischief likely to cause death/grievous hurt.",
+            "label": "different",
+            "explanation": "Both extend private defence to lethal force but in different domains: Section 38 governs defence of the body against specified personal assaults, while Section 41 governs defence of property against specified property offences."
+        },
+        {
+            "section_a": "Section 40 – Commencement and continuance of right of private defence of body",
+            "section_b": "Section 43 – Commencement and continuance of right of private defence of property",
+            "text_a": "The right of private defence of body commences as soon as a reasonable apprehension of danger to the body arises, and continues as long as such apprehension continues.",
+            "text_b": "The right of private defence of property commences when reasonable apprehension of danger to property commences and continues (against theft) until the offender has effected retreat, the property is recovered, or authorities assist.",
+            "label": "different",
+            "explanation": "Both sections address the timing of private defence rights but Section 40 covers bodily defence (continuing while apprehension exists) while Section 43 covers property defence with multiple different endpoints depending on the type of offence."
+        },
+        {
+            "section_a": "Section 18 – Accident in doing a lawful act",
+            "section_b": "Section 19 – Act causing harm to prevent greater harm",
+            "text_a": "Nothing is an offence done by accident or misfortune, without criminal intention, in doing a lawful act in a lawful manner by lawful means and with proper care.",
+            "text_b": "Nothing is an offence merely by reason of being done with knowledge it is likely to cause harm, if done without criminal intention and in good faith for the purpose of preventing or avoiding other harm.",
+            "label": "similar",
+            "explanation": "Both sections excuse harmful outcomes without criminal intent — Section 18 applies where harm was genuinely accidental during a lawful act; Section 19 applies where harm was a known but lesser risk taken to prevent a greater harm."
+        },
+        {
+            "section_a": "Section 32 – Compulsion by threats",
+            "section_b": "Section 34 – Private defence",
+            "text_a": "Except murder and offences against the State punishable with death, nothing is an offence done by a person compelled by threats reasonably causing apprehension of instant death.",
+            "text_b": "Nothing is an offence which is done in the exercise of the right of private defence.",
+            "label": "different",
+            "explanation": "Section 32 (duress) applies where a third party's threats force the actor to commit a crime; Section 34 (private defence) applies where the actor proactively defends themselves or another from an assailant."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "Is a mistake of law sufficient to claim the exception under Section 14?",
+            "relevant_section": "Section 14",
+            "relevant_text": "Nothing is an offence which is done by a person who is, or who by reason of a mistake of fact (not mistake of law) in good faith believes himself to be, bound by law to do it.",
+            "distractor_section": "Section 17",
+            "distractor_text": "Nothing is an offence which is done by a person who is justified by law, or who by reason of a mistake of fact (not mistake of law) in good faith believes himself to be justified by law."
+        },
+        {
+            "query": "At what age does absolute criminal immunity end and conditional immunity begin?",
+            "relevant_section": "Section 20 and 21",
+            "relevant_text": "A child under seven has absolute immunity. A child above seven and under twelve has conditional immunity — only if they lack sufficient maturity of understanding to judge the nature and consequences of the act.",
+            "distractor_section": "Section 22",
+            "distractor_text": "Nothing is an offence done by a person who, by reason of unsoundness of mind, is incapable of knowing the nature of the act or that it is wrong."
+        },
+        {
+            "query": "What distinguishes voluntary from involuntary intoxication as a defence?",
+            "relevant_section": "Section 23 and 24",
+            "relevant_text": "Involuntary intoxication (administered without knowledge or against will) is a complete defence where it renders the person incapable of knowing the act's nature or wrongfulness. Voluntary intoxication is not — the person is treated as having the same knowledge as when sober.",
+            "distractor_section": "Section 22",
+            "distractor_text": "Unsoundness of mind at the time of the act renders the person incapable of knowing the nature of the act or that it is wrong."
+        },
+        {
+            "query": "When can private defence of property justify killing the aggressor?",
+            "relevant_section": "Section 41",
+            "relevant_text": "The right of private defence of property extends to causing death when the offence is robbery, house-breaking after sunset, mischief by fire/explosive on a dwelling, or theft/mischief under circumstances reasonably causing apprehension of death or grievous hurt.",
+            "distractor_section": "Section 38",
+            "distractor_text": "The right of private defence of body extends to causing death when the assault may reasonably cause apprehension of death, grievous hurt, rape, kidnapping, wrongful confinement, or acid attack."
+        },
+        {
+            "query": "Can a surgeon operate on an unconscious patient without consent?",
+            "relevant_section": "Section 30",
+            "relevant_text": "Nothing is an offence by reason of harm done in good faith for the benefit of a person, even without consent, if it is impossible to obtain consent and there is no guardian from whom consent can be obtained in time.",
+            "distractor_section": "Section 26",
+            "distractor_text": "Nothing not intended to cause death is an offence by reason of harm to a person for whose benefit it is done in good faith and who has given consent to suffer that harm."
+        }
+    ]
+}

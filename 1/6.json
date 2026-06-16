@@ -1,0 +1,672 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter VI: Of Offences Affecting the Human Body (Sections 100-146)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 100",
+            "anchor": "A person digs a concealed pit knowing someone is likely to fall in and die. What offence is this?",
+            "positive": "Culpable homicide under Section 100. Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits culpable homicide.",
+            "negative": "Whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished with imprisonment up to five years and fine."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "My elderly father was assaulted and later died of his injuries, but the attacker said he never meant to kill him. Could the attacker still be held responsible for causing his death?",
+            "positive": "If the act causing death was done with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that the act is likely to cause death, the offender commits culpable homicide under Section 100, even without a specific intent to kill.",
+            "negative": "Culpable homicide is murder if the act by which death is caused is done with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "Provide the statutory text of the provision defining culpable homicide under the Bharatiya Nyaya Sanhita for a charge-framing submission.",
+            "positive": "Section 100 (Culpable homicide) provides: Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culpable homicide.",
+            "negative": "Section 105 provides that whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life, or imprisonment of either description for a term not less than five years but which may extend to ten years, and fine, if done with the intention of causing death or such bodily injury as is likely to cause death."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "What are the essential ingredients that must be established to prove culpable homicide under Section 100?",
+            "positive": "The essential ingredients of culpable homicide under Section 100 are: (i) death of a person was caused by the act of the accused; and (ii) the act was done either with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that the act is likely to cause death.",
+            "negative": "Wrongful confinement is restraining a person in such a manner as to prevent that person from proceeding beyond certain circumscribing limits."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "If a person causes bodily injury to someone already suffering from a pre-existing illness, and the injury accelerates that person's death, is the offender liable for culpable homicide?",
+            "positive": "Yes. Under Explanation 1 to Section 100, a person who causes bodily injury to another who is labouring under a disorder, disease or bodily infirmity, and thereby accelerates the death of that other, shall be deemed to have caused his death, for the purposes of culpable homicide.",
+            "negative": "Explanation 3 to Section 100 provides that the causing of the death of a child in the mother's womb is not homicide, though it may amount to culpable homicide to cause the death of a living child if any part of that child has been brought forth."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "Does Section 100 of the BNS correspond to a provision in the earlier Indian Penal Code, 1860?",
+            "positive": "Section 100 of the Bharatiya Nyaya Sanhita, 2023, defining culpable homicide, corresponds to Section 299 of the Indian Penal Code, 1860, retaining the same three alternative mental-state requirements: intention to cause death, intention to cause bodily injury likely to cause death, or knowledge that the act is likely to cause death.",
+            "negative": "Section 101 of the BNS, defining murder, corresponds to Section 300 of the Indian Penal Code, 1860, and sets out four categories of culpable homicide that amount to murder, subject to five exceptions."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "How does culpable homicide under Section 100 differ from murder under Section 101?",
+            "positive": "Culpable homicide under Section 100 is the genus, requiring intention to cause death, intention to cause bodily injury likely to cause death, or knowledge that the act is likely to cause death. Murder under Section 101 is a more aggravated species of culpable homicide, attracting additional, stricter mental-state requirements.",
+            "negative": "Murder under Section 101 arises where the act causing death is done with intention to cause death, or with intention to cause bodily injury the offender knows is likely to cause death, or with intention to cause bodily injury sufficient in the ordinary course of nature to cause death, or by an imminently dangerous act done without excuse."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "A loaded firearm discharges accidentally while being cleaned, killing a bystander, and the person cleaning it had no intention or knowledge that death was likely. Does this amount to culpable homicide under Section 100?",
+            "positive": "No. Culpable homicide under Section 100 requires that the death be caused with the intention of causing death, the intention of causing bodily injury likely to cause death, or knowledge that the act is likely to cause death. A pure accident, without any such intention or knowledge, does not satisfy these ingredients.",
+            "negative": "Causing death of any person by doing any rash or negligent act not amounting to culpable homicide is punishable under Section 106 with imprisonment which may extend to five years, and fine."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "A, knowing Z is hiding behind a bush, induces B (who does not know Z is there) to fire at the bush; B fires and Z dies. Who, if anyone, has committed culpable homicide?",
+            "positive": "A has committed the offence of culpable homicide under Section 100, since A induced B to fire while intending or knowing it likely that Z's death would result. B, who did not know Z was present, may be guilty of no offence, as illustrated under Section 100.",
+            "negative": "Where a person, by doing anything which he intends or knows to be likely to cause death, commits culpable homicide by causing the death of a person whose death he neither intended nor knew himself likely to cause, under Section 102 the offence is of the same description as it would have been had he caused the death of the person he intended or knew himself likely to cause death of."
+        },
+        {
+            "target_section_id": "Section 100",
+            "anchor": "What punishment does Section 100 itself prescribe for culpable homicide?",
+            "positive": "Section 100 itself only defines culpable homicide; it does not prescribe punishment. The punishment for culpable homicide not amounting to murder is provided separately under Section 105 (imprisonment for life, or five to ten years and fine, or up to ten years and fine depending on the mental element), while murder is punished under Section 103.",
+            "negative": "Section 105 (Punishment for culpable homicide not amounting to murder) provides that where the act causing death is done with the intention of causing death or such bodily injury as is likely to cause death, the punishment is imprisonment for life, or imprisonment of either description for a term not less than five years but which may extend to ten years, and fine."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "What are the five exceptions under which culpable homicide is NOT murder?",
+            "positive": "Culpable homicide is not murder if: (1) the offender was deprived of self-control by grave and sudden provocation; (2) in good-faith exercise of private defence the offender exceeds the law without premeditation; (3) the offender is a public servant acting in good faith without ill-will; (4) committed without premeditation in a sudden fight; or (5) the person whose death is caused, being above eighteen, consented to the risk.",
+            "negative": "Culpable homicide is murder if the act is done with intention to cause death, or intention to cause bodily injury known likely to cause death, or intention to cause bodily injury sufficient in the ordinary course of nature to cause death, or with imminently dangerous act without excuse."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "A person kills another in the heat of a sudden fight without undue advantage. Is this murder?",
+            "positive": "No. Culpable homicide is not murder if committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender having taken undue advantage or acted in a cruel or unusual manner. It is immaterial which party offers the provocation or commits the first assault.",
+            "negative": "Culpable homicide is not murder if the offender, whilst deprived of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "Someone I know shot another person dead during a heated argument and is now claiming it wasn't murder. Under what circumstances would the law agree with that claim?",
+            "positive": "Culpable homicide will not amount to murder if it falls within one of the five exceptions to Section 101: grave and sudden provocation, exceeding the right of private defence in good faith without premeditation, acts of a public servant done in good faith without ill-will, a sudden fight without premeditation or undue advantage, or the consent of a victim above eighteen years to the risk of death.",
+            "negative": "Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, under Section 105."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "Request for the four limbs of the statutory definition of murder under Section 101 of the BNS for inclusion in a charge sheet.",
+            "positive": "Under Section 101, culpable homicide is murder if: (a) the act causing death is done with the intention of causing death; or (b) the act is done with the intention of causing such bodily injury as the offender knows to be likely to cause death; or (c) the act is done with the intention of causing bodily injury sufficient in the ordinary course of nature to cause death; or (d) the person committing the act knows it to be so imminently dangerous that it must, in all probability, cause death or such injury, and commits the act without any excuse.",
+            "negative": "Section 100 provides that whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits culpable homicide."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "What are the essential ingredients to be proved for the second limb of murder under clause (b) of Section 101?",
+            "positive": "Under clause (b) of Section 101, murder is established where the act by which death is caused is done with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused — requiring both an intention to inflict the injury and the offender's specific knowledge of its likely fatal consequence for that particular victim.",
+            "negative": "Under Exception 3 to Section 101, culpable homicide is not murder if the offender, being a public servant or aiding a public servant acting for the advancement of public justice, exceeds the powers given to him by law and causes death by an act believed in good faith to be lawful and necessary for the discharge of his duty, without ill-will towards the deceased."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "If a person above eighteen years of age consents to take the risk of death and dies as a result, does the person who caused the death commit murder under Section 101?",
+            "positive": "No. Under Exception 5 to Section 101, culpable homicide is not murder when the person whose death is caused, being above the age of eighteen years, suffers death or takes the risk of death with his own consent.",
+            "negative": "Voluntarily causing hurt for the purpose of extorting from the sufferer any confession or information which may lead to the detection of an offence or misconduct is punishable under Section 120 with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "Is there a provision under the BNS prescribing enhanced punishment where a group commits murder on grounds such as caste, race or community?",
+            "positive": "Section 103(2), which prescribes punishment for murder, provides that when a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground, each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+            "negative": "Section 117(4) provides that when a group of five or more persons acting in concert causes grievous hurt to a person on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground, each member of such group shall be punished with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "A fires a loaded cannon into a crowd without any excuse and kills one person, without having a premeditated design to kill any particular individual. Has A committed murder under Section 101?",
+            "positive": "Yes. Under Section 101(d) and its illustration, a person who, without any excuse, fires a loaded cannon into a crowd of persons and kills one of them is guilty of murder, although he may not have had a premeditated design to kill any particular individual, because the act was so imminently dangerous that it must, in all probability, cause death.",
+            "negative": "Under Section 102, if a person, by doing anything which he intends or knows to be likely to cause death, commits culpable homicide by causing the death of a person whose death he neither intended nor knew himself likely to cause, the offence is of the same description as it would have been had he caused the death of the person he intended."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "How does murder under Section 101 differ from culpable homicide not amounting to murder as punished under Section 105?",
+            "positive": "Murder under Section 101 covers culpable homicide falling within the four aggravated categories of clauses (a) to (d) and not saved by any of the five exceptions. Culpable homicide that does not fall within those categories, or which falls within one of the five exceptions, is instead culpable homicide not amounting to murder, punishable under Section 105 with a lesser range of sentences.",
+            "negative": "Section 105 punishes culpable homicide not amounting to murder with imprisonment for life, or imprisonment of either description for a term not less than five years but which may extend to ten years and fine, where there was intention to cause death or bodily injury likely to cause death; or with imprisonment up to ten years and fine where there was only knowledge that the act was likely to cause death."
+        },
+        {
+            "target_section_id": "Section 101",
+            "anchor": "Z gives grave and sudden provocation to A. A, on this provocation, fires a pistol at Y intending neither to kill nor knowing himself likely to kill Y, who is near him but out of sight, and A kills Y instead. Has A committed murder?",
+            "positive": "No. As illustrated under Exception 1 to Section 101, where Y gives grave and sudden provocation to A, and A on this provocation fires a pistol at Y but, neither intending nor knowing himself to be likely to kill Z (who is near him but out of sight), kills Z, A has not committed murder but merely culpable homicide.",
+            "negative": "Under illustration (a) to Exception 1 of Section 101, if A, under the influence of passion excited by provocation given by Z, intentionally kills Y, Z's child, this is murder, since the provocation was not given by the child and the death was not caused by accident or misfortune."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "What is the punishment for culpable homicide not amounting to murder where death was intended?",
+            "positive": "Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life, or imprisonment not less than five years but which may extend to ten years and fine, if the act was done with the intention of causing death or such bodily injury as is likely to cause death.",
+            "negative": "Whoever commits murder shall be punished with death or imprisonment for life and fine."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "During a quarrel my brother struck someone who later died, but he says he never meant to kill and only realised the blow might be dangerous. What punishment is he likely facing?",
+            "positive": "If the act causing death was done with the knowledge that it was likely to cause death, but without any intention to cause death or such bodily injury as is likely to cause death, Section 105 prescribes imprisonment of either description for a term which may extend to ten years and fine, for culpable homicide not amounting to murder.",
+            "negative": "Whoever does any act with such intention or knowledge, and under such circumstances that, if he by that act caused death, he would be guilty of culpable homicide not amounting to murder, shall be punished under Section 110 with imprisonment which may extend to three years, or fine, or both; and if hurt is caused, up to seven years."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "Request the full text of the provision prescribing punishment for culpable homicide not amounting to murder, for use in sentencing submissions.",
+            "positive": "Section 105 (Punishment for culpable homicide not amounting to murder) provides that the offender shall be punished with imprisonment for life, or imprisonment of either description for a term not less than five years but which may extend to ten years, and fine, if the act causing death was done with the intention of causing death or such bodily injury as is likely to cause death; or with imprisonment of either description up to ten years and fine, if done with knowledge that it is likely to cause death but without such intention.",
+            "negative": "Section 103(1) provides that whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "What are the two distinct sentencing tiers prescribed under Section 105 and what mental element distinguishes them?",
+            "positive": "Section 105 prescribes two tiers: (i) imprisonment for life, or imprisonment of either description for five to ten years and fine, where the act causing death was done with intention to cause death or bodily injury likely to cause death; and (ii) imprisonment of either description up to ten years and fine, where the act was done only with knowledge that it was likely to cause death, without such intention.",
+            "negative": "Section 106(1) provides that whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished with imprisonment which may extend to five years, and fine."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "If culpable homicide falls within one of the five exceptions to Section 101 so that it is not murder, which provision then governs its punishment?",
+            "positive": "Where culpable homicide falls within one of the five exceptions to Section 101 (such as grave and sudden provocation or a sudden fight) and therefore does not amount to murder, the punishment is governed by Section 105, which provides for imprisonment for life, or five to ten years and fine, or up to ten years and fine, depending on whether there was intention or only knowledge of likely death.",
+            "negative": "Exception 4 to Section 101 provides that culpable homicide is not murder if committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender having taken undue advantage or acted in a cruel or unusual manner."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "Does Section 105 of the BNS correspond to a provision under the earlier Indian Penal Code, 1860?",
+            "positive": "Section 105 of the Bharatiya Nyaya Sanhita, 2023 (Punishment for culpable homicide not amounting to murder) corresponds to Section 304 of the Indian Penal Code, 1860, and retains the same two-tier sentencing structure based on whether the offender had intention or merely knowledge of likely death.",
+            "negative": "Section 103 of the BNS (Punishment for murder) corresponds to Section 302 of the Indian Penal Code, 1860, and prescribes death or imprisonment for life and fine for the offence of murder."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "How does the punishment for culpable homicide not amounting to murder under Section 105 compare with the punishment for murder under Section 103?",
+            "positive": "Murder under Section 103 is punishable with death or imprisonment for life, and fine. Culpable homicide not amounting to murder under Section 105 is punished less severely: imprisonment for life, or imprisonment of either description for five to ten years and fine where there was intention to cause death or injury likely to cause death, or up to ten years and fine where there was only knowledge of likely death.",
+            "negative": "Section 104 (Punishment for murder by life-convict) provides that whoever, being under sentence of imprisonment for life, commits murder, shall be punished with death or with imprisonment for life, which shall mean the remainder of that person's natural life."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "A strikes B during a sudden quarrel intending only to cause a bodily injury that he knows is likely to cause death, but without taking undue advantage or acting cruelly, and B dies. Assuming the sudden-fight exception applies, what is A's likely punishment?",
+            "positive": "If the sudden-fight exception under Exception 4 to Section 101 applies, the culpable homicide does not amount to murder. Since A's act was done with the intention of causing bodily injury likely to cause death, Section 105 prescribes imprisonment for life, or imprisonment of either description for a term not less than five years but which may extend to ten years, and fine.",
+            "negative": "Whoever voluntarily causes hurt on grave and sudden provocation, if he neither intends nor knows himself to be likely to cause hurt to any person other than the person who gave the provocation, shall be punished under Section 122(1) with imprisonment up to one month, or fine up to five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "Is fine a mandatory part of the sentence under both limbs of Section 105?",
+            "positive": "Yes. Under both limbs of Section 105, fine is mandatory in addition to imprisonment: where intention to cause death or bodily injury likely to cause death is established, the offender 'shall also be liable to fine' along with imprisonment for life or five to ten years; where there is only knowledge of likely death, the offender is punished with imprisonment up to ten years 'and with fine'.",
+            "negative": "Section 106(2) provides that whoever causes death by rash and negligent driving of a vehicle, not amounting to culpable homicide, and escapes without reporting it to a police officer or Magistrate soon after the incident, shall be punished with imprisonment which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 105",
+            "anchor": "What is the distinguishing feature between the two punishment tiers under Section 105 for culpable homicide not amounting to murder?",
+            "positive": "The distinguishing feature is the offender's mental state: the higher tier (life imprisonment, or five to ten years and fine) applies where the act causing death was done with intention to cause death or bodily injury likely to cause death; the lower tier (up to ten years and fine) applies where the act was done only with knowledge that it was likely to cause death, without any such intention.",
+            "negative": "Under Section 100, culpable homicide is committed where death is caused with intention of causing death, with intention of causing bodily injury likely to cause death, or with knowledge that the act is likely to cause death — without prescribing any punishment."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "A rash driver causes a pedestrian's death and flees without reporting to police. What punishment applies?",
+            "positive": "Whoever causes death by rash and negligent driving of a vehicle not amounting to culpable homicide and escapes without reporting it to a police officer or Magistrate soon after the incident shall be punished with imprisonment up to ten years and fine.",
+            "negative": "Whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished with imprisonment up to five years and fine (up to two years if by a registered medical practitioner during a medical procedure)."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "A worker died after a scaffolding collapsed due to carelessness on the construction site, with no one intending or expecting anyone to die. What offence might the site supervisor face?",
+            "positive": "Whoever causes the death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished, under Section 106(1), with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
+            "negative": "Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits culpable homicide under Section 100."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "Provide the full text of the provision under the BNS dealing with causing death by negligence, including the medical practitioner proviso, for an opinion on a hospital negligence matter.",
+            "positive": "Section 106(1) provides that whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide shall be punished with imprisonment of either description for a term which may extend to five years, and fine; and if such act is done by a registered medical practitioner while performing a medical procedure, he shall be punished with imprisonment which may extend to two years, and fine.",
+            "negative": "Section 125 provides that whoever does any act so rashly or negligently as to endanger human life or the personal safety of others shall be punished with imprisonment up to three months or fine up to two thousand five hundred rupees, or both, with enhanced punishment where hurt or grievous hurt results."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "What are the essential ingredients of the offence of causing death by negligence under sub-section (1) of Section 106?",
+            "positive": "The essential ingredients under Section 106(1) are: (i) death of a person was caused; (ii) the death was caused by a rash or negligent act of the accused; and (iii) the act does not amount to culpable homicide as defined under Section 100. Where these are satisfied, the punishment is imprisonment up to five years and fine (or up to two years and fine if caused by a registered medical practitioner during a medical procedure).",
+            "negative": "Culpable homicide under Section 100 is committed where death is caused with the intention of causing death, with the intention of causing bodily injury likely to cause death, or with the knowledge that the act is likely to cause death."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "Who qualifies as a 'registered medical practitioner' for the purposes of the reduced punishment under Section 106(1)?",
+            "positive": "The Explanation to Section 106(1) defines 'registered medical practitioner' as a medical practitioner who possesses any medical qualification recognised under the National Medical Commission Act, 2019, and whose name has been entered in the National Medical Register or a State Medical Register under that Act.",
+            "negative": "Section 106(2) provides that whoever causes death of any person by rash and negligent driving of a vehicle, not amounting to culpable homicide, and escapes without reporting it to a police officer or Magistrate soon after the incident, shall be punished with imprisonment which may extend to ten years, and fine."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "Is fleeing the scene after a fatal road accident, without reporting it, an aggravating factor under the BNS?",
+            "positive": "Yes. Under Section 106(2), whoever causes death of any person by rash and negligent driving of a vehicle, not amounting to culpable homicide, and escapes without reporting it to a police officer or a Magistrate soon after the incident, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine — a significantly higher term than the five years under Section 106(1).",
+            "negative": "Whoever does any act so rashly or negligently as to endanger human life or the personal safety of others shall be punished under Section 125 with imprisonment of either description for a term which may extend to three months, or fine which may extend to two thousand five hundred rupees, or both."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "Does Section 106 of the BNS correspond to any provision under the Indian Penal Code, 1860?",
+            "positive": "Section 106 of the Bharatiya Nyaya Sanhita, 2023 (Causing death by negligence) corresponds to Section 304A of the Indian Penal Code, 1860, but additionally introduces, under sub-section (2), a specific and more severe punishment of up to ten years for rash and negligent driving causing death where the driver flees without reporting the incident.",
+            "negative": "Section 105 of the BNS (Punishment for culpable homicide not amounting to murder) corresponds to Section 304 of the Indian Penal Code, 1860."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "How does causing death by negligence under Section 106 differ from culpable homicide under Section 100?",
+            "positive": "Causing death by negligence under Section 106 expressly applies only where the rash or negligent act does not amount to culpable homicide — that is, where there was no intention to cause death or bodily injury likely to cause death, and no knowledge that the act was likely to cause death. Culpable homicide under Section 100 requires one of those higher mental states; Section 106 is reserved for cases of mere carelessness falling short of that threshold.",
+            "negative": "Section 100 provides that whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits culpable homicide."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "A surgeon performing an operation makes a negligent error that results in the patient's death, but the error does not amount to culpable homicide. What is the prescribed punishment compared to a non-medical negligent act causing death?",
+            "positive": "Under the proviso to Section 106(1), if the rash or negligent act causing death is done by a registered medical practitioner while performing a medical procedure, the punishment is imprisonment of either description which may extend to two years, and fine — lower than the general punishment of up to five years and fine applicable to other negligent acts causing death not amounting to culpable homicide.",
+            "negative": "Whoever causes hurt by means of poison, etc., with intent to commit an offence, is punishable under Section 123 with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 106",
+            "anchor": "Are the punishments under sub-sections (1) and (2) of Section 106 mutually exclusive, or could rash driving causing death also be charged under sub-section (1)?",
+            "positive": "Sub-section (1) of Section 106 provides the general punishment (up to five years and fine) for any rash or negligent act causing death not amounting to culpable homicide, including rash driving. Sub-section (2) carves out an aggravated, specific scenario — rash and negligent driving causing death where the driver escapes without reporting to a police officer or Magistrate — attracting a higher punishment of up to ten years and fine.",
+            "negative": "Section 110 (Attempt to commit culpable homicide) punishes a person who does any act with such intention or knowledge that, had death resulted, he would be guilty of culpable homicide not amounting to murder, with imprisonment up to three years or fine or both, and up to seven years if hurt is caused."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "A person abets a mentally ill individual to commit suicide. What is the punishment?",
+            "positive": "If any child, any person of unsound mind, any delirious person or any person in a state of intoxication commits suicide, whoever abets the commission of such suicide shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years and fine.",
+            "negative": "If any person commits suicide, whoever abets the commission of such suicide shall be punished with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "A relative repeatedly encouraged an intoxicated family member to take his own life, and he did so. What offence and punishment could the relative face under the BNS?",
+            "positive": "Section 107 provides that if any child, any person of unsound mind, any delirious person or any person in a state of intoxication commits suicide, whoever abets the commission of such suicide shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine.",
+            "negative": "If any person commits suicide, whoever abets the commission of such suicide shall be punished under Section 108 with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "Provide the statutory text of the provision under the BNS dealing with abetment of suicide of a child or person of unsound mind, for use in a bail application.",
+            "positive": "Section 107 (Abetment of suicide of child or person of unsound mind) provides: If any child, any person of unsound mind, any delirious person or any person in a state of intoxication, commits suicide, whoever abets the commission of such suicide, shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine.",
+            "negative": "Section 108 (Abetment of suicide) provides: If any person commits suicide, whoever abets the commission of such suicide, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "What categories of victims attract the enhanced punishment under Section 107 for abetment of suicide?",
+            "positive": "Section 107 applies where the person who commits suicide is a child, a person of unsound mind, a person in a delirious state, or a person in a state of intoxication — categories of persons considered incapable of exercising free and informed judgment regarding their own death.",
+            "negative": "Exception 5 to Section 101 provides that culpable homicide is not murder when the person whose death is caused, being above the age of eighteen years, suffers death or takes the risk of death with his own consent."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "Why does Section 107 prescribe a maximum of death or life imprisonment, whereas Section 108 caps abetment of suicide of an ordinary adult at ten years?",
+            "positive": "Section 107 carries a maximum of death or imprisonment for life (or up to ten years and fine as an alternative) because it targets abetment of suicide of persons — children, persons of unsound mind, delirious persons, or intoxicated persons — who are considered incapable of giving informed consent to their own death, making the abettor's culpability comparable to that of a person causing death directly.",
+            "negative": "Under illustration to Exception 5 of Section 101, if a person, by instigation, voluntarily causes a child to commit suicide, then on account of the child's youth and incapacity to consent to his own death, the instigator has abetted murder."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "Does Section 107 of the BNS correspond to a provision under the Indian Penal Code, 1860?",
+            "positive": "Section 107 of the Bharatiya Nyaya Sanhita, 2023 (Abetment of suicide of child or person of unsound mind) corresponds to Section 305 of the Indian Penal Code, 1860, which similarly singled out abetment of suicide by minors, persons of unsound mind, delirious persons or intoxicated persons for an enhanced punishment of death or life imprisonment, or imprisonment up to ten years and fine.",
+            "negative": "Section 108 of the BNS (Abetment of suicide) corresponds to Section 306 of the Indian Penal Code, 1860, and punishes abetment of suicide of any person generally with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "How does Section 107 differ from Section 108 in terms of the category of victim and the prescribed punishment?",
+            "positive": "Section 107 applies specifically where the person who commits suicide is a child, a person of unsound mind, a delirious person, or an intoxicated person, and prescribes death or imprisonment for life, or imprisonment up to ten years, and fine. Section 108 applies to abetment of suicide of any person generally, and prescribes only imprisonment up to ten years and fine, without the option of death or life imprisonment.",
+            "negative": "Section 108 (Abetment of suicide) provides that if any person commits suicide, whoever abets the commission of such suicide shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "If a person of unsound mind is instigated to commit suicide but survives the attempt, can the instigator still be charged under Section 107?",
+            "positive": "Section 107 as drafted applies where the child, person of unsound mind, delirious person or intoxicated person 'commits suicide' — that is, where death results. If the victim survives, the abettor's liability would need to be assessed under general principles of abetment and attempt rather than the completed offence described in Section 107.",
+            "negative": "Section 109(1) provides that whoever does any act with such intention or knowledge, and under such circumstances that, if he by that act caused death, he would be guilty of murder, shall be punished with imprisonment which may extend to ten years, and fine; and if hurt is caused, the offender shall be liable to imprisonment for life or that punishment."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "Where the law penalises abetment of the suicide of a delirious person with death or life imprisonment, what offence governs the abetment of suicide of a sane adult acting with full understanding?",
+            "positive": "The abetment of suicide of a sane adult acting with full understanding is governed by Section 108 (Abetment of suicide), which provides that if any person commits suicide, whoever abets the commission of such suicide shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine — a lower maximum than the death-or-life-imprisonment ceiling under Section 107 for vulnerable victims.",
+            "negative": "Section 107 provides that if any child, any person of unsound mind, any delirious person or any person in a state of intoxication, commits suicide, whoever abets the commission of such suicide, shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 107",
+            "anchor": "Is fine mandatory in addition to imprisonment or death/life imprisonment under Section 107?",
+            "positive": "Yes. Section 107 provides that the abettor 'shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine' — making fine a mandatory additional component of the sentence regardless of which form of imprisonment (or death) is imposed.",
+            "negative": "Section 124(1) provides that whoever causes grievous hurt by throwing or administering acid shall be punished with imprisonment of either description for a term not less than ten years but which may extend to imprisonment for life, and with fine, which shall be paid to the victim."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "A person fires a gun at another with intent to kill but misses. What is the punishment?",
+            "positive": "Whoever does any act with such intention or knowledge that if he caused death he would be guilty of murder shall be punished with imprisonment up to ten years and fine; and if hurt is caused, the offender shall be liable to imprisonment for life or that punishment.",
+            "negative": "Whoever does any act with intention that if he caused death he would be guilty of culpable homicide not amounting to murder shall be punished with imprisonment up to three years or fine or both; and if hurt is caused, up to seven years."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "Someone tried to poison a family member by mixing poison into their food, but the victim survived after the food was intercepted before being eaten. Has any offence already been committed?",
+            "positive": "Yes. As illustrated under Section 109, where a person intending to murder another purchases poison, mixes it with food kept in his own possession, and then places the food on the victim's table or delivers it to the victim's servants for that purpose, the offence under Section 109 (Attempt to murder) is complete, even though the food was never consumed.",
+            "negative": "Whoever does any act with such intention or knowledge and under such circumstances that, if he by that act caused death, he would be guilty of culpable homicide not amounting to murder, shall be punished under Section 110 with imprisonment which may extend to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "Provide the operative text of the provision punishing attempt to murder under the BNS, including the enhanced consequence where hurt is caused.",
+            "positive": "Section 109(1) provides: Whoever does any act with such intention or knowledge, and under such circumstances that, if he by that act caused death, he would be guilty of murder, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and if hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to such punishment as is hereinbefore mentioned.",
+            "negative": "Section 109(2) provides that when any person offending under sub-section (1) is under sentence of imprisonment for life, he may, if hurt is caused, be punished with death or with imprisonment for life, which shall mean the remainder of that person's natural life."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "What are the essential ingredients required to establish attempt to murder under Section 109(1)?",
+            "positive": "The essential ingredients of Section 109(1) are: (i) the accused did an act; (ii) the act was done with such intention or knowledge, and under such circumstances, that had death resulted from it, the accused would have been guilty of murder; and (iii) death did not in fact result. If hurt is additionally caused by such act, the punishment is enhanced to imprisonment for life or the punishment otherwise prescribed.",
+            "negative": "Murder under Section 101 requires that the act causing death be done with the intention of causing death, or with intention of causing bodily injury known to be likely to cause death, or with intention to cause bodily injury sufficient in the ordinary course of nature to cause death, or by an imminently dangerous act done without excuse."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "What is the enhanced punishment under Section 109(2) where a person already serving a life sentence commits attempt to murder and causes hurt?",
+            "positive": "Under Section 109(2), when any person offending under sub-section (1) is already under sentence of imprisonment for life, he may, if hurt is caused, be punished with death or with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life.",
+            "negative": "Section 104 (Punishment for murder by life-convict) provides that whoever, being under sentence of imprisonment for life, commits murder, shall be punished with death or with imprisonment for life, which shall mean the remainder of that person's natural life."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "Does Section 109 of the BNS correspond to any provision under the Indian Penal Code, 1860?",
+            "positive": "Section 109 of the Bharatiya Nyaya Sanhita, 2023 (Attempt to murder) corresponds to Section 307 of the Indian Penal Code, 1860, retaining the same structure of imprisonment up to ten years and fine for the basic offence, with enhanced punishment of life imprisonment where hurt is caused, and the special provision for life-convicts.",
+            "negative": "Section 110 of the BNS (Attempt to commit culpable homicide) corresponds to Section 308 of the Indian Penal Code, 1860, and punishes acts done with such intention or knowledge that, had death resulted, the accused would be guilty of culpable homicide not amounting to murder."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "How does attempt to murder under Section 109 differ from attempt to commit culpable homicide under Section 110?",
+            "positive": "Attempt to murder under Section 109 applies where, had death resulted from the accused's act, the accused would have been guilty of murder under Section 101; it carries a punishment of up to ten years and fine, escalating to life imprisonment if hurt is caused. Attempt to commit culpable homicide under Section 110 applies where, had death resulted, the accused would have been guilty only of culpable homicide not amounting to murder; it carries a much lower punishment of up to three years or fine, or both, escalating to up to seven years if hurt is caused.",
+            "negative": "Section 110 provides that whoever does any act with such intention or knowledge and under such circumstances that, if he by that act caused death, he would be guilty of culpable homicide not amounting to murder, shall be punished with imprisonment which may extend to three years, or fine, or both; and if hurt is caused, with imprisonment which may extend to seven years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "A, intending to cause the death of a young child, abandons the child in a desert place, but the child is later rescued unharmed. Has A committed an offence under Section 109 even though the child did not die?",
+            "positive": "Yes. As illustrated under Section 109, A, with the intention of causing the death of a child of tender years, exposes it in a desert place; A has committed the offence defined by Section 109 (attempt to murder), even though the death of the child does not ensue.",
+            "negative": "Section 140(1) provides that whoever kidnaps or abducts any person in order that such person may be murdered, or may be so disposed of as to be put in danger of being murdered, shall be punished with imprisonment for life or rigorous imprisonment which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "If A buys and loads a gun intending to murder Z but has not yet fired it, has A already committed the offence under Section 109?",
+            "positive": "No. As illustrated under Section 109, A, intending to murder Z, buys a gun and loads it; A has not yet committed the offence under Section 109. It is only when A fires the gun at Z that the offence under this section is committed, and if the firing wounds Z, A becomes liable to the enhanced punishment under sub-section (1) for causing hurt.",
+            "negative": "Section 113(3) provides that whoever conspires or attempts to commit, or advocates, abets, advises or incites, or directly or knowingly facilitates the commission of a terrorist act, or any act preparatory to the commission of a terrorist act, shall be punished with imprisonment which shall not be less than five years but which may extend to imprisonment for life, and fine."
+        },
+        {
+            "target_section_id": "Section 109",
+            "anchor": "What is the maximum sentence under Section 109(1) for attempt to murder where no hurt results, as compared to where hurt does result?",
+            "positive": "Where no hurt results from the act, Section 109(1) prescribes imprisonment of either description for a term which may extend to ten years, and fine. Where hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to the ten-year punishment otherwise prescribed.",
+            "negative": "Section 118(2) provides that whoever voluntarily causes grievous hurt by means of any instrument for shooting, stabbing or cutting, or by fire, poison, corrosive substance, explosive substance or similar dangerous means, shall be punished with imprisonment for life, or with imprisonment of either description for a term not less than one year but which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "What is the minimum punishment for organised crime where no death results?",
+            "positive": "In any case other than death resulting from organised crime, the offender shall be punished with imprisonment not less than five years but which may extend to imprisonment for life, and shall also be liable to fine not less than five lakh rupees.",
+            "negative": "Whoever commits petty organised crime shall be punished with imprisonment not less than one year but which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "A group has carried out a series of kidnappings and extortions over several years using threats and violence, and multiple charge-sheets have already been filed against them. Could this attract liability for organised crime?",
+            "positive": "Yes. Under Section 111(1), any continuing unlawful activity including kidnapping, robbery, vehicle theft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, or trafficking, carried out by a person or group acting in concert as a member of, or on behalf of, an organised crime syndicate, by use of violence, threat of violence, intimidation, coercion or other unlawful means to obtain direct or indirect material benefit, constitutes organised crime.",
+            "negative": "Section 112(1) provides that whoever, being a member of a group or gang, either singly or jointly, commits any act of theft, snatching, cheating, unauthorised selling of tickets, unauthorised betting or gambling, or selling of public examination question papers, or any other similar criminal act, is said to commit petty organised crime."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "Provide the statutory definition of 'continuing unlawful activity' and 'organised crime syndicate' as used in the organised crime provision of the BNS.",
+            "positive": "Under the Explanation to Section 111(1): 'organised crime syndicate' means a group of two or more persons who, acting either singly or jointly, as a syndicate or gang, indulge in any continuing unlawful activity; and 'continuing unlawful activity' means an activity prohibited by law which is a cognizable offence punishable with imprisonment of three years or more, undertaken by a person, singly or jointly, as a member of or on behalf of an organised crime syndicate, in respect of which more than one charge-sheets have been filed before a competent Court within the preceding ten years and that Court has taken cognizance of such offence, and includes economic offence.",
+            "negative": "The Explanation to Section 112(1) provides that for the purposes of petty organised crime, 'theft' includes trick theft, theft from a vehicle, dwelling house or business premises, cargo theft, pick-pocketing, theft through card skimming, shoplifting, and theft of an Automated Teller Machine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "What punishment applies under Section 111 if the organised crime results in the death of a person?",
+            "positive": "Under Section 111(2)(a), if the offence of organised crime has resulted in the death of any person, the offender shall be punished with death or imprisonment for life, and shall also be liable to fine which shall not be less than ten lakh rupees.",
+            "negative": "Section 113(2)(a) provides that whoever commits a terrorist act shall, if such offence has resulted in the death of any person, be punished with death or imprisonment for life, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "Is mere membership of an organised crime syndicate punishable, even without proof of participation in a specific act of organised crime?",
+            "positive": "Yes. Under Section 111(4), any person who is a member of an organised crime syndicate shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees.",
+            "negative": "Section 113(5) provides that any person who is a member of an organisation involved in a terrorist act shall be punished with imprisonment which may extend to imprisonment for life, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "If a person's spouse harbours them after they have committed organised crime, is the spouse liable under the harbouring provision of Section 111?",
+            "positive": "No. The proviso to Section 111(5) expressly states that the sub-section penalising intentional harbouring or concealment of a person who has committed organised crime shall not apply to any case in which the harbour or concealment is by the spouse of the offender.",
+            "negative": "Under the proviso to Section 113(6), the sub-section penalising voluntary harbouring or concealment of a person known to have committed a terrorist act shall not apply to any case in which the harbour or concealment is by the spouse of the offender."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "What is the punishment for possessing property derived from the commission of organised crime under Section 111(6)?",
+            "positive": "Under Section 111(6), whoever possesses any property derived or obtained from the commission of an organised crime, or proceeds of any organised crime, or property acquired through organised crime, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than two lakh rupees.",
+            "negative": "Section 113(7) provides that whoever knowingly possesses any property derived or obtained from the commission of any terrorist act, or acquired through the commission of any terrorist act, shall be punished with imprisonment which may extend to imprisonment for life, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "How does organised crime under Section 111 differ from a terrorist act under Section 113 in terms of underlying purpose?",
+            "positive": "Organised crime under Section 111 is characterised by continuing unlawful activity carried out by an organised crime syndicate using violence, threat, intimidation or coercion for direct or indirect material or financial benefit. A terrorist act under Section 113, by contrast, is characterised by acts done with intent to threaten the unity, integrity, sovereignty, security or economic security of India, or to strike terror in the people, regardless of any material benefit to the perpetrator.",
+            "negative": "Section 113(1) provides that whoever does any act with the intent to threaten or likely to threaten the unity, integrity, sovereignty, security or economic security of India, or with intent to strike terror or likely to strike terror in the people, by using bombs, explosives, firearms or other lethal weapons, or by overawing the Government by criminal force, or by kidnapping or abducting any person to compel the Government to act or abstain from acting, commits a terrorist act."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "What is the punishment under Section 111(3) for a person who abets, attempts, conspires or knowingly facilitates the commission of organised crime, without directly committing it?",
+            "positive": "Under Section 111(3), whoever abets, attempts, conspires or knowingly facilitates the commission of an organised crime, or otherwise engages in any act preparatory to an organised crime, shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees.",
+            "negative": "Section 111(7) provides that if any person on behalf of a member of an organised crime syndicate is, or at any time has been, in possession of movable or immovable property which he cannot satisfactorily account for, he shall be punishable with imprisonment for a term not less than three years but which may extend to imprisonment for ten years, and shall also be liable to fine which shall not be less than one lakh rupees."
+        },
+        {
+            "target_section_id": "Section 111",
+            "anchor": "Does economic offence such as bank fraud fall within the scope of organised crime under Section 111?",
+            "positive": "Yes. Under the Explanation to Section 111(1), 'continuing unlawful activity' includes 'economic offence', which is further defined to include criminal breach of trust, forgery, counterfeiting of currency notes, bank notes and Government stamps, hawala transactions, mass-marketing fraud, or running any scheme to defraud several persons, or any act done with a view to defraud any bank or financial institution for obtaining monetary benefits in any form.",
+            "negative": "Section 112(1), read with its Explanation, defines petty organised crime as acts of theft, snatching, cheating, unauthorised selling of tickets, unauthorised betting or gambling, or selling of public examination question papers, committed by a member of a group or gang."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "A gang member commits repeated pick-pocketing. Is this petty organised crime or organised crime?",
+            "positive": "Petty organised crime under Section 112. Whoever, being a member of a group or gang, commits pick-pocketing (which falls under 'theft' as defined in the Explanation) shall be punished with imprisonment not less than one year but extending to seven years and fine.",
+            "negative": "Organised crime under Section 111 involves continuing unlawful activity by an organised crime syndicate using violence, threat, intimidation, or coercion — punishable with minimum five years to life and fine not less than five lakh rupees."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "A small group has been working together to skim card details from ATM users and shoplift from local stores. Could they be charged under the petty organised crime provision?",
+            "positive": "Yes. Under Section 112(1), whoever, being a member of a group or gang, either singly or jointly, commits any act of theft (which under the Explanation includes theft through card skimming, theft of an Automated Teller Machine, and shoplifting), snatching, cheating, or similar criminal acts, is said to commit petty organised crime, punishable under Section 112(2) with imprisonment not less than one year but which may extend to seven years, and fine.",
+            "negative": "Section 111(1), read with its Explanation, defines organised crime as continuing unlawful activity by an organised crime syndicate using violence, threat of violence, intimidation or coercion to obtain direct or indirect material benefit, where more than one charge-sheet has been filed in the preceding ten years."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "Provide the statutory text defining petty organised crime and its prescribed punishment under the BNS.",
+            "positive": "Section 112(1) provides: Whoever, being a member of a group or gang, either singly or jointly, commits any act of theft, snatching, cheating, unauthorised selling of tickets, unauthorised betting or gambling, selling of public examination question papers or any other similar criminal act, is said to commit petty organised crime. Section 112(2) provides that whoever commits any petty organised crime shall be punished with imprisonment for a term which shall not be less than one year but which may extend to seven years, and shall also be liable to fine.",
+            "negative": "Section 111(2)(b) provides that whoever commits organised crime shall, in any case other than death resulting from such offence, be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "What categories of acts fall within the definition of 'theft' for the purposes of the petty organised crime provision?",
+            "positive": "The Explanation to Section 112(1) provides that for the purposes of petty organised crime, 'theft' includes trick theft, theft from a vehicle, dwelling house or business premises, cargo theft, pick-pocketing, theft through card skimming, shoplifting, and theft of an Automated Teller Machine.",
+            "negative": "Section 111(1) provides that any continuing unlawful activity including kidnapping, robbery, vehicle theft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, or trafficking of persons, drugs, weapons or illicit goods, carried out by an organised crime syndicate, constitutes organised crime."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "What is the minimum and maximum sentence prescribed for petty organised crime under Section 112(2)?",
+            "positive": "Section 112(2) prescribes that whoever commits any petty organised crime shall be punished with imprisonment for a term which shall not be less than one year but which may extend to seven years, and shall also be liable to fine.",
+            "negative": "Section 111(3) provides that whoever abets, attempts, conspires or knowingly facilitates the commission of organised crime, or engages in any act preparatory to organised crime, shall be punished with imprisonment which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "Does selling examination question papers without authorisation fall within the scope of petty organised crime under Section 112?",
+            "positive": "Yes. Section 112(1) expressly lists 'selling of public examination question papers' among the acts which, if committed by a member of a group or gang, either singly or jointly, constitute petty organised crime, along with theft, snatching, cheating, unauthorised selling of tickets, and unauthorised betting or gambling.",
+            "negative": "Section 124(1) addresses voluntarily causing grievous hurt by use of acid, prescribing imprisonment of either description for a term not less than ten years but which may extend to imprisonment for life, and fine."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "How does petty organised crime under Section 112 differ from organised crime under Section 111 in terms of the requirement of violence and prior charge-sheets?",
+            "positive": "Petty organised crime under Section 112 requires only that the offender be a member of a group or gang committing acts such as theft, snatching, cheating, unauthorised ticket-selling or gambling, without requiring proof of violence, threat, intimidation or coercion, and without requiring prior charge-sheets. Organised crime under Section 111, by contrast, requires use of violence, threat of violence, intimidation or coercion for material benefit, and the 'continuing unlawful activity' element requires that more than one charge-sheet has been filed before a competent Court within the preceding ten years.",
+            "negative": "Section 111(1), read with its Explanation, defines 'continuing unlawful activity' as an activity prohibited by law which is a cognizable offence punishable with imprisonment of three years or more, undertaken by a person as a member of, or on behalf of, an organised crime syndicate, in respect of which more than one charge-sheets have been filed before a competent Court within the preceding ten years."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "Is there a fine prescribed in addition to imprisonment for petty organised crime under Section 112?",
+            "positive": "Yes. Section 112(2) provides that whoever commits any petty organised crime shall be punished with imprisonment for a term which shall not be less than one year but which may extend to seven years, and shall also be liable to fine, making fine a mandatory component of the sentence in addition to imprisonment.",
+            "negative": "Section 119(1) provides that whoever voluntarily causes hurt for the purpose of extorting from the sufferer, or from any person interested in the sufferer, any property or valuable security, or of constraining such person to do anything illegal, shall be punished with imprisonment which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "If unauthorised betting is carried out by a single individual acting alone, with no group or gang involvement, would it fall within Section 112's definition of petty organised crime?",
+            "positive": "No. Section 112(1) defines petty organised crime as requiring that the offender be 'a member of a group or gang', acting either singly or jointly as such a member, in committing the listed acts including unauthorised betting or gambling. An individual acting entirely alone, without being a member of any group or gang, would fall outside the definition of petty organised crime under this section.",
+            "negative": "Section 111(1) provides that organised crime may be committed 'by any person or a group of persons acting in concert, singly or jointly, either as a member of an organised crime syndicate or on behalf of such syndicate', by use of violence, threat of violence, intimidation, coercion, or other unlawful means to obtain direct or indirect material benefit."
+        },
+        {
+            "target_section_id": "Section 112",
+            "anchor": "Does cargo theft committed by a gang fall within the petty organised crime provision, or would it instead be treated as organised crime given the commercial scale involved?",
+            "positive": "Cargo theft committed by a member of a group or gang falls within the definition of 'theft' under the Explanation to Section 112(1), and therefore constitutes petty organised crime under Section 112, punishable with imprisonment not less than one year but which may extend to seven years, and fine — unless the activity additionally satisfies the 'continuing unlawful activity' and organised crime syndicate elements of Section 111, in which case the more severe organised crime provisions could apply instead.",
+            "negative": "Section 111(2)(a) provides that whoever commits organised crime shall, if such offence has resulted in the death of any person, be punished with death or imprisonment for life, and shall also be liable to fine which shall not be less than ten lakh rupees."
+        },
+        {
+            "target_section_id": "Section 113",
+            "anchor": "What does a 'terrorist act' mean under BNS Section 113?",
+            "positive": "A terrorist act means doing any act with intent to threaten or likely to threaten the unity, integrity, sovereignty, security or economic security of India or to strike terror in the people, by using bombs, explosives, firearms, chemicals, biological/radioactive means, or by overawing the government through criminal force, or by kidnapping/abducting to compel the Government or international organisations.",
+            "negative": "Organised crime is any continuing unlawful activity by an organised crime syndicate using violence, threat, intimidation or coercion to obtain direct or indirect material benefit."
+        },
+        {
+            "target_section_id": "Section 114",
+            "anchor": "What is the definition of 'hurt' under Section 114 of BNS?",
+            "positive": "Whoever causes bodily pain, disease or infirmity to any person is said to cause hurt.",
+            "negative": "The following kinds of hurt only are designated as 'grievous': emasculation, permanent privation of sight or hearing, privation of any member or joint, permanent disfiguration of head or face, fracture or dislocation of bone or tooth, and hurt endangering life or causing fifteen days of severe bodily pain."
+        },
+        {
+            "target_section_id": "Section 116",
+            "anchor": "What types of hurt are designated as 'grievous' under the BNS?",
+            "positive": "Grievous hurt includes: (a) emasculation; (b) permanent privation of sight of either eye; (c) permanent privation of hearing of either ear; (d) privation of any member or joint; (e) destruction or permanent impairing of any member or joint; (f) permanent disfiguration of the head or face; (g) fracture or dislocation of a bone or tooth; (h) any hurt endangering life or causing fifteen days of severe bodily pain or inability to follow ordinary pursuits.",
+            "negative": "Whoever causes bodily pain, disease or infirmity to any person is said to cause hurt."
+        },
+        {
+            "target_section_id": "Section 119",
+            "anchor": "A kidnapper beats a victim to force their family to transfer property. What offence is this?",
+            "positive": "Voluntarily causing hurt for the purpose of extorting property or valuable security from the sufferer or any person interested in the sufferer, under Section 119(1), is punishable with imprisonment up to ten years and fine. If grievous hurt is caused for the same purpose, punishment extends to life imprisonment or up to ten years and fine.",
+            "negative": "Whoever voluntarily causes hurt for the purpose of extorting a confession or information which may lead to detection of an offence shall be punished with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 120",
+            "anchor": "A police officer tortures a suspect to extract a confession. What offence has he committed?",
+            "positive": "Whoever voluntarily causes hurt for the purpose of extorting from the sufferer any confession or information which may lead to detection of an offence or misconduct shall be punished with imprisonment up to seven years and fine. If grievous hurt is caused, imprisonment may extend to ten years and fine.",
+            "negative": "Whoever voluntarily causes hurt for the purpose of extorting property or valuable security or constraining an illegal act shall be punished with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 124",
+            "anchor": "What is the minimum punishment for throwing acid causing permanent disfigurement?",
+            "positive": "Whoever causes permanent or partial damage or deformity by throwing acid or administering acid, or burns or maims or disfigures or disables any part of the body or causes grievous hurt thereby shall be punished with imprisonment not less than ten years extending to life imprisonment and fine paid to the victim. Attempt to throw acid carries imprisonment of five to seven years and fine.",
+            "negative": "Whoever voluntarily causes grievous hurt by means of any instrument for shooting, stabbing or cutting, or by fire or poison or explosive substance shall be punished with imprisonment for life or not less than one year extending to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 126",
+            "anchor": "What is the difference between wrongful restraint and wrongful confinement?",
+            "positive": "Wrongful restraint (Section 126) is voluntarily obstructing a person from proceeding in any direction they have a right to proceed. Wrongful confinement (Section 127) is restraining a person within circumscribing limits such that they cannot move beyond a defined boundary.",
+            "negative": "Whoever wrongfully confines any person shall be punished with imprisonment up to one year and fine; three or more days of confinement: up to three years; ten or more days: up to five years and fine not less than ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 130",
+            "anchor": "Is pointing a loaded gun at a person without firing an 'assault'?",
+            "positive": "Yes. Whoever makes any gesture or preparation intending or knowing it to be likely that such gesture or preparation will cause any person present to apprehend that he is about to use criminal force to that person commits an assault. Mere words alone do not amount to assault.",
+            "negative": "Whoever intentionally uses force to any person without that person's consent in order to commit an offence, or intending to cause injury, fear or annoyance, uses criminal force."
+        },
+        {
+            "target_section_id": "Section 137",
+            "anchor": "What is the distinction between kidnapping from India and kidnapping from lawful guardianship?",
+            "positive": "Kidnapping from India (Section 137(a)) involves conveying any person beyond the limits of India without consent. Kidnapping from lawful guardianship (Section 137(b)) involves taking or enticing a child or person of unsound mind out of the keeping of the lawful guardian without the guardian's consent.",
+            "negative": "Abduction (Section 138) is compelling any person by force or inducing by deceitful means to go from any place."
+        },
+        {
+            "target_section_id": "Section 140",
+            "anchor": "What is the punishment for kidnapping for ransom?",
+            "positive": "Whoever kidnaps or abducts any person or keeps a person in detention after such kidnapping, and threatens to cause death or hurt or causes death or hurt to compel the Government or any foreign State or any person to do or abstain from doing any act or to pay a ransom, shall be punishable with death or imprisonment for life and fine.",
+            "negative": "Whoever kidnaps or abducts any person in order that such person may be murdered shall be punished with imprisonment for life or rigorous imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 143",
+            "anchor": "Does consent of the victim affect the offence of trafficking?",
+            "positive": "No. The consent of the victim is immaterial in determination of the offence of trafficking under Section 143. Trafficking involves recruiting, transporting, harbouring, transferring or receiving a person for exploitation by threats, force, coercion, abduction, fraud, deception or abuse of power.",
+            "negative": "Whoever, knowing that a person has been trafficked, engages such person for sexual exploitation shall be punished with rigorous imprisonment not less than three years extending to seven years and fine."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 100 – Culpable homicide",
+            "section_b": "Section 101 – Murder",
+            "text_a": "Whoever causes death with intention of causing death, or causing bodily injury likely to cause death, or with knowledge that the act is likely to cause death, commits culpable homicide.",
+            "text_b": "Culpable homicide is murder if done with intention to cause death; or intention to cause bodily injury known to the offender to be likely to cause death; or intention to cause bodily injury sufficient in the ordinary course of nature to cause death; or by an imminently dangerous act without excuse.",
+            "label": "similar",
+            "explanation": "Murder is a subset of culpable homicide — all murder is culpable homicide but not vice versa. Murder requires a more specific or aggravated mental state."
+        },
+        {
+            "section_a": "Section 106 – Causing death by negligence",
+            "section_b": "Section 110 – Attempt to commit culpable homicide",
+            "text_a": "Causing death by rash or negligent act not amounting to culpable homicide: up to five years. Rash driving causing death with fleeing: up to ten years.",
+            "text_b": "Whoever acts with such intention that if death resulted he would be guilty of culpable homicide (not murder) shall be punished with up to three years; if hurt caused, up to seven years.",
+            "label": "different",
+            "explanation": "Section 106 punishes unintentional death through negligence; Section 110 punishes an intentional attempt to commit culpable homicide where the victim survived."
+        },
+        {
+            "section_a": "Section 107 – Abetment of suicide of child/unsound mind",
+            "section_b": "Section 108 – Abetment of suicide (general)",
+            "text_a": "If a child, person of unsound mind, delirious person or intoxicated person commits suicide, the abettor shall be punished with death or life imprisonment or up to ten years.",
+            "text_b": "If any person commits suicide, whoever abets the commission of such suicide shall be punished with imprisonment up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 107 applies to the abetment of suicide of vulnerable persons (incapable of proper consent) and carries a higher potential penalty (death or life); Section 108 covers abetment of suicide of any person in general."
+        },
+        {
+            "section_a": "Section 114 – Hurt (definition)",
+            "section_b": "Section 116 – Grievous hurt (definition)",
+            "text_a": "Hurt: causing bodily pain, disease or infirmity to any person.",
+            "text_b": "Grievous hurt: emasculation, permanent privation of sight/hearing, privation of any member or joint, permanent disfiguration of head/face, fracture/dislocation of bone or tooth, any hurt endangering life or causing fifteen days of severe bodily pain.",
+            "label": "different",
+            "explanation": "Hurt (Section 114) is the broad category; grievous hurt (Section 116) is the severe subset of hurt attracting higher punishment — the eight enumerated categories are exhaustive."
+        },
+        {
+            "section_a": "Section 119 – Hurt/grievous hurt to extort property",
+            "section_b": "Section 120 – Hurt/grievous hurt to extort confession",
+            "text_a": "Voluntarily causing hurt to extort property, valuable security or to constrain illegal act: up to ten years and fine. If grievous hurt: life imprisonment or up to ten years and fine.",
+            "text_b": "Voluntarily causing hurt to extort a confession or information leading to detection of an offence: up to seven years and fine. If grievous hurt: up to ten years and fine.",
+            "label": "similar",
+            "explanation": "Both sections punish coercive hurt but the purposes differ: Section 119 targets extortion of property/compliance; Section 120 targets extraction of confessions or information."
+        },
+        {
+            "section_a": "Section 126 – Wrongful restraint",
+            "section_b": "Section 127 – Wrongful confinement",
+            "text_a": "Wrongful restraint: voluntarily obstructing a person from proceeding in any direction they have a right to proceed. Punishment: simple imprisonment up to one month or fine up to five thousand rupees or both.",
+            "text_b": "Wrongful confinement: restraining a person within circumscribing limits preventing movement beyond a defined boundary. Punishment: up to one year and fine; higher for extended durations.",
+            "label": "similar",
+            "explanation": "Wrongful confinement is the more severe form — it restricts a person to a defined enclosure, whereas wrongful restraint only obstructs movement in one or more directions without complete encirclement."
+        },
+        {
+            "section_a": "Section 137 – Kidnapping",
+            "section_b": "Section 138 – Abduction",
+            "text_a": "Kidnapping: conveying a person outside India without consent (from India); or taking a child/unsound mind person from their lawful guardian without consent (from lawful guardianship).",
+            "text_b": "Abduction: compelling any person by force or inducing any person by deceitful means to go from any place.",
+            "label": "different",
+            "explanation": "Kidnapping is a static offence targeting specific victims (minors, unsound mind) or involving crossing international borders; abduction covers any person taken by force or deceit from any place, regardless of age."
+        },
+        {
+            "section_a": "Section 111 – Organised crime",
+            "section_b": "Section 112 – Petty organised crime",
+            "text_a": "Organised crime: continuing unlawful activity by an organised crime syndicate (using violence, intimidation, coercion) for material benefit — minimum five years to life, fine not less than five lakh rupees.",
+            "text_b": "Petty organised crime: theft, snatching, cheating, unauthorised ticket selling, gambling etc. by a group or gang — minimum one year to seven years and fine.",
+            "label": "different",
+            "explanation": "Section 111 targets serious syndicate-based crime using force and requiring prior charge-sheets; Section 112 targets lower-level group offences without requiring the same syndicate structure or use of violence."
+        },
+        {
+            "section_a": "Section 109 – Attempt to murder",
+            "section_b": "Section 110 – Attempt to commit culpable homicide",
+            "text_a": "Attempt to murder: acting with intention that if death resulted would be murder — up to ten years and fine; if hurt caused, life imprisonment or above.",
+            "text_b": "Attempt to culpable homicide: acting with intention that if death resulted would be culpable homicide not amounting to murder — up to three years or fine; if hurt caused, up to seven years.",
+            "label": "similar",
+            "explanation": "Both sections punish uncompleted killing acts but Section 109 targets murder-level intent (higher mens rea, higher penalty); Section 110 targets culpable-homicide-level intent (lower mens rea, lower penalty)."
+        },
+        {
+            "section_a": "Section 143 – Trafficking",
+            "section_b": "Section 144 – Exploitation of a trafficked person",
+            "text_a": "Trafficking: recruiting, transporting, harbouring or receiving a person for exploitation using threats, force, fraud, abduction, etc. — minimum seven years to ten years (adult), ten years to life (child) and fine.",
+            "text_b": "Exploitation of trafficked person: knowingly engaging a trafficked child for sexual exploitation — minimum five to ten years; trafficked adult — minimum three to seven years and fine.",
+            "label": "different",
+            "explanation": "Section 143 punishes the traffickers (supply side — recruitment, transport, receipt); Section 144 punishes the exploiters (demand side — those who knowingly use trafficked persons)."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "How does murder differ from culpable homicide under the BNS?",
+            "relevant_section": "Section 101",
+            "relevant_text": "Culpable homicide is murder when done with intention to cause death, or with intention to cause bodily injury the offender knows likely to cause death, or with intention to inflict bodily injury sufficient in the ordinary course of nature to cause death, or by an imminently dangerous act without excuse. Five exceptions exist (provocation, private defence excess, public servant, sudden fight, consent).",
+            "distractor_section": "Section 100",
+            "distractor_text": "Culpable homicide is causing death by doing an act with intention of causing death, or causing such bodily injury as likely to cause death, or with knowledge that the act is likely to cause death."
+        },
+        {
+            "query": "What is the punishment for a doctor who negligently causes a patient's death during a medical procedure?",
+            "relevant_section": "Section 106",
+            "relevant_text": "If death is caused by a rash or negligent act done by a registered medical practitioner while performing a medical procedure, the practitioner shall be punished with imprisonment up to two years and fine.",
+            "distractor_section": "Section 100",
+            "distractor_text": "Culpable homicide is causing death with intention of causing death or with knowledge that the act is likely to cause death."
+        },
+        {
+            "query": "What distinguishes wrongful restraint from wrongful confinement?",
+            "relevant_section": "Section 126 and 127",
+            "relevant_text": "Wrongful restraint (S.126): obstructing a person from proceeding in any direction they have a right to — punishment up to one month or fine up to five thousand rupees. Wrongful confinement (S.127): restraining within circumscribing limits so that movement beyond a defined boundary is prevented — punishment up to one year and escalating for longer durations.",
+            "distractor_section": "Section 138",
+            "distractor_text": "Abduction is compelling any person by force or by deceitful means to go from any place."
+        },
+        {
+            "query": "Is the consent of the trafficked victim a valid defence to a trafficking charge?",
+            "relevant_section": "Section 143",
+            "relevant_text": "No. The consent of the victim is immaterial in determination of the offence of trafficking under Section 143(2).",
+            "distractor_section": "Section 144",
+            "distractor_text": "Whoever knowingly engages a trafficked person for sexual exploitation shall be punished with rigorous imprisonment not less than three years extending to seven years and fine."
+        },
+        {
+            "query": "What is the distinction between organised crime and petty organised crime?",
+            "relevant_section": "Section 111 and 112",
+            "relevant_text": "Organised crime (S.111) involves continuing unlawful activity (with prior charge-sheets) by a syndicate using violence, intimidation or coercion for material benefit — minimum five years to life, fine at least five lakh rupees. Petty organised crime (S.112) covers minor offences (theft, snatching, cheating, gambling) by a group — minimum one year to seven years and fine.",
+            "distractor_section": "Section 113",
+            "distractor_text": "Terrorist act: doing any act with intent to threaten the unity, integrity, sovereignty or security of India or to strike terror using explosives, firearms, chemicals or by kidnapping — if causing death: death or life imprisonment; otherwise minimum five years to life."
+        }
+    ]
+}

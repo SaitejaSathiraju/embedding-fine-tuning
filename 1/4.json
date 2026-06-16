@@ -1,0 +1,834 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter IV: Of Abetment, Criminal Conspiracy and Attempt (Sections 45-62)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 45",
+            "anchor": "What are the three modes by which a person can abet a crime under BNS?",
+            "positive": "A person abets the doing of a thing who: (a) instigates any person to do that thing; or (b) engages with one or more persons in any conspiracy for the doing of that thing, if an act or illegal omission takes place in pursuance; or (c) intentionally aids, by any act or illegal omission, the doing of that thing.",
+            "negative": "When two or more persons agree with the common object to do an illegal act, or an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "A person wilfully conceals material facts causing a police officer to arrest the wrong person. Is this abetment by instigation?",
+            "positive": "Yes. A person who by wilful misrepresentation or by wilful concealment of a material fact which he is bound to disclose voluntarily causes or procures a thing to be done, is said to instigate the doing of that thing — and is therefore an abettor.",
+            "negative": "A person who, prior to or at the time of commission of an act, does anything in order to facilitate the commission of that act, is said to aid the doing of that act."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "What distinguishes 'instigation' from 'aiding' as modes of abetment?",
+            "positive": "Instigation involves actively goading, encouraging, or by misrepresentation causing another to commit an act. Aiding means doing anything prior to or at the time of commission of the act in order to facilitate it.",
+            "negative": "Abetment by conspiracy requires engaging with one or more persons in a conspiracy for doing the act, with an act or illegal omission occurring in pursuance of that conspiracy."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "My neighbour kept telling the watchman lies about another tenant so that the watchman would beat him up. Can the neighbour be charged with abetment even though he never touched anyone?",
+            "positive": "Yes, by wilful misrepresentation. A person who, by wilful misrepresentation, or by wilful concealment of a material fact which he is bound to disclose, voluntarily causes or procures, or attempts to cause or procure, a thing to be done, is said to instigate the doing of that thing.",
+            "negative": "A person abets an offence, who abets either the commission of an offence, or the commission of an act which would be an offence if committed by a person capable by law of committing an offence with the same intention or knowledge as that of the abettor."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "Section 45 BNS ingredients of abetment by aid - facilitation prior to or at the time of commission",
+            "positive": "Explanation 2 to Section 45 provides that whoever, either prior to or at the time of the commission of an act, does anything in order to facilitate the commission of that act, and thereby facilitates the commission thereof, is said to aid the doing of that act.",
+            "negative": "Whoever, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence punishable with imprisonment, voluntarily conceals, by any act or illegal omission, the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "If a person merely facilitates a crime AFTER it has already been completed, does that count as 'aiding' under Section 45?",
+            "positive": "No. Under Explanation 2 to Section 45, aiding requires that the act of facilitation be done either prior to or at the time of the commission of the act abetted, and that it actually facilitates the commission of that act. Assistance given only after the act is complete does not fall within this definition of aiding.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "B, a public officer with a warrant to arrest Z, is told by A that C is Z, even though A knows C is not Z, causing A to be apprehended. Which limb of Section 45 covers this illustration?",
+            "positive": "This is the illustration to Explanation 1 of Section 45: B, knowing C is not Z, wilfully represents to A (the officer) that C is Z, thereby intentionally causing A to apprehend C. Here B abets by instigation the apprehension of C.",
+            "negative": "A person abets the doing of a thing who engages with one or more other person or persons in any conspiracy for the doing of that thing, if an act or illegal omission takes place in pursuance of that conspiracy, and in order to the doing of that thing."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "Does Section 45's definition of abetment by conspiracy require the conspiracy itself to be a separate completed crime?",
+            "positive": "No standalone completion is required for the abetment to arise — Section 45(b) only requires that the person engage with one or more other persons in any conspiracy for the doing of the thing, AND that an act or illegal omission takes place in pursuance of that conspiracy and in order to the doing of that thing.",
+            "negative": "When two or more persons agree with the common object to do an illegal act, or an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy, and for serious offences the mere agreement (without any further act) can suffice to constitute the conspiracy offence."
+        },
+        {
+            "target_section_id": "Section 45",
+            "anchor": "Section 45 abetment definition vs Section 61(1) criminal conspiracy definition - how does 'conspiracy' as a mode of abetment differ from 'conspiracy' as a standalone offence?",
+            "positive": "Section 45(b) treats conspiracy merely as one mode of abetting another offence: the abettor must engage in a conspiracy AND an act or illegal omission must take place in pursuance of it. By contrast, Section 61 makes the agreement itself (sometimes with an overt act) a distinct, freestanding offence of criminal conspiracy.",
+            "negative": "When two or more persons agree with the common object to do, or cause to be done, an illegal act, or an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy, subject to the proviso regarding an overt act for non-offence agreements."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "A person instigates a seven-year-old (who cannot be guilty of an offence) to commit murder. Is the instigator guilty of abetment?",
+            "positive": "Yes. It is not necessary that the person abetted should be capable by law of committing an offence, or that he should have the same or any guilty intention or knowledge as the abettor. The abettor is liable to the punishment of the offence as if the child had committed it.",
+            "negative": "Nothing is an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "Does the offence of abetment require that the abetted act actually be committed or cause the intended effect?",
+            "positive": "No. To constitute the offence of abetment it is not necessary that the act abetted should be committed, or that the effect requisite to constitute the offence should be caused. A instigates B to murder C; B refuses — A is still guilty of abetment.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made for its punishment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "Can a person be guilty of abetting an abetment?",
+            "positive": "Yes. The abetment of an offence being an offence, the abetment of such an abetment is also an offence. If A instigates B to instigate C to murder Z, and C commits the murder, both A and B are liable to punishment for murder.",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life shall, if that offence is not committed, be punished with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "My friend tricked a mentally unsound person into setting fire to my shop. The person who actually struck the match has 'committed no offence' due to unsoundness of mind. Can I still get my friend prosecuted?",
+            "positive": "Yes. Under Illustration (c) to Section 46, where A instigates B to set fire to a dwelling-house and B, owing to unsoundness of mind, is incapable of knowing the nature of the act or that it is wrong or contrary to law, B commits no offence — but A is guilty of abetting the offence of setting fire to a dwelling-house and is liable to the punishment provided for that offence.",
+            "negative": "Nothing is an offence which is done by a person who, at the time of doing it, by reason of unsoundness of mind, is incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "Section 46 BNS essential ingredients - what makes a person an 'abettor' of an offence as opposed to merely abetting 'a thing' under Section 45?",
+            "positive": "Section 46 defines an abettor of an offence as a person who abets either the commission of an offence, or the commission of an act which would be an offence if committed by a person capable by law of committing an offence with the same intention or knowledge as that of the abettor. This links the general abetment defined in Section 45 specifically to offences under the Sanhita.",
+            "negative": "A person abets the doing of a thing who instigates any person to do that thing, engages in a conspiracy for the doing of that thing with an act or illegal omission in pursuance thereof, or intentionally aids the doing of that thing by act or illegal omission."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "A induces B to take Z's property believing it belongs to A, so B takes it in good faith and commits no theft. Is A still guilty of abetting theft?",
+            "positive": "Yes. Per Illustration (d) to Explanation 3 of Section 46, A, intending to cause a theft to be committed, instigates B to take property belonging to Z, inducing B to believe it is A's own. B takes it in good faith and commits no theft, but A is guilty of abetting theft and is liable to the same punishment as if B had committed theft.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "Is it necessary for the abettor to have personally conspired or communicated with the person who finally commits the offence, for abetment by conspiracy under Section 46 to be made out?",
+            "positive": "No. Explanation 5 to Section 46 states it is not necessary to the commission of the offence of abetment by conspiracy that the abettor should concert the offence with the person who commits it; it is sufficient if he engages in the conspiracy in pursuance of which the offence is committed.",
+            "negative": "It is immaterial whether the illegal act is the ultimate object of the agreement constituting a criminal conspiracy, or is merely incidental to that object."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "Illustration: A concerts with B a plan to poison Z; B tells C a third person will administer the poison without naming A; C procures and delivers the poison; A administers it and Z dies. Is C liable for murder under Section 46?",
+            "positive": "Yes. Although A and C never conspired directly with each other, C was engaged in the conspiracy in pursuance of which Z was murdered. C has therefore committed the offence of abetment by conspiracy under Section 46 and is liable to the punishment for murder, per Explanation 5 and its illustration.",
+            "negative": "Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life, or rigorous imprisonment for two years or upwards shall, where no express provision is made, be punished in the same manner as if he had abetted such offence."
+        },
+        {
+            "target_section_id": "Section 46",
+            "anchor": "How does the 'abetment of an abetment' principle under Section 46 Explanation 4 differ from a chain of co-conspirators under Section 61 criminal conspiracy?",
+            "positive": "Under Explanation 4 to Section 46, since abetment of an offence is itself an offence, abetting that abetment is also an offence — creating liability up a chain of instigators (A instigates B to instigate C; if C commits the offence, both B and A are liable for it). Section 61, by contrast, deals with persons who are parties to a single agreement with a common object, not a chain of successive instigations.",
+            "negative": "When two or more persons agree with the common object to do, or cause to be done, an illegal act, or an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "A person in India instigates a foreigner abroad to commit murder in that foreign country. Is the person in India guilty of abetment under BNS?",
+            "positive": "Yes. A person abets an offence under the BNS who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India.",
+            "negative": "A person abets an offence under the BNS who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "If someone sends instigating messages from their home in Delhi to a person living in Dubai, urging them to commit a murder in Dubai, can the sender face charges in India?",
+            "positive": "Yes. Under Section 47, a person abets an offence within the meaning of the Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India. The illustration confirms: A, in India, instigates B, a foreigner in country X, to commit a murder in that country — A is guilty of abetting murder.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "Section 47 BNS extraterritorial abetment - essential ingredients for abetment in India of offences committed outside India",
+            "positive": "Section 47 requires: (1) the abetment itself occurs in India, (2) the act abetted takes place without and beyond India, and (3) that act would constitute an offence if it had been committed in India. All three elements together make the person in India guilty of abetting an offence within the meaning of the Sanhita.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "Does Section 47 apply if the act abetted, though done outside India, would NOT be an offence if it had occurred within India?",
+            "positive": "No. Section 47 only covers acts which 'would constitute an offence if committed in India.' If the act abetted would not be an offence under Indian law even when notionally committed in India, the abetment falls outside the scope of Section 47.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "Illustration to Section 47: A, in India, instigates B, a foreigner in country X, to commit a murder in that country. What is A's liability?",
+            "positive": "A is guilty of abetting murder. This is the statutory illustration to Section 47 — A, in India, instigates B, a foreigner in country X, to commit a murder in that country, and A is therefore guilty of abetting murder within the meaning of the Sanhita.",
+            "negative": "Illustration to Section 48: A, in country X, instigates B to commit a murder in India. A is guilty of abetting murder."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "How does Section 47 (abetment in India of offences outside India) differ from Section 48 (abetment outside India for offence in India)?",
+            "positive": "Section 47 covers a person who, while physically in India, abets an act to be done outside India that would be an offence if done in India. Section 48 covers the reverse direction — a person who, while outside India, abets an act to be done in India that would constitute an offence if committed in India. Both extend the territorial reach of abetment liability but in opposite directions.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "Does the foreign country's own law need to criminalise the act for Section 47 to apply to the abettor in India?",
+            "positive": "No express requirement of that kind appears in Section 47 — the test is purely whether the act abetted 'would constitute an offence if committed in India,' regardless of the law of the place where the act is actually to occur.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "search: BNS section abetting murder abroad from within India territorial jurisdiction cross-border",
+            "positive": "**47. Abetment in India of offences outside India.—** A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India.",
+            "negative": "**48. Abetment outside India for offence in India.—** A person abets an offence within the meaning of this Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 47",
+            "anchor": "Is Section 47 itself a punishment-prescribing provision, or does it only establish that abetment 'within the meaning of this Sanhita' has occurred?",
+            "positive": "Section 47 only establishes jurisdictional/definitional coverage — it declares that a person 'abets an offence within the meaning of this Sanhita' when the cross-border conditions are met. The actual punishment for that abetment is then determined under the general abetment-punishment provisions such as Sections 49, 55 or 56, depending on whether the offence abetted is committed.",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "A person sitting abroad instigates someone in India to commit murder. Can they be prosecuted under BNS?",
+            "positive": "Yes. A person abets an offence under the BNS who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India.",
+            "negative": "A person abets an offence under the BNS who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "My relative living overseas has been sending threats and instructions to local goons in India to attack our family business. Can BNS reach someone who never set foot in India?",
+            "positive": "Yes. Under Section 48, a person abets an offence within the meaning of the Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India. The illustration confirms: A, in country X, instigates B to commit a murder in India — A is guilty of abetting murder.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "Section 48 BNS essential ingredients - abetment outside India for offence committed in India, extraterritorial criminal liability",
+            "positive": "Section 48 requires: (1) the abetment occurs without and beyond India, (2) the act abetted is to take place in India, and (3) that act would constitute an offence if committed in India. Together these elements render the person abroad guilty of abetting an offence within the meaning of the Sanhita.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "If the act instigated from abroad, had it occurred in India, would not amount to a criminal offence under Indian law, does Section 48 still apply?",
+            "positive": "No. Section 48 is limited to acts in India 'which would constitute an offence if committed in India.' If the instigated act would not be an offence under the Sanhita even when committed in India, Section 48 does not bring the foreign abettor within the meaning of abetment under this Sanhita.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "Illustration to Section 48: A, in country X, instigates B to commit a murder in India. What is A's liability under BNS?",
+            "positive": "A is guilty of abetting murder. This is the statutory illustration to Section 48 — A, in country X, instigates B to commit a murder in India, and A is therefore guilty of abetting murder within the meaning of the Sanhita, even though A never entered India.",
+            "negative": "Illustration to Section 47: A, in India, instigates B, a foreigner in country X, to commit a murder in that country. A is guilty of abetting murder."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "Compare Section 48 with Section 47 in terms of where the abettor is physically located when the abetment takes place.",
+            "positive": "Section 48 applies where the abettor is physically without and beyond India at the time of abetting, but the act abetted is to occur in India and would be an offence if committed in India. Section 47 is the mirror image — the abettor is in India, but the act abetted occurs outside India.",
+            "negative": "A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "Once a foreign-based abettor is brought within the meaning of abetment under Section 48, which provisions determine the actual sentence?",
+            "positive": "Section 48 only establishes that the conduct amounts to abetment 'within the meaning of this Sanhita.' The actual punishment is then determined by the general abetment provisions — for example Section 49 (if the offence is committed in consequence and no express provision exists), or Section 55/56 (if the offence is not committed), depending on the offence abetted.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "search: BNS provision foreign national abroad instigating crime to be committed inside India jurisdiction",
+            "positive": "**48. Abetment outside India for offence in India.—** A person abets an offence within the meaning of this Sanhita who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India.",
+            "negative": "**47. Abetment in India of offences outside India.—** A person abets an offence within the meaning of this Sanhita who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "target_section_id": "Section 48",
+            "anchor": "Does Section 48 require that the person abetting be an Indian citizen?",
+            "positive": "No. Section 48 does not impose any citizenship requirement on the abettor — it applies to 'a person' who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India, regardless of the abettor's nationality.",
+            "negative": "A person abets the doing of a thing who instigates any person to do that thing, engages in a conspiracy for the doing of that thing with an act or illegal omission in pursuance thereof, or intentionally aids the doing of that thing by act or illegal omission."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "What punishment does an abettor receive when the abetted offence is actually committed?",
+            "positive": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence is not committed, be punished with imprisonment for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "My brother told a friend to give false evidence in court, and the friend went ahead and lied to the judge. What punishment does my brother face for instigating this?",
+            "positive": "Per Illustration (a) to Section 49, A instigates B to give false evidence; B, in consequence of the instigation, commits that offence. A is guilty of abetting that offence and is liable to the same punishment as B — i.e., the punishment provided for the offence of giving false evidence.",
+            "negative": "Whoever abets an offence punishable with death or imprisonment for life shall, if that offence is not committed in consequence of the abetment, be punished with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "Section 49 BNS - meaning of 'committed in consequence of the abetment' as per the Explanation",
+            "positive": "The Explanation to Section 49 provides that an act or offence is said to be committed in consequence of abetment when it is committed in consequence of the instigation, or in pursuance of the conspiracy, or with the aid which constitutes the abetment.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "A and B conspire to poison Z; A procures the poison and gives it to B, who administers it to Z in A's absence, causing Z's death. What is A's liability under Section 49?",
+            "positive": "Per Illustration (b) to Section 49, B is guilty of murder, and A is guilty of abetting that offence by conspiracy and is liable to the punishment for murder — because the murder was committed in pursuance of the conspiracy, satisfying the 'committed in consequence of the abetment' requirement.",
+            "negative": "When two or more persons agree with the common object to do, or cause to be done, an illegal act, such an agreement is designated a criminal conspiracy, and a party to a conspiracy to commit an offence punishable with death or life imprisonment is punished as if he had abetted such offence."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "Does Section 49 apply if some OTHER section of the BNS already prescribes a specific punishment for abetting that particular offence?",
+            "positive": "No. Section 49 is a residuary/general provision — it applies only where 'no express provision is made by this Sanhita for the punishment of such abetment.' If a specific section (such as Section 55, 56 or 57) expressly covers the abetment in question, that specific provision governs instead of Section 49.",
+            "negative": "Whoever abets the commission of an offence punishable by the public generally or by any number or class of persons exceeding ten shall be punished with imprisonment of either description for a term which may extend to seven years and with fine."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "Section 49 vs Section 55: both deal with abetment punishment, what is the key triggering distinction between them?",
+            "positive": "Section 49 applies where the act abetted IS committed in consequence of the abetment and no express provision exists for punishing that abetment — the abettor gets the same punishment as for the offence itself. Section 55, by contrast, applies where the offence abetted (punishable with death or life imprisonment) is NOT committed, prescribing a separate scale of punishment (up to seven years, or fourteen if hurt is caused).",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "If A instigates B to commit theft, and B actually commits the theft as a direct result, what punishment does A face under the general rule?",
+            "positive": "Under Section 49, since the act abetted (theft) was committed in consequence of the abetment and no express provision exists in the Sanhita specifically punishing such abetment of theft, A shall be punished with the punishment provided for the offence of theft itself.",
+            "negative": "A person abets an offence, who abets either the commission of an offence, or the commission of an act which would be an offence, if committed by a person capable by law of committing an offence with the same intention or knowledge as that of the abettor."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "search: BNS section punishment abettor when offence actually committed general rule same punishment as principal",
+            "positive": "**49. Punishment of abetment if act abetted is committed in consequence and where no express provision is made for its punishment.—** Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence.",
+            "negative": "**55. Abetment of offence punishable with death or imprisonment for life.—** Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 49",
+            "anchor": "Under Section 49, is the abettor's punishment necessarily identical to the punishment actually imposed on the principal offender, or to the punishment 'provided for the offence' in the abstract?",
+            "positive": "Section 49 ties the abettor's punishment to 'the punishment provided for the offence' — i.e., the punishment prescribed by the Sanhita for that offence in general, not necessarily the specific sentence handed down to the principal in a given case.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "A abets B to commit hurt; B commits grievous hurt with a different intention. What is A's liability?",
+            "positive": "The abettor shall be punished with the punishment provided for the offence which would have been committed if the act had been done with the abettor's intention or knowledge — not with the principal's different intention.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done in the same manner as if he had directly abetted it — provided the act done was a probable consequence of the abetment."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "I asked someone to merely scare my rival by waving a knife around, but he ended up stabbing the rival out of his own personal grudge with intent to kill. What punishment do I face as the instigator?",
+            "positive": "Under Section 50, since the person abetted (the principal) acted with a different intention or knowledge from that of the abettor, the abettor shall be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other — i.e., based on the abettor's own intention (causing fear/hurt), not the principal's intention to kill.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "Section 50 BNS essential ingredients - punishment of abetment where person abetted acts with different intention or knowledge",
+            "positive": "Section 50 requires: (1) the abettor abets the commission of an offence; (2) the person abetted does THE SAME act, but with a different intention or knowledge than that of the abettor. In such a case, the abettor is punished as if the act had been done with the abettor's own intention or knowledge and with no other.",
+            "negative": "Whoever attempts to commit an offence punishable by this Sanhita with imprisonment for life or imprisonment, and in such attempt does any act towards the commission of the offence, shall be punished with imprisonment for a term which may extend to one-half of the imprisonment provided for that offence."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "Does Section 50 apply when the principal performs a physically DIFFERENT act than the one abetted, or only when the same act is done with a different mental state?",
+            "positive": "Section 50 applies specifically where the person abetted does THE ACT (the same physical act) but 'with a different intention or knowledge from that of the abettor.' Where the principal instead performs a physically different act altogether, that scenario is governed by Section 51, not Section 50.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "Section 50 (different intention, same act) vs Section 51 (different act done) - how do these two abetment-liability provisions differ in scope?",
+            "positive": "Section 50 governs cases where the person abetted does the SAME act that was abetted, but with a different intention or knowledge — the abettor is punished according to his own (the abettor's) intention or knowledge. Section 51 governs cases where the person abetted does a DIFFERENT act altogether from the one abetted — the abettor is liable for that different act only if it was a probable consequence of the abetment and was committed under the influence of the instigation, aid, or conspiracy.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it: Provided that the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "If A abets B to wound C intending only to injure him, but B acts with the intention to kill and C dies, is A liable for murder under Section 50?",
+            "positive": "No, not under Section 50 as such. Section 50 punishes the abettor based on the intention or knowledge of the ABETTOR — i.e., A would be liable for the offence that would have been committed had the act been done with A's intention (causing hurt), not B's intention (to kill). A's potential liability for the death itself would instead fall to be considered under Section 53, which deals with an abettor's liability for an unintended effect that he knew was likely.",
+            "negative": "When an act is abetted with the intention on the part of the abettor of causing a particular effect, and an act for which the abettor is liable in consequence of the abetment causes a different effect from that intended by the abettor, the abettor is liable for the effect caused in the same manner as if he had abetted the act with the intention of causing that effect, provided he knew that the act abetted was likely to cause that effect."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "search: BNS abettor punished according to own intention when person abetted has different mens rea",
+            "positive": "**50. Punishment of abetment if person abetted does act with different intention from that of abettor.—** Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other.",
+            "negative": "**53. Liability of abettor for an effect caused by act abetted different from that intended by abettor.—** When an act is abetted with the intention on the part of the abettor of causing a particular effect, and an act for which the abettor is liable in consequence of the abetment causes a different effect from that intended by the abettor, the abettor is liable for the effect caused."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "Under Section 50, is it the abettor's intention or the principal offender's intention that determines the OFFENCE for which the abettor is punished?",
+            "positive": "It is the abettor's own intention or knowledge that determines the offence for which he is punished. Section 50 expressly directs punishment 'for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other' — disregarding the different intention or knowledge actually held by the person abetted.",
+            "negative": "A person abets an offence, who abets either the commission of an offence, or the commission of an act which would be an offence, if committed by a person capable by law of committing an offence with the same intention or knowledge as that of the abettor."
+        },
+        {
+            "target_section_id": "Section 50",
+            "anchor": "A hires B to deliver a 'warning beating' to C, intending only minor hurt; B, harbouring a separate grudge, intends grievous hurt and inflicts it. How is A's liability assessed?",
+            "positive": "A is to be punished under Section 50 as if the act had been done with A's own intention (minor hurt) and with no other — A is liable for the offence corresponding to simple hurt (A's intended offence), not the grievous hurt offence that B actually intended and committed.",
+            "negative": "If the act for which the abettor is liable under section 51 is committed in addition to the act abetted, and constitutes a distinct offence, the abettor is liable to punishment for each of the offences."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "A instigates B to burn Z's house; B burns the house and also commits theft. Is A guilty of abetting the theft?",
+            "positive": "No. When an act different from the one abetted is done, the abettor is liable only if that different act was a probable consequence of the abetment. The theft was a distinct act and not a probable consequence of abetting arson, so A is not liable for the theft.",
+            "negative": "The abettor shall be punished with the punishment for the offence which would have been committed if the act had been done with the abettor's intention."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "I gave a child some poison and told her to put it in Z's food, but by mistake the child poisoned Y's food instead (which was sitting right next to Z's). Am I liable for poisoning Y?",
+            "positive": "Yes, if the child was acting under the influence of your instigation and putting the poison into Y's food was, under the circumstances, a probable consequence of the abetment. Per Illustration (a) to Section 51, you would be liable in the same manner and to the same extent as if you had instigated the child to put the poison into Y's food.",
+            "negative": "When an act is abetted with the intention on the part of the abettor of causing a particular effect, and an act for which the abettor is liable causes a different effect from that intended, the abettor is liable for the effect caused, provided he knew that the act abetted was likely to cause that effect."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "Section 51 BNS essential ingredients - liability of abettor when act abetted differs from act actually done, and the proviso conditions",
+            "positive": "Section 51 provides that when an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it: Provided that the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment.",
+            "negative": "If the act for which the abettor is liable under section 51 is committed in addition to the act abetted, and constitute a distinct offence, the abettor is liable to punishment for each of the offences."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "A instigates B and C to break into a house at midnight for robbery and supplies them with arms; resisted by Z, they murder Z. Is A liable for the murder under Section 51?",
+            "positive": "Yes, if the murder was the probable consequence of the abetment. Per Illustration (c) to Section 51, A instigates B and C to break into an inhabited house at midnight for robbery and provides them with arms; B and C, resisted by Z, murder Z — if that murder was a probable consequence of the abetment (armed night-time robbery), A is liable to the punishment provided for murder.",
+            "negative": "If the act for which the abettor is liable under section 51 is committed in addition to the act abetted, and constitute a distinct offence, the abettor is liable to punishment for each of the offences."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "What two conjunctive conditions must be satisfied under the proviso to Section 51 before an abettor becomes liable for a different act actually done?",
+            "positive": "The proviso to Section 51 requires that: (1) the act done was a probable consequence of the abetment, AND (2) it was committed under the influence of the instigation, or with the aid, or in pursuance of the conspiracy which constituted the abetment. Both conditions must be satisfied for the abettor to be liable for the different act.",
+            "negative": "Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "Section 51 (different act done) vs Section 52 (cumulative punishment) - how do these two sections interact when the abettor is liable for both the abetted act and the act actually done?",
+            "positive": "Section 51 establishes the abettor's liability for a different act actually done, where that act was a probable consequence of the abetment. Section 52 then addresses the situation where THAT different act (for which the abettor is liable under Section 51) is committed IN ADDITION to the act abetted and constitutes a distinct offence — in such a case the abettor is liable to punishment for each of the offences, i.e., cumulatively.",
+            "negative": "If the act for which the abettor is liable under section 51 is committed in addition to the act abetted, and constitute a distinct offence, the abettor is liable to punishment for each of the offences."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "search: BNS provision abettor liable for different act done probable consequence proviso instigation conspiracy aid",
+            "positive": "**51. Liability of abettor when one act abetted and different act done.—** When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it: Provided that the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment.",
+            "negative": "**50. Punishment of abetment if person abetted does act with different intention from that of abettor.—** Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "If the 'different act done' was NOT a probable consequence of the abetment, can the abettor still be held liable for it under Section 51?",
+            "positive": "No. The proviso to Section 51 makes liability for the different act conditional on it being a probable consequence of the abetment AND being committed under the influence of the instigation or with the aid or in pursuance of the conspiracy. If the different act was not a probable consequence (e.g., a wholly distinct and unconnected act, like the theft in Illustration (b)), the abettor is not liable for it under Section 51.",
+            "negative": "A instigates B to burn Z's house, B sets fire to the house and at the same time commits theft of property there. A, though guilty of abetting the burning of the house, is not guilty of abetting the theft; for the theft was a distinct act, and not a probable consequence of the burning."
+        },
+        {
+            "target_section_id": "Section 51",
+            "anchor": "Does Section 51 require the abettor to have foreseen or known the specific different act that was eventually done?",
+            "positive": "Section 51 does not require proof that the abettor specifically foresaw the exact different act; the test is objective — whether the act done was a 'probable consequence' of the abetment in the circumstances, and was committed under the influence of the instigation, aid, or conspiracy. This is distinct from Section 53, which turns on the abettor's actual knowledge that the act abetted was likely to cause a different effect.",
+            "negative": "When an act is abetted with the intention on the part of the abettor of causing a particular effect, and an act for which the abettor is liable in consequence of the abetment causes a different effect from that intended by the abettor, the abettor is liable for the effect caused in the same manner and to the same extent as if he had abetted the act with the intention of causing that effect, provided he knew that the act abetted was likely to cause that effect."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "A instigates B to cause grievous hurt to Z. Z dies. What is A's liability if A knew grievous hurt was likely to cause death?",
+            "positive": "A is liable for the effect actually caused (death) in the same manner as if he had abetted murder — because he knew that the act abetted was likely to cause that effect (death), even if he intended only grievous hurt.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done if it was a probable consequence of the abetment and committed under the influence of instigation."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "I asked someone to just rough up my opponent so he'd be scared off, but didn't think it would kill him. He died from the beating. Since I never intended his death, am I off the hook for murder?",
+            "positive": "Not necessarily. Under Section 53, where an act is abetted with intent to cause a particular effect, and the act for which the abettor is liable causes a DIFFERENT effect from that intended, the abettor is liable for the effect actually caused (here, death) in the same manner as if he had abetted it with that intention — PROVIDED he knew that the act abetted was likely to cause that effect (death).",
+            "negative": "Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "Section 53 BNS essential ingredients - liability of abettor for an unintended effect different from that intended",
+            "positive": "Section 53 requires: (1) an act is abetted with the intention on the part of the abettor of causing a particular effect; (2) the act for which the abettor is liable in consequence of the abetment causes a DIFFERENT effect from that intended; and (3) the abettor knew that the act abetted was likely to cause that different effect. If all three are satisfied, the abettor is liable for the effect actually caused as if he had abetted it with that intention.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it: Provided that the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "What is the critical knowledge requirement that triggers liability under Section 53, and how does it differ from the 'probable consequence' test under Section 51?",
+            "positive": "Section 53 requires that the abettor 'knew that the act abetted was likely to cause that effect' — a subjective knowledge standard tied to a different EFFECT/result of the same act abetted. Section 51, by contrast, applies an objective 'probable consequence' test tied to a different ACT being done (not merely a different effect of the same act), without necessarily requiring the abettor's actual knowledge.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "Does Section 53 apply where the act abetted and the act actually performed are the SAME act, but the RESULT/effect differs from what the abettor intended?",
+            "positive": "Yes. Section 53 specifically governs the situation where the same act abetted is performed, but it causes a different EFFECT from that intended by the abettor — for example, abetting grievous hurt that results in death. This is distinct from Section 51, which deals with a different ACT being performed altogether.",
+            "negative": "When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it: Provided that the act done was a probable consequence of the abetment, and was committed under the influence of the instigation, or with the aid or in pursuance of the conspiracy which constituted the abetment."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "If A instigates B to cause grievous hurt to Z, but A had NO reason to know that grievous hurt could cause Z's death, and Z dies — is A liable for murder under Section 53?",
+            "positive": "No. The illustration to Section 53 expressly conditions the abettor's liability for murder on the abettor having known that the grievous hurt abetted was likely to cause death — 'if A knew that the grievous hurt abetted was likely to cause death, A is liable to be punished with the punishment provided for murder.' Absent that knowledge, Section 53 would not extend A's liability to murder.",
+            "negative": "Nothing is an offence merely because it is done with the knowledge that it is likely to cause death, if it is done without any criminal intention to cause death, and in good faith for the purpose of preventing other harm to person or property."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "search: BNS section abettor liable for unintended graver consequence death resulting from abetted grievous hurt knowledge requirement",
+            "positive": "**53. Liability of abettor for an effect caused by act abetted different from that intended by abettor.—** When an act is abetted with the intention on the part of the abettor of causing a particular effect, and an act for which the abettor is liable in consequence of the abetment, causes a different effect from that intended by the abettor, the abettor is liable for the effect caused, in the same manner and to the same extent as if he had abetted the act with the intention of causing that effect, provided he knew that the act abetted was likely to cause that effect.",
+            "negative": "**51. Liability of abettor when one act abetted and different act done.—** When an act is abetted and a different act is done, the abettor is liable for the act done, in the same manner and to the same extent as if he had directly abetted it, provided the act done was a probable consequence of the abetment."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "How does the illustration to Section 53 (grievous hurt resulting in death) demonstrate the operation of the knowledge proviso?",
+            "positive": "The illustration to Section 53 states: A instigates B to cause grievous hurt to Z. B, in consequence of the instigation, causes grievous hurt to Z. Z dies in consequence. Here, if A knew that the grievous hurt abetted was likely to cause death, A is liable to be punished with the punishment provided for murder — demonstrating that the abettor's liability escalates from grievous hurt to murder solely because of his knowledge of the likely fatal consequence.",
+            "negative": "A instigates B to murder Z. The offence is not committed. If B had murdered Z, he would have been subject to the punishment of death or imprisonment for life. Therefore, A is liable to imprisonment for a term which may extend to seven years and also to a fine."
+        },
+        {
+            "target_section_id": "Section 53",
+            "anchor": "Section 53 vs Section 50 - both relate to a divergence between the abettor's intention and the actual outcome; what is the key conceptual difference?",
+            "positive": "Section 50 deals with a divergence in the PRINCIPAL's intention or knowledge (the person abetted acts with a different intention than the abettor), and the abettor is punished according to the abettor's OWN intention. Section 53 deals with a divergence in the RESULTING EFFECT of the abetted act (a different effect than the abettor intended occurs), and the abettor is liable for that actual effect — but only if the abettor knew such an effect was likely.",
+            "negative": "Whoever abets the commission of an offence shall, if the person abetted does the act with a different intention or knowledge from that of the abettor, be punished with the punishment provided for the offence which would have been committed if the act had been done with the intention or knowledge of the abettor and with no other."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "A instigates B to commit murder but B does not commit it. What is A's punishment?",
+            "positive": "Whoever abets an offence punishable with death or imprisonment for life, if that offence is not committed, shall be punished with imprisonment which may extend to seven years and fine. If hurt is caused in consequence of the abetment, the imprisonment may extend to fourteen years and fine.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed, be punished with imprisonment for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "My cousin tried to convince a hitman to kill our uncle for inheritance, but the hitman backed out and nothing happened. The hitman ended up roughing up our uncle a bit during the conversation though. What punishment could my cousin face?",
+            "positive": "Under Section 55, since my cousin abetted an offence (murder) punishable with death or imprisonment for life, but the murder was not committed, he would ordinarily face imprisonment up to seven years and fine. However, since hurt was caused to the uncle in consequence of the abetment, the punishment may extend to imprisonment for fourteen years and fine.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "Section 55 BNS essential ingredients - abetment of offence punishable with death or life imprisonment where offence not committed",
+            "positive": "Section 55 requires: (1) the offence abetted is one punishable with death or imprisonment for life; (2) that offence is NOT committed in consequence of the abetment; and (3) no express provision is made under the Sanhita for punishing such abetment. Where these conditions are met, the abettor faces imprisonment up to seven years and fine, enhanced to up to fourteen years and fine if any act for which the abettor is liable causes hurt to any person.",
+            "negative": "Whoever abets an offence punishable with death or imprisonment for life shall, if that offence is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "Does Section 55 apply to ALL offences, or only to offences carrying death or life imprisonment as punishment?",
+            "positive": "Section 55 applies ONLY to abetment of an offence 'punishable with death or imprisonment for life.' Abetment of offences punishable merely with imprisonment (of any other description), where the offence is not committed, falls instead under Section 56, which prescribes a proportional punishment (one-fourth, or one-half for duty-bound public servants).",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence; or with such fine as is provided for that offence, or with both."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "Illustration to Section 55: A instigates B to murder Z, the offence is not committed, and no hurt is caused to Z. What is A's punishment?",
+            "positive": "Per the illustration to Section 55, since B had murdered Z he would have been subject to death or life imprisonment; therefore A, having abetted that offence which was not committed, is liable to imprisonment for a term which may extend to seven years and also to a fine. (If hurt had been caused to Z in consequence of the abetment, A would be liable to imprisonment extending to fourteen years and fine.)",
+            "negative": "Whoever attempts to commit an offence punishable by this Sanhita with imprisonment for life or imprisonment, and in such attempt does any act towards the commission of the offence, shall be punished with imprisonment for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "What is the enhancing factor under Section 55 that doubles the maximum imprisonment from seven years to fourteen years?",
+            "positive": "Under Section 55, if any act for which the abettor is liable in consequence of the abetment, and which causes hurt to any person, is done, the abettor shall be liable to imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine — as against the baseline seven-year maximum where no such hurt is caused.",
+            "negative": "If the act for which the abettor is liable under section 51 is committed in addition to the act abetted, and constitute a distinct offence, the abettor is liable to punishment for each of the offences."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "search: BNS punishment abetting murder or life imprisonment offence not committed seven years fourteen years hurt caused",
+            "positive": "**55. Abetment of offence punishable with death or imprisonment for life.—** Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; and if any act for which the abettor is liable in consequence of the abetment, and which causes hurt to any person, is done, the abettor shall be liable to imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine.",
+            "negative": "**56. Abetment of offence punishable with imprisonment.—** Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "Section 55 (offence not committed) vs Section 49 (offence committed) - both relate to abetment of capital/life-imprisonment offences, but how do they diverge?",
+            "positive": "Section 49 is the residual provision applying when the offence abetted IS committed in consequence of the abetment (and no express provision exists), making the abettor liable to the SAME punishment as for the offence itself (e.g., death or life imprisonment for murder). Section 55 applies specifically when such a serious offence is NOT committed, capping the abettor's liability at seven years (or fourteen if hurt is caused) — a markedly lesser punishment reflecting the offence's non-completion.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 55",
+            "anchor": "If A abets B to commit dacoity with murder (an offence punishable with death/life imprisonment) but B is arrested before doing anything, and a bystander is injured during B's arrest by police (unrelated to A's abetment), is A liable for the enhanced fourteen-year punishment under Section 55?",
+            "positive": "No. The enhancement to fourteen years under Section 55 applies only where the hurt is caused by 'any act for which the abettor is liable in consequence of the abetment' — i.e., hurt connected to the abetted conduct itself. Hurt caused incidentally by police during an unrelated arrest, with no causal link to the abetment, would not trigger the enhanced fourteen-year provision; A would remain subject to the baseline seven-year maximum.",
+            "negative": "A public servant whose duty it is to prevent an offence and who abets it shall, if the offence is not committed, be punished with imprisonment for a term which may extend to one-half of the longest term provided for that offence and fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "A police officer abets a robbery but no robbery occurs. What is the officer's liability under Section 56?",
+            "positive": "A public servant whose duty it is to prevent an offence and who abets it shall, if the offence is not committed, be punished with imprisonment for a term which may extend to one-half of the longest term provided for that offence and fine.",
+            "negative": "Whoever abets an offence punishable with death or imprisonment for life, if that offence is not committed, shall be punished with imprisonment which may extend to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "Someone tried to convince me to give false evidence in a property dispute, but I refused and never did it. What punishment can the instigator face for this failed attempt?",
+            "positive": "Per Illustration (a) to Section 56, A instigates B to give false evidence; if B does not give false evidence, A has nevertheless committed the offence defined in Section 56 and is punishable with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence, or with fine, or with both.",
+            "negative": "Whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten, shall be punished with imprisonment of either description for a term which may extend to seven years and with fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "Section 56 BNS essential ingredients - abetment of offence punishable with imprisonment, offence not committed, public-servant enhancement",
+            "positive": "Section 56 requires: (1) the offence abetted is punishable with imprisonment (any description, not death/life); (2) the offence is NOT committed in consequence of the abetment; and (3) no express provision exists for punishing such abetment. The base punishment is imprisonment up to one-fourth of the longest term provided for the offence, or fine, or both. If the abettor OR the person abetted is a public servant whose duty it is to prevent the offence, the punishment is enhanced to up to one-half of the longest term, or fine, or both.",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; and if any act for which the abettor is liable causes hurt to any person, the abettor shall be liable to imprisonment for a term which may extend to fourteen years."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "Illustration (c) to Section 56: B abets the commission of robbery by A, a police officer whose duty it is to prevent that offence, but the robbery is not committed. What is B's liability?",
+            "positive": "Though the robbery is not committed, B is liable to one-half of the longest term of imprisonment provided for the offence of robbery, and also to fine — because the person abetted (A, a police officer) is a public servant whose duty it was to prevent the offence, triggering the enhanced punishment under Section 56.",
+            "negative": "A, a police officer, whose duty it is to prevent robbery, abets the commission of robbery. Here, though the robbery be not committed, A is liable to one-half of the longest term of imprisonment provided for that offence, and also to fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "Under Section 56, does the public-servant enhancement apply only when the public servant is the ABETTOR, or also when the public servant is the PERSON ABETTED?",
+            "positive": "The enhancement applies in BOTH situations. Section 56 expressly states 'if the abettor OR the person abetted is a public servant, whose duty it is to prevent the commission of such offence' — covering both Illustration (b) where the public servant A is the abettor, and Illustration (c) where the public servant A is the person abetted by B.",
+            "negative": "Whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten, shall be punished with imprisonment of either description for a term which may extend to seven years and with fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "Section 56 (imprisonment-only offences, not committed) vs Section 55 (death/life offences, not committed) - what is the structural difference in how punishment is calculated?",
+            "positive": "Section 55 prescribes a FIXED ceiling (up to seven years, or fourteen if hurt is caused) regardless of the maximum punishment for the underlying capital/life offence. Section 56, by contrast, prescribes a PROPORTIONAL punishment — one-fourth of the longest term provided for the offence abetted (or one-half where a duty-bound public servant is involved) — scaling with the severity of the underlying offence.",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "search: BNS abetment offence punishable with imprisonment not committed one-fourth one-half public servant duty to prevent",
+            "positive": "**56. Abetment of offence punishable with imprisonment.—** Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence; or with such fine as is provided for that offence, or with both; and if the abettor or the person abetted is a public servant, whose duty it is to prevent the commission of such offence, the abettor shall be punished with imprisonment of any description provided for that offence, for a term which may extend to one-half of the longest term provided for that offence, or with such fine as is provided for the offence, or with both.",
+            "negative": "**60. Concealing design to commit offence punishable with imprisonment.—** Whoever, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence punishable with imprisonment, voluntarily conceals the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 56",
+            "anchor": "If the maximum imprisonment for an offence is twelve years, and Section 56 applies because a duty-bound public servant abetted it but the offence was not committed, what is the maximum sentence the abettor could face?",
+            "positive": "Where the abettor or the person abetted is a public servant whose duty it is to prevent the offence, Section 56 allows imprisonment up to one-half of the longest term provided for the offence. For an offence with a twelve-year maximum, one-half would be six years, in addition to or in lieu of such fine as is provided for the offence.",
+            "negative": "Whoever attempts to commit an offence punishable by this Sanhita with imprisonment for life or imprisonment, and in such attempt does any act towards the commission of the offence, shall be punished with imprisonment for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence, or with such fine as is provided for the offence, or with both."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "A person posts a public placard inciting a large group to attack another community. What offence is committed?",
+            "positive": "Whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten shall be punished with imprisonment which may extend to seven years and fine.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Someone circulated a WhatsApp message to a large community group urging members to vandalize a rival group's shops during a procession. Even if no one acts on it, is this an offence?",
+            "positive": "Yes, potentially. Section 57 punishes whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten, with imprisonment of either description for a term which may extend to seven years and with fine — the offence under Section 57 is constituted by the act of abetment to such a large group, independent of whether the abetted offence is ultimately committed.",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Section 57 BNS essential ingredients - abetment of offence by the public generally or by a group exceeding ten persons",
+            "positive": "Section 57 requires that the abetment be directed at (1) the public generally, or (2) any number or class of persons EXCEEDING TEN. If this numerical/class threshold is met, the punishment is imprisonment of either description for a term which may extend to seven years, together with fine.",
+            "negative": "A public servant whose duty it is to prevent an offence and who abets it shall, if the offence is not committed, be punished with imprisonment for a term which may extend to one-half of the longest term provided for that offence and fine."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "If a placard instigates exactly ten people (not more than ten) to attack a rival sect, does Section 57 apply?",
+            "positive": "No, strictly on the wording. Section 57 applies to abetment of an offence 'by the public generally or by any number or class of persons exceeding ten' — a group of exactly ten, not exceeding ten, would fall outside the literal threshold of Section 57, though the abetment could still be punishable under other general abetment provisions such as Sections 49, 55 or 56 depending on the offence and outcome.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, and no express provision is made under this Sanhita for the punishment of such abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Illustration to Section 57: A affixes a placard in a public place instigating a sect of more than ten members to attack an adverse sect's procession. What offence has A committed?",
+            "positive": "A has committed the offence defined in Section 57 — abetting the commission of an offence by a number or class of persons exceeding ten — and is punishable with imprisonment of either description for a term which may extend to seven years and with fine.",
+            "negative": "Whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten, shall be punished with imprisonment of either description for a term which may extend to seven years and with fine."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Section 57 (abetment of a large group/public) vs Section 49 (general abetment punishment) - why might Section 57 apply 'where no express provision' language NOT be needed even though the act is also abetment?",
+            "positive": "Section 57 itself IS the express provision for abetment directed at the public generally or a group exceeding ten persons — it prescribes its own fixed punishment (up to seven years and fine) without reference to whether the offence abetted is committed. This makes Section 57 an express provision that would take precedence over the residuary Section 49 (which applies only 'where no express provision is made').",
+            "negative": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "search: BNS provision punishing incitement placard public sect more than ten persons seven years imprisonment fine",
+            "positive": "**57. Abetting commission of offence by public or by more than ten persons.—** Whoever abets the commission of an offence by the public generally or by any number or class of persons exceeding ten, shall be punished with imprisonment of either description for a term which may extend to seven years and with fine.",
+            "negative": "**58. Concealing design to commit offence punishable with death or imprisonment for life.—** Whoever intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence punishable with death or imprisonment for life, voluntarily conceals by any act or omission, or by the use of encryption or any other information hiding tool, the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Does Section 57's punishment depend on the severity of the underlying offence that was abetted, the way Sections 55 and 56 do?",
+            "positive": "No. Section 57 prescribes a single fixed punishment — imprisonment of either description for a term which may extend to seven years and fine — based purely on the fact that the abetment was directed at the public generally or a group exceeding ten persons. Unlike Section 55 (death/life offences) or Section 56 (proportional to the offence's longest term), Section 57's punishment does not vary with the gravity of the offence abetted.",
+            "negative": "Whoever abets an offence punishable with imprisonment shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment of any description provided for that offence for a term which may extend to one-fourth part of the longest term provided for that offence; or with such fine as is provided for that offence, or with both."
+        },
+        {
+            "target_section_id": "Section 57",
+            "anchor": "Could abetment under Section 57 also separately attract liability under Section 61 (criminal conspiracy) if the more-than-ten persons agreed amongst themselves to carry out the attack?",
+            "positive": "Potentially yes — Section 57 punishes the act of abetting the public/large group, which is a distinct offence in itself. If those incited persons then entered into an agreement amongst themselves with the common object of carrying out an illegal act, that separate agreement could independently constitute criminal conspiracy under Section 61, attracting its own liability for the parties to that agreement.",
+            "negative": "When two or more persons agree with the common object to do, or cause to be done, an illegal act, or an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "A person uses encryption to conceal a plot to commit murder, and the murder is committed. What is the punishment?",
+            "positive": "Whoever, intending to facilitate an offence punishable with death or imprisonment for life, voluntarily conceals by any act or omission, or by the use of encryption, the existence of a design to commit such offence — if that offence is committed — shall be punished with imprisonment which may extend to seven years and fine.",
+            "negative": "Whoever conceals a design to commit an offence punishable with imprisonment shall, if the offence is committed, be punished with imprisonment for a term which may extend to one-fourth of the longest term."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "My acquaintance found out my friend planned to kill someone, lied to the police about it happening in a completely different location to throw them off, and the murder went ahead as planned at the original location. What can my acquaintance be charged with?",
+            "positive": "Section 58 — by making a false representation about the design (telling police a dacoity/serious offence would occur elsewhere) in order to facilitate the commission of an offence punishable with death or imprisonment for life, and that offence (murder) being committed, the acquaintance would be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+            "negative": "**59. Public servant concealing design to commit offence which it is his duty to prevent.—** Whoever, being a public servant, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence which it is his duty as such public servant to prevent, voluntarily conceals the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "Section 58 BNS essential ingredients - concealing design to commit offence punishable with death or life imprisonment",
+            "positive": "Section 58 requires: (1) the person, intending to facilitate or knowing it likely that he will facilitate the commission of an offence punishable with death or imprisonment for life; (2) voluntarily conceals — by any act or omission, or by the use of encryption or other information-hiding tool — the existence of a design to commit such offence, OR makes a false representation respecting such design. Punishment is up to seven years (if the offence is committed) or up to three years (if not committed), plus fine in either case.",
+            "negative": "**60. Concealing design to commit offence punishable with imprisonment.—** Whoever, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence punishable with imprisonment, voluntarily conceals, by any act or illegal omission, the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "If the offence (punishable with death or life imprisonment) whose design was concealed under Section 58 is ultimately NOT committed, what is the punishment?",
+            "positive": "If the offence be not committed, the person who concealed the design (under Section 58) shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine — as opposed to up to seven years if the offence IS committed.",
+            "negative": "Whoever abets the commission of an offence punishable with death or imprisonment for life, shall, if that offence be not committed in consequence of the abetment, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "Illustration to Section 58: A, knowing a dacoity is about to occur at place B, falsely tells the Magistrate it will occur at place C in order to mislead and facilitate the dacoity. The dacoity occurs at B. Is A punishable under Section 58?",
+            "positive": "Yes. A is punishable under Section 58 — by making a representation he knew to be false respecting the design (misdirecting the Magistrate to place C) with intent to facilitate the commission of the dacoity at B, and the dacoity being committed, A faces imprisonment which may extend to seven years and fine.",
+            "negative": "Whoever, being a public servant, intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence which it is his duty as such public servant to prevent, voluntarily conceals, by any act or omission or by the use of encryption or any other information hiding tool, the existence of a design to commit such offence."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "Section 58 (concealing design - any person) vs Section 59 (concealing design - public servant duty-bound to prevent) - how do their scopes and punishments differ?",
+            "positive": "Section 58 applies generally to ANY person who conceals or falsely represents a design to commit an offence punishable with death or life imprisonment, with punishment up to seven years (offence committed) or three years (not committed), plus fine. Section 59 applies specifically to a PUBLIC SERVANT concealing a design to commit an offence which it is his duty to prevent, with a different and partly enhanced punishment scheme — up to one-half of the longest term (offence committed), up to ten years if the offence is punishable with death/life, or one-fourth (offence not committed).",
+            "negative": "**59. Public servant concealing design to commit offence which it is his duty to prevent.—** (a) if the offence be committed, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the longest term of such imprisonment; (b) if the offence be punishable with death or imprisonment for life, with imprisonment of either description for a term which may extend to ten years; (c) if the offence be not committed, shall be punished with imprisonment for a term which may extend to one-fourth part of the longest term."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "search: BNS provision concealing design encryption information hiding tool offence punishable death life imprisonment seven years three years",
+            "positive": "**58. Concealing design to commit offence punishable with death or imprisonment for life.—** Whoever intending to facilitate or knowing it to be likely that he will thereby facilitate the commission of an offence punishable with death or imprisonment for life, voluntarily conceals by any act or omission, or by the use of encryption or any other information hiding tool, the existence of a design to commit such offence or makes any representation which he knows to be false respecting such design shall: (a) if that offence be committed, be punished with imprisonment of either description for a term which may extend to seven years; or (b) if the offence be not committed, with imprisonment of either description, for a term which may extend to three years, and shall also be liable to fine.",
+            "negative": "**60. Concealing design to commit offence punishable with imprisonment.—** Whoever conceals the existence of a design to commit such offence shall: (a) if the offence be committed, be punished with imprisonment for a term which may extend to one-fourth; and (b) if the offence be not committed, to one-eighth, of the longest term of such imprisonment."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "Does Section 58 require an affirmative act of concealment, or can mere silence/omission satisfy the section?",
+            "positive": "Section 58 covers concealment 'by any act or omission, or by the use of encryption or any other information hiding tool' — so an omission (i.e., a failure to disclose, where there is some obligation or where the omission itself amounts to concealment in the circumstances) can satisfy the section, in addition to active acts of concealment such as encrypting communications or making false representations.",
+            "negative": "A person who, by wilful misrepresentation, or by wilful concealment of a material fact which he is bound to disclose, voluntarily causes or procures, or attempts to cause or procure, a thing to be done, is said to instigate the doing of that thing."
+        },
+        {
+            "target_section_id": "Section 58",
+            "anchor": "Under Section 58, what mental element is required — must the person intend to facilitate the offence, or is knowledge of likely facilitation also sufficient?",
+            "positive": "Either suffices. Section 58 applies to a person 'intending to facilitate OR knowing it to be likely that he will thereby facilitate the commission of' the offence punishable with death or imprisonment for life — so actual intention to facilitate is not the only route; knowledge that one's concealment is likely to facilitate the offence is an alternative sufficient mental element.",
+            "negative": "Whoever, either prior to or at the time of the commission of an act, does anything in order to facilitate the commission of that act, and thereby facilitates the commission thereof, is said to aid the doing of that act."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "When is an agreement between persons a criminal conspiracy?",
+            "positive": "When two or more persons agree with the common object to do an illegal act, or an act not illegal by illegal means, the agreement is a criminal conspiracy. No agreement except an agreement to commit an offence shall amount to criminal conspiracy unless some act besides the agreement is done by one or more parties in pursuance thereof.",
+            "negative": "A person abets the doing of a thing by engaging with one or more other persons in any conspiracy for the doing of that thing, if an act or illegal omission takes place in pursuance of that conspiracy."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "What is the punishment for criminal conspiracy to commit an offence punishable with death or life imprisonment?",
+            "positive": "Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life, or rigorous imprisonment for two years or upwards shall, where no express provision is made, be punished in the same manner as if he had abetted such offence.",
+            "negative": "When two or more persons agree to do an act which is not illegal but by illegal means, such agreement is a criminal conspiracy, punishable with imprisonment up to six months or fine or both."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "Two friends agreed over chai to falsify some accounting records (an act not illegal in itself, but they planned to do it by forging signatures, which is illegal). They haven't done anything yet. Have they committed criminal conspiracy?",
+            "positive": "Yes, provided some act besides the agreement is done by one or more of them in pursuance of it. Under Section 61(1)(b), an agreement to do an act which is not illegal, but by illegal means (here, forgery), is a criminal conspiracy — but the proviso requires that, unless the agreement is to commit an offence, some act besides the bare agreement must be done in pursuance of it for the agreement to amount to criminal conspiracy.",
+            "negative": "A person abets the doing of a thing who engages with one or more other person or persons in any conspiracy for the doing of that thing, if an act or illegal omission takes place in pursuance of that conspiracy, and in order to the doing of that thing."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "Section 61 BNS essential ingredients - definition of criminal conspiracy, the agreement requirement, and the overt-act proviso",
+            "positive": "Section 61(1) defines criminal conspiracy as an agreement between two or more persons, with the common object to do or cause to be done (a) an illegal act, or (b) an act which is not illegal by illegal means. The proviso states that no agreement except an agreement to commit an offence shall amount to a criminal conspiracy unless some act besides the agreement is done by one or more parties in pursuance thereof. The Explanation clarifies it is immaterial whether the illegal act is the ultimate object or merely incidental to the agreement's object.",
+            "negative": "A person abets the doing of a thing who instigates any person to do that thing, engages in a conspiracy for the doing of that thing with an act or illegal omission in pursuance thereof, or intentionally aids the doing of that thing by act or illegal omission."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "For an agreement to commit a serious offence (death, life imprisonment, or rigorous imprisonment of two years or more), does the proviso requiring an 'overt act besides the agreement' still apply?",
+            "positive": "No. The proviso to Section 61(1) carves out 'an agreement to commit an offence' from the overt-act requirement — for agreements that are themselves agreements to commit an offence (which would include offences punishable with death, life imprisonment, or rigorous imprisonment of two years or more under Section 61(2)(a)), the bare agreement itself amounts to criminal conspiracy, without need for any further act in pursuance.",
+            "negative": "Whoever is a party to a criminal conspiracy other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "What is the punishment under Section 61(2)(b) for a criminal conspiracy that does NOT involve an offence punishable with death, life imprisonment, or rigorous imprisonment of two years or more?",
+            "positive": "Under Section 61(2)(b), whoever is a party to a criminal conspiracy other than one to commit an offence punishable with death, imprisonment for life, or rigorous imprisonment for a term of two years or upwards, shall be punished with imprisonment of either description for a term not exceeding six months, or with fine, or with both.",
+            "negative": "Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards shall, where no express provision is made in this Sanhita for the punishment of such a conspiracy, be punished in the same manner as if he had abetted such offence."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "Section 61 criminal conspiracy vs Section 45(b) abetment by conspiracy - if the same group of people agree and act together, which provision would a prosecutor invoke and why might both apply?",
+            "positive": "Section 45(b) treats 'engaging in a conspiracy' merely as one MODE of abetting another's specific offence — it requires that an act or illegal omission take place in pursuance of the conspiracy in order to the doing of that thing, and liability attaches via the abetment-punishment provisions (e.g., Sections 49, 55, 56). Section 61, by contrast, is a STANDALONE substantive offence of 'criminal conspiracy' with its own punishment scheme under Section 61(2). Depending on the facts, a prosecutor could potentially invoke both — Section 61 for the conspiracy itself, and the abetment provisions (via Section 45(b)) for the conspirator's role in the eventual offence.",
+            "negative": "A person abets the doing of a thing who instigates any person to do that thing, engages in a conspiracy for the doing of that thing with an act or illegal omission in pursuance thereof, or intentionally aids the doing of that thing by act or illegal omission."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "search: BNS criminal conspiracy definition agreement illegal act illegal means punishment same as abettor six months",
+            "positive": "**61. Criminal conspiracy.—** (1) When two or more persons agree with the common object to do, or cause to be done (a) an illegal act; or (b) an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy: Provided that no agreement except an agreement to commit an offence shall amount to a criminal conspiracy unless some act besides the agreement is done by one or more parties to such agreement in pursuance thereof. (2) Whoever is a party to a criminal conspiracy — (a) to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, shall, where no express provision is made in this Sanhita for the punishment of such a conspiracy, be punished in the same manner as if he had abetted such offence; (b) other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both.",
+            "negative": "**62. Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment.—** Whoever attempts to commit an offence punishable by this Sanhita with imprisonment for life or imprisonment, and in such attempt does any act towards the commission of the offence, shall be punished with imprisonment for a term which may extend to one-half of the imprisonment for life or the longest term of imprisonment provided for that offence."
+        },
+        {
+            "target_section_id": "Section 61",
+            "anchor": "Does the Explanation to Section 61 mean that an agreement aimed primarily at a LAWFUL purpose, but which incidentally involves an illegal act, can still be a criminal conspiracy?",
+            "positive": "Yes. The Explanation to Section 61 states that it is immaterial whether the illegal act is the ultimate object of the agreement, or is merely incidental to that object — so even if the agreement's main goal is lawful, if an illegal act forms part of the agreed scheme (even incidentally), the agreement can still amount to a criminal conspiracy under Section 61.",
+            "negative": "It is not necessary that the person abetted should be capable by law of committing an offence, or that he should have the same guilty intention or knowledge as that of the abettor, or any guilty intention or knowledge."
+        },
+        {
+            "target_section_id": "Section 62",
+            "anchor": "A person attempts to pick a pocket but fails because the pocket is empty. Are they guilty of an attempt?",
+            "positive": "Yes. Whoever attempts to commit an offence and in such attempt does any act towards the commission of the offence is guilty. Emptiness of the pocket is irrelevant — the act towards commission (thrusting the hand in) is sufficient.",
+            "negative": "Whoever is a party to a criminal conspiracy shall be punished in the same manner as if he had abetted such offence where no express provision for punishment of the conspiracy is made."
+        },
+        {
+            "target_section_id": "Section 62",
+            "anchor": "What is the maximum punishment for an attempt to commit an offence punishable with life imprisonment?",
+            "positive": "Whoever attempts to commit an offence punishable with imprisonment for life shall be punished with imprisonment for a term which may extend to one-half of the imprisonment for life — i.e., up to ten years if life is reckoned as twenty years — or such fine as is provided for the offence, or both.",
+            "negative": "Whoever abets an offence punishable with death or imprisonment for life, if that offence is not committed, shall be punished with imprisonment which may extend to seven years and fine."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 45 – Abetment by instigation",
+            "section_b": "Section 61 – Criminal conspiracy",
+            "text_a": "A person abets by engaging with one or more persons in any conspiracy for the doing of the thing, if an act or illegal omission takes place in pursuance of that conspiracy.",
+            "text_b": "When two or more persons agree with the common object to do an illegal act, or an act not illegal by illegal means, such an agreement is a criminal conspiracy.",
+            "label": "similar",
+            "explanation": "Both sections involve multiple persons working toward a common criminal purpose, but Section 45 (abetment by conspiracy) requires an overt act in pursuance while Section 61 (criminal conspiracy) as a distinct offence requires agreement and for non-offence conspiracies an overt act."
+        },
+        {
+            "section_a": "Section 46 – Abettor (act not committed)",
+            "section_b": "Section 49 – Abetment punishment when act committed",
+            "text_a": "To constitute abetment it is not necessary that the act abetted should be committed, or that the effect requisite to constitute the offence should be caused.",
+            "text_b": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, be punished with the punishment provided for the offence.",
+            "label": "different",
+            "explanation": "Section 46 defines the offence of abetment (which occurs even if the principal act is not done); Section 49 prescribes the punishment specifically for abetment when the offence IS committed."
+        },
+        {
+            "section_a": "Section 47 – Abetment in India of offences outside India",
+            "section_b": "Section 48 – Abetment outside India for offences in India",
+            "text_a": "A person abets an offence who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India.",
+            "text_b": "A person abets an offence who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India.",
+            "label": "different",
+            "explanation": "Both extend abetment across borders but in opposite directions: Section 47 covers India-to-abroad abetment; Section 48 covers abroad-to-India abetment."
+        },
+        {
+            "section_a": "Section 50 – Abettor's liability when person abetted acts with different intention",
+            "section_b": "Section 51 – Abettor's liability when different act is done",
+            "text_a": "If the person abetted does the act with different intention or knowledge from the abettor, the abettor is punished as if the act had been done with the abettor's intention.",
+            "text_b": "When an act is abetted and a different act is done, the abettor is liable for the act done if it was a probable consequence of the abetment and committed under the influence of instigation.",
+            "label": "similar",
+            "explanation": "Both sections deal with the 'gap' between intended and actual outcomes: Section 50 addresses a different mental state by the principal; Section 51 addresses a different physical act done by the principal."
+        },
+        {
+            "section_a": "Section 55 – Abetment of offence punishable with death/life (not committed)",
+            "section_b": "Section 56 – Abetment of offence punishable with imprisonment (not committed)",
+            "text_a": "Whoever abets an offence punishable with death or imprisonment for life, if that offence is not committed, shall be punished with imprisonment up to seven years and fine (or fourteen years if hurt is caused).",
+            "text_b": "Whoever abets an offence punishable with imprisonment, if that offence is not committed, shall be punished with imprisonment up to one-fourth of the longest term (one-half if a public servant duty-bound to prevent).",
+            "label": "different",
+            "explanation": "Both sections punish abetment where the offence is not committed, but Section 55 applies to the most serious offences (death/life) with a fixed seven-year cap, while Section 56 applies proportionally to less serious offences."
+        },
+        {
+            "section_a": "Section 58 – Concealing design (capital offences)",
+            "section_b": "Section 59 – Public servant concealing design",
+            "text_a": "Whoever conceals by any act, omission or encryption the existence of a design to commit an offence punishable with death or life imprisonment shall be punished with up to seven years (offence committed) or three years (offence not committed) and fine.",
+            "text_b": "A public servant who conceals a design to commit an offence it is his duty to prevent shall be punished with up to one-half of the longest term (offence committed), up to ten years (if death/life), or one-fourth (not committed).",
+            "label": "similar",
+            "explanation": "Both sections punish concealment of criminal designs, but Section 59 applies specifically to public servants who have a duty to prevent the offence, attracting higher penalties."
+        },
+        {
+            "section_a": "Section 61 – Criminal conspiracy",
+            "section_b": "Section 62 – Attempt to commit offence",
+            "text_a": "When two or more persons agree to do an illegal act, or an act not illegal by illegal means, it is a criminal conspiracy. Parties to conspiracy to commit serious offences are punished as abettors.",
+            "text_b": "Whoever attempts to commit an offence and does any act towards its commission shall be punished with up to one-half of the imprisonment provided for the offence.",
+            "label": "different",
+            "explanation": "Both criminalise preparatory or incomplete criminal acts — conspiracy (agreement between two or more) versus attempt (a single person's direct step toward commission). Attempt requires an overt act toward commission; conspiracy requires only agreement (for serious offences)."
+        },
+        {
+            "section_a": "Section 54 – Abettor present at commission",
+            "section_b": "Section 53 – Abettor's liability for unintended effect",
+            "text_a": "Whenever any person who is absent would be liable as an abettor is present when the offence is committed, he shall be deemed to have committed such offence.",
+            "text_b": "When an act is abetted and a different effect results from that intended, the abettor is liable for that effect if he knew the act was likely to cause it.",
+            "label": "different",
+            "explanation": "Section 54 upgrades an abettor's liability to that of a principal when they are physically present; Section 53 holds an abettor liable for unintended consequences they foresaw as likely."
+        },
+        {
+            "section_a": "Section 56 – Abetment of offence punishable with imprisonment (public servant)",
+            "section_b": "Section 57 – Abetment of offence by public or group exceeding ten",
+            "text_a": "Where the abettor or the person abetted is a public servant whose duty it is to prevent the offence, the abettor shall be punished with imprisonment up to one-half of the longest term and fine.",
+            "text_b": "Whoever abets the commission of an offence by the public generally or by any number exceeding ten shall be punished with imprisonment up to seven years and fine.",
+            "label": "different",
+            "explanation": "Section 56 prescribes enhanced punishment where a duty-bound public servant is involved; Section 57 prescribes enhanced punishment where the abetment targets a large group of more than ten persons."
+        },
+        {
+            "section_a": "Section 45 – Abetment (definition)",
+            "section_b": "Section 62 – Attempt",
+            "text_a": "A person abets by instigating another, conspiring with another, or aiding another in the doing of a thing.",
+            "text_b": "Whoever attempts to commit an offence and does any act towards the commission of the offence is guilty of attempt.",
+            "label": "different",
+            "explanation": "Abetment requires directing or assisting another person's act; attempt requires the accused's own direct act toward the commission of an offence. They are distinct modes of incomplete criminality."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "Is abetment committed if the instigated offence is never carried out?",
+            "relevant_section": "Section 46",
+            "relevant_text": "To constitute the offence of abetment it is not necessary that the act abetted should be committed, or that the effect requisite to constitute the offence should be caused. A instigates B to murder C; B refuses — A is still guilty of abetment.",
+            "distractor_section": "Section 49",
+            "distractor_text": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, be punished with the punishment provided for the offence."
+        },
+        {
+            "query": "What distinguishes abetment by conspiracy from criminal conspiracy as a standalone offence?",
+            "relevant_section": "Section 45 and 61",
+            "relevant_text": "Abetment by conspiracy (Section 45) requires an overt act in pursuance of the conspiracy and is a mode of abetting another's offence. Criminal conspiracy (Section 61) is a standalone offence — the mere agreement (for serious offences) or agreement plus overt act (for others) suffices.",
+            "distractor_section": "Section 62",
+            "distractor_text": "Attempt requires the accused to personally do any act towards commission of the offence."
+        },
+        {
+            "query": "What is the punishment for attempt to commit an offence with maximum imprisonment of ten years?",
+            "relevant_section": "Section 62",
+            "relevant_text": "For an attempt to commit an offence punishable with imprisonment, the punishment shall not exceed one-half of the longest term provided. For a ten-year offence the maximum attempt punishment would be five years.",
+            "distractor_section": "Section 55",
+            "distractor_text": "Whoever abets an offence punishable with death or life imprisonment, if not committed, shall be punished with up to seven years imprisonment and fine."
+        },
+        {
+            "query": "Can someone sitting outside India be prosecuted under BNS for abetting a crime committed in India?",
+            "relevant_section": "Section 48",
+            "relevant_text": "A person abets an offence under BNS who, without and beyond India, abets the commission of any act in India which would constitute an offence if committed in India.",
+            "distractor_section": "Section 47",
+            "distractor_text": "A person abets an offence who, in India, abets the commission of any act without and beyond India which would constitute an offence if committed in India."
+        },
+        {
+            "query": "If the principal performs a different act from what the abettor planned, is the abettor still liable?",
+            "relevant_section": "Section 51",
+            "relevant_text": "When an act is abetted and a different act is done, the abettor is liable for the act done if it was a probable consequence of the abetment and was committed under the influence of the instigation or in pursuance of the conspiracy.",
+            "distractor_section": "Section 50",
+            "distractor_text": "The abettor shall be punished with the punishment for the offence which would have been committed if the act had been done with the abettor's intention or knowledge."
+        }
+    ]
+}

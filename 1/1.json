@@ -1,0 +1,566 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter I: Preliminary (Sections 1-3)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "A lawyer wants to know the official name of the new criminal code that replaced the Indian Penal Code and when it came into force.",
+            "positive": "This Act may be called the Bharatiya Nyaya Sanhita, 2023. It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "Can different sections of the Bharatiya Nyaya Sanhita be brought into force on different dates?",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "What is the mechanism by which the Central Government officially notifies commencement of this Sanhita?",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "A law student asks: what is the short title of the legislation that governs criminal offences in India from July 2024 onwards?",
+            "positive": "This Act may be called the Bharatiya Nyaya Sanhita, 2023.",
+            "negative": "Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "Is it legally permissible for the government to stagger the commencement of various provisions of the Bharatiya Nyaya Sanhita?",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "A person commits an offence in India. Under which law will they be punished?",
+            "positive": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "An Indian law makes a person triable in India for crimes committed abroad. How does the Sanhita treat such a person?",
+            "positive": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "Does the Bharatiya Nyaya Sanhita apply to offences of omission as well as acts?",
+            "positive": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "A foreign national commits an act outside India that would be punishable under Indian law if done in India. Can Indian courts try them under BNS if Indian law otherwise permits?",
+            "positive": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "What is the foundational principle of territorial jurisdiction under the Bharatiya Nyaya Sanhita for acts or omissions committed within India?",
+            "positive": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+            "negative": "This Act may be called the Bharatiya Nyaya Sanhita, 2023. It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "A hacker based in Germany launches a cyberattack targeting a server located in Mumbai. Can Indian criminal law apply?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by any person in any place without and beyond India committing offence targeting a computer resource located in India.",
+            "negative": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "An Indian citizen commits a murder while visiting France. Can they be tried in India under BNS?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India. A, who is a citizen of India, commits a murder in any place without and beyond India. He can be tried and convicted of murder in any place in India in which he may be found.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "Does the Sanhita extend to persons aboard Indian-registered ships in international waters?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by any person on any ship or aircraft registered in India wherever it may be.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "What categories of persons are explicitly listed as subject to the Sanhita even when acting outside Indian territory?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by: any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India.",
+            "negative": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "The word 'offence' in the extraterritorial application clause — how is it explained?",
+            "positive": "Explanation.—In this section, the word 'offence' includes every act committed outside India which, if committed in India, would be punishable under this Sanhita.",
+            "negative": "Except in the Chapters and sections mentioned in sub-clauses (a) and (b), the word 'offence' means a thing made punishable by this Sanhita."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "Does the BNS affect the separate disciplinary laws governing Indian Army soldiers for mutiny or desertion?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "An airman deserts his post. Is he tried under the Bharatiya Nyaya Sanhita?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "What is the relationship between special or local laws and the Bharatiya Nyaya Sanhita?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "A naval officer is charged with mutiny. Can the BNS override the Navy Act?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any person on any ship or aircraft registered in India wherever it may be."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "A layperson asks: if a soldier commits a regular criminal offence AND deserts, which law governs the desertion?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "What does the BNS define as 'dishonestly' — what must the intention involve?",
+            "positive": "'dishonestly' means doing anything with the intention of causing wrongful gain to one person or wrongful loss to another person.",
+            "negative": "'fraudulently' means doing anything with the intention to defraud but not otherwise."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "A contract is written on a paper. Is it a 'document' under BNS?",
+            "positive": "'document' means any matter expressed or described upon any substance by means of letters, figures or marks, or by more than one of those means, and includes electronic and digital record, intended to be used, or which may be used, as evidence of that matter. A writing expressing the terms of a contract, which may be used as evidence of the contract, is a document.",
+            "negative": "'valuable security' means a document which is, or purports to be, a document whereby any legal right is created, extended, transferred, restricted, extinguished or released, or whereby any person acknowledges that he lies under legal liability, or has not a certain legal right."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "Does the BNS apply its pronoun 'he' only to males?",
+            "positive": "The pronoun 'he' and its derivatives are used of any person, whether male, female or transgender. 'transgender' shall have the meaning assigned to it in clause (k) of section 2 of the Transgender Persons (Protection of Rights) Act, 2019.",
+            "negative": "'man' means male human being of any age; 'woman' means a female human being of any age."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "What is the distinction between 'wrongful gain' and 'wrongful loss' under Section 2?",
+            "positive": "'wrongful gain' means gain by unlawful means of property to which the person gaining is not legally entitled; 'wrongful loss' means the loss by unlawful means of property to which the person losing it is legally entitled.",
+            "negative": "'dishonestly' means doing anything with the intention of causing wrongful gain to one person or wrongful loss to another person."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "Is it essential for counterfeiting that the imitation be exact?",
+            "positive": "A person is said to 'counterfeit' who causes one thing to resemble another thing, intending by means of that resemblance to practise deception, or knowing it to be likely that deception will thereby be practised. Explanation 1.—It is not essential to counterfeiting that the imitation should be exact.",
+            "negative": "'fraudulently' means doing anything with the intention to defraud but not otherwise."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Is a Municipal Commissioner a public servant under BNS?",
+            "positive": "'public servant' means a person falling under any of the descriptions — including every person in the service or pay of the Government or remunerated by fees or commission for the performance of any public duty by the Government; or in the service of a corporation established by or under a Central or State Act. Illustration: A Municipal Commissioner is a public servant.",
+            "negative": "'Judge' means a person who is officially designated as a Judge and includes a person who is empowered by law to give, in any legal proceeding, civil or criminal, a definitive judgment."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Does a person illegally holding a public servant position still qualify as a public servant under BNS?",
+            "positive": "Every person who is in actual possession of the situation of a public servant, whatever legal defect there may be in his right to hold that situation is a public servant.",
+            "negative": "'Court' means a Judge who is empowered by law to act judicially alone, or a body of Judges which is empowered by law to act judicially as a body, when such Judge or body of Judges is acting judicially."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Does the definition of 'public servant' under BNS include arbitrators appointed by courts?",
+            "positive": "Every arbitrator or other person to whom any cause or matter has been referred for decision or report by any Court, or by any other competent public authority is a public servant.",
+            "negative": "'Judge' means a person who is officially designated as a Judge and includes a person who is empowered by law to give, in any legal proceeding, civil or criminal, a definitive judgment, or a judgment which, if not appealed against, would be definitive."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "A person manages electoral rolls under authority of law. Are they a public servant?",
+            "positive": "Every person who holds any office by virtue of which he is empowered to prepare, publish, maintain or revise an electoral roll or to conduct an election or part of an election is a public servant. 'election' means an election for the purpose of selecting members of any legislative, municipal or other public authority.",
+            "negative": "Every officer of a Court including a liquidator, receiver or commissioner whose duty it is, as such officer, to investigate or report on any matter of law or fact, or to make, authenticate, or keep any document, is a public servant."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Are public servants under BNS limited only to those appointed by the Government?",
+            "positive": "Explanation: persons falling under any of the descriptions made in this clause are public servants, whether appointed by the Government or not.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "A section in BNS defines an offence but does not mention the exception for a child under seven. Does the exception still apply?",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "Does a police officer commit wrongful confinement when arresting someone for murder without a warrant?",
+            "positive": "A, a police officer, without warrant, apprehends Z, who has committed murder. Here A is not guilty of the offence of wrongful confinement; for he was bound by law to apprehend Z, and therefore the case falls within the general exception which provides that 'nothing is an offence which is done by a person who is bound by law to do it'.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "How do General Exceptions interact with penal provisions that don't mention them?",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "In every Part of this Sanhita, except where a contrary intention appears from the context, words which refer to acts done extend also to illegal omissions."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "A layperson wonders: if BNS lists an offence without saying children can't commit it, are children exempt anyway?",
+            "positive": "The sections in this Sanhita, which contain definitions of offences, do not express that a child under seven years of age cannot commit such offences; but the definitions are to be understood subject to the general exception which provides that nothing shall be an offence which is done by a child under seven years of age.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "Is it necessary for individual sections of BNS to re-state each General Exception for those exceptions to apply?",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "Two persons jointly plan and commit a murder. Is each liable as though they acted alone?",
+            "positive": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone.",
+            "negative": "Where several persons are engaged or concerned in the commission of a criminal act, they may be guilty of different offences by means of that act."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "A and B separately give Z small doses of poison on different days under an agreement to kill. Z dies. Are both guilty of murder?",
+            "positive": "When an offence is committed by means of several acts, whoever intentionally cooperates in the commission of that offence by doing any one of those acts, either singly or jointly with any other person, commits that offence. A and B agree to murder Z by severally and at different times giving him small doses of poison. A and B administer the poison according to the agreement with intent to murder Z. Z dies. Here A and B intentionally cooperate in the commission of murder and are both guilty of the offence though their acts are separate.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "A attacks Z under grave provocation making it culpable homicide only. B, without provocation and intending to kill, helps A. Are A and B guilty of the same offence?",
+            "positive": "Where several persons are engaged or concerned in the commission of a criminal act, they may be guilty of different offences by means of that act. A attacks Z under such circumstances of grave provocation that his killing of Z would be only culpable homicide not amounting to murder. B, having ill-will towards Z and intending to kill him, assists A in killing Z. B is guilty of murder, and A is guilty only of culpable homicide.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "Where causing an effect by either an act or an omission is an offence, is causing it partly by act and partly by omission the same offence?",
+            "positive": "Wherever the causing of a certain effect, or an attempt to cause that effect, by an act or by an omission, is an offence, it is to be understood that the causing of that effect partly by an act and partly by an omission is the same offence. A intentionally causes Z's death, partly by illegally omitting to give Z food, and partly by beating Z. A has committed murder.",
+            "negative": "When an offence is committed by means of several acts, whoever intentionally cooperates in the commission of that offence by doing any one of those acts, either singly or jointly with any other person, commits that offence."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "A is a jailor who starves prisoner Z. A is dismissed before Z dies. B, the successor, also withholds food without coordinating with A, and Z dies. Who is liable for murder?",
+            "positive": "A, a jailor, has the charge of Z, a prisoner. A, intending to cause Z's death, illegally omits to supply Z with food; in consequence of which Z is much reduced in strength, but the starvation is not sufficient to cause his death. A is dismissed from his office, and B succeeds him. B, without collusion or cooperation with A, illegally omits to supply Z with food, knowing that he is likely thereby to cause Z's death. Z dies of hunger. B is guilty of murder, but, as A did not cooperate with B. A is guilty only of an attempt to commit murder.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "My company received a notice referring to 'the Bharatiya Nyaya Sanhita, 2023' but the gazette notification said it commences on 1st July 2024 for most sections except one - is that consistent with the Act itself?",
+            "positive": "This Act may be called the Bharatiya Nyaya Sanhita, 2023. (2) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "Section 1(2) BNS notification staggered commencement - essential ingredients of the commencement power conferred on the Central Government",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "If the Central Government never issues a notification under section 1(2), does the Sanhita automatically come into force on its enactment date?",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "How does the short title and commencement clause of the BNS, 2023 differ from the substantive liability clause that follows it in section 1?",
+            "positive": "This Act may be called the Bharatiya Nyaya Sanhita, 2023. It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(1)-(2)",
+            "anchor": "Where in the BNS, 2023 is it stated that different provisions of the Sanhita can be commenced on different dates rather than all at once?",
+            "positive": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Sanhita.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "I committed an act inside India that contravenes the BNS - under which law am I liable, and is there any other law that could apply instead?",
+            "positive": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "Section 1(4) BNS 2023 - scope of 'any law for the time being in force' permitting trial in India for offences committed beyond India, applied as if committed within India",
+            "positive": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "What are the essential elements that must be satisfied under section 1(4) before the BNS's punishment provisions are applied to an act committed beyond India?",
+            "positive": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "How does section 1(4)'s reliance on 'any law for the time being in force in India' for extraterritorial trial differ from the direct extraterritorial application listed in section 1(5)?",
+            "positive": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by—(a) any citizen of India in any place without and beyond India; (b) any person on any ship or aircraft registered in India wherever it may be; (c) any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(3)-(4)",
+            "anchor": "Section 1(3) BNS - does liability under the Sanhita arise only for acts committed within India, or does it also cover omissions?",
+            "positive": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "An Indian citizen working on a cruise ship registered abroad commits theft while the ship is docked in a foreign port. Does section 1(5) of BNS apply to him on that basis alone?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by—(a) any citizen of India in any place without and beyond India; (b) any person on any ship or aircraft registered in India wherever it may be; (c) any person in any place without and beyond India committing offence targeting a computer resource located in India.",
+            "negative": "Any person liable, by any law for the time being in force in India, to be tried for an offence committed beyond India shall be dealt with according to the provisions of this Sanhita for any act committed beyond India in the same manner as if such act had been committed within India."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "Section 1(5)(c) BNS extraterritorial cyber jurisdiction - essential ingredients for an offence targeting a computer resource located in India committed by a person outside India",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by any person in any place without and beyond India committing offence targeting a computer resource located in India. Explanation.—In this section, the word 'offence' includes every act committed outside India which, if committed in India, would be punishable under this Sanhita.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "A foreign national, not a citizen of India and not aboard an Indian ship or aircraft, commits an assault in another country with no connection to a computer resource in India. Does section 1(5) extend the Sanhita to him?",
+            "positive": "The provisions of this Sanhita shall also apply to any offence committed by—(a) any citizen of India in any place without and beyond India; (b) any person on any ship or aircraft registered in India wherever it may be; (c) any person in any place without and beyond India committing offence targeting a computer resource located in India.",
+            "negative": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "How does the illustration to section 1(5) demonstrate the rule that an Indian citizen committing murder abroad can be tried wherever found in India?",
+            "positive": "A, who is a citizen of India, commits a murder in any place without and beyond India. He can be tried and convicted of murder in any place in India in which he may be found.",
+            "negative": "A, a police officer, without warrant, apprehends Z, who has committed murder. Here A is not guilty of the offence of wrongful confinement; for he was bound by law to apprehend Z, and therefore the case falls within the general exception which provides that 'nothing is an offence which is done by a person who is bound by law to do it'."
+        },
+        {
+            "target_section_id": "Section 1(5)",
+            "anchor": "Cross-reference question: how does the Explanation to section 1 defining 'offence' for extraterritorial purposes relate to the general definition of 'offence' in section 2(24)?",
+            "positive": "Explanation.—In this section, the word 'offence' includes every act committed outside India which, if committed in India, would be punishable under this Sanhita.",
+            "negative": "'offence'.—Except in the Chapters and sections mentioned in sub-clauses (a) and (b), the word 'offence' means a thing made punishable by this Sanhita."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "I'm a sailor in the Indian Navy facing both a BNS charge for theft and a mutiny charge under naval law for the same incident. Does the BNS take over the mutiny charge too?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "Section 1(6) BNS saving clause - scope and essential elements protecting Acts for punishing mutiny and desertion and special or local laws from being affected by the Sanhita",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "The provisions of this Sanhita shall also apply to any offence committed by any citizen of India in any place without and beyond India; any person on any ship or aircraft registered in India wherever it may be; any person in any place without and beyond India committing offence targeting a computer resource located in India."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "Does the saving clause in section 1(6) of BNS extend to ALL special and local laws generally, or only to those concerning mutiny and desertion of armed forces personnel?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "'special law' means a law applicable to a particular subject; 'local law' means a law applicable only to a particular part of India."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "Comparing section 1(6) with section 2(24)(a) - both refer to 'special law' or 'local law'. How does the saving clause in 1(6) differ in purpose from the definitional carve-out for 'offence' under specified sections in section 2(24)?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "in Chapter III and in the following sections, namely, sub-sections (2), (3), (4) and (5) of section 8, sections 9, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61... the word 'offence' means a thing punishable under this Sanhita, or under any special law or local law."
+        },
+        {
+            "target_section_id": "Section 1(6)",
+            "anchor": "What is the extent of the application of the Bharatiya Nyaya Sanhita as a whole - does its general application under section 1(3) override pre-existing special enactments governing the armed forces?",
+            "positive": "Nothing in this Sanhita shall affect the provisions of any Act for punishing mutiny and desertion of officers, soldiers, sailors or airmen in the service of the Government of India or the provisions of any special or local law.",
+            "negative": "Every person shall be liable to punishment under this Sanhita and not otherwise for every act or omission contrary to the provisions thereof, of which he shall be guilty within India."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "My neighbour's dog bit someone and the owner says a dog can't be a 'person'. What does 'animal' mean under BNS, and how does that interact with the definition of 'person'?",
+            "positive": "'animal' means any living creature, other than a human being; 'person' includes any company or association or body of persons, whether incorporated or not.",
+            "negative": "'document' means any matter expressed or described upon any substance by means of letters, figures or marks, or by more than one of those means, and includes electronic and digital record, intended to be used, or which may be used, as evidence of that matter."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "Section 2(11) BNS 'good faith' - essential ingredient required for an act or belief to NOT qualify as done in good faith",
+            "positive": "'good faith'.—Nothing is said to be done or believed in 'good faith' which is done or believed without due care and attention.",
+            "negative": "'reason to believe'.—A person is said to have 'reason to believe' a thing, if he has sufficient cause to believe that thing but not otherwise."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "A 16-year-old is referred to as a 'child' in one BNS provision and a 'person' in another. Is there an age threshold below which someone cannot be held criminally liable under the Sanhita's definitions in section 2?",
+            "positive": "'child' means any person below the age of eighteen years.",
+            "negative": "The sections in this Sanhita, which contain definitions of offences, do not express that a child under seven years of age cannot commit such offences; but the definitions are to be understood subject to the general exception which provides that nothing shall be an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "How does the BNS definition of 'voluntarily' under section 2(33) compare to and differ from the definition of 'dishonestly' under section 2(7) in terms of the mental element required?",
+            "positive": "'voluntarily'.—A person is said to cause an effect 'voluntarily' when he causes it by means whereby he intended to cause it, or by means which, at the time of employing those means, he knew or had reason to believe to be likely to cause it.",
+            "negative": "'dishonestly' means doing anything with the intention of causing wrongful gain to one person or wrongful loss to another person."
+        },
+        {
+            "target_section_id": "Section 2 - Definitions (General)",
+            "anchor": "If a term used in the BNS is not defined in the Sanhita itself, but is defined in the Information Technology Act, 2000 or the Bharatiya Nagarik Suraksha Sanhita, 2023, which meaning governs?",
+            "positive": "words and expressions used but not defined in this Sanhita but defined in the Information Technology Act, 2000 and the Bharatiya Nagarik Suraksha Sanhita, 2023 shall have the meanings respectively assigned to them in that Act and Sanhita.",
+            "negative": "Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "My uncle works as a clerk in a Government company that was set up under a State Act. He's worried he could be prosecuted as a 'public servant' for misusing his position - does the BNS definition cover him?",
+            "positive": "'public servant' means a person falling under any of the descriptions, namely— every person (i) in the service or pay of the Government or remunerated by fees or commission for the performance of any public duty by the Government; (ii) in the service or pay of a local authority as defined in clause (31) of section 3 of the General Clauses Act, 1897, a corporation established by or under a Central or State Act or a Government company as defined in clause (45) of section 2 of the Companies Act, 2013.",
+            "negative": "'Government' means the Central Government or a State Government."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Section 2(28) BNS public servant - essential descriptive categories (a) through (k) that must be satisfied for a person to fall within the definition",
+            "positive": "'public servant' means a person falling under any of the descriptions, namely— (a) every commissioned officer in the Army, Navy or Air Force; (b) every Judge including any person empowered by law to discharge, whether by himself or as a member of any body of persons, any adjudicatory functions; (c) every officer of a Court...; (d) every assessor or member of a panchayat assisting a Court or public servant; (e) every arbitrator or other person to whom any cause or matter has been referred for decision or report by any Court...",
+            "negative": "'Court' means a Judge who is empowered by law to act judicially alone, or a body of Judges which is empowered by law to act judicially as a body, when such Judge or body of Judges is acting judicially."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "Is a commissioned officer in the Indian Air Force automatically a 'public servant' under the BNS, even if not performing any administrative duty at the time?",
+            "positive": "'public servant' means a person falling under any of the descriptions, namely—(a) every commissioned officer in the Army, Navy or Air Force.",
+            "negative": "'Government' means the Central Government or a State Government."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "What is the difference between a 'Judge' as defined under section 2(16) and the category of 'public servant' that includes 'every Judge' under section 2(28)(b)?",
+            "positive": "'public servant' means a person falling under any of the descriptions, namely—(b) every Judge including any person empowered by law to discharge, whether by himself or as a member of any body of persons, any adjudicatory functions.",
+            "negative": "'Judge' means a person who is officially designated as a Judge and includes a person,—(i) who is empowered by law to give, in any legal proceeding, civil or criminal, a definitive judgment, or a judgment which, if not appealed against, would be definitive, or a judgment which, if confirmed by some other authority, would be definitive; or (ii) who is one of a body or persons, which body of persons is empowered by law to give such a judgment."
+        },
+        {
+            "target_section_id": "Section 2 - public servant definition",
+            "anchor": "A person is appointed to a panchayat to assist a court in a local dispute - does that role fall within the BNS public servant definition's enumerated categories?",
+            "positive": "'public servant' means a person falling under any of the descriptions, namely—(d) every assessor or member of a panchayat assisting a Court or public servant.",
+            "negative": "every officer of the Government whose duty it is, as such officer, to prevent offences, to give information of offences, to bring offenders to justice, or to protect the public health, safety or convenience."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "My friend was charged under a BNS offence section that doesn't mention any defence of insanity. Can he still argue he was of unsound mind under the General Exceptions chapter even though that section is silent on it?",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "The sections in this Sanhita, which contain definitions of offences, do not express that a child under seven years of age cannot commit such offences; but the definitions are to be understood subject to the general exception which provides that nothing shall be an offence which is done by a child under seven years of age."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "Section 3(1) BNS General Explanations - essential rule of interpretation linking every penal provision to Chapter III 'General Exceptions' even where not expressly cross-referenced",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "In every Part of this Sanhita, except where a contrary intention appears from the context, words which refer to acts done extend also to illegal omissions."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "If a particular Illustration to a BNS offence section does not itself state an exception, does that mean the exception is inapplicable to that illustration?",
+            "positive": "Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "Comparing section 3(1) (General Exceptions apply throughout) with section 3(2) (expressions used consistently across the Sanhita) - what is the distinct interpretive function of each?",
+            "positive": "(1) Throughout this Sanhita every definition of an offence, every penal provision, and every Illustration of every such definition or penal provision, shall be understood subject to the exceptions contained in the Chapter entitled 'General Exceptions', though those exceptions are not repeated in such definition, penal provision, or Illustration.",
+            "negative": "(2) Every expression which is explained in any Part of this Sanhita, is used in every Part of this Sanhita in conformity with the explanation."
+        },
+        {
+            "target_section_id": "Section 3(1) - General Explanations",
+            "anchor": "The police-officer illustration in section 3(1) - what general exception principle does it demonstrate when A apprehends Z without a warrant for committing murder?",
+            "positive": "A, a police officer, without warrant, apprehends Z, who has committed murder. Here A is not guilty of the offence of wrongful confinement; for he was bound by law to apprehend Z, and therefore the case falls within the general exception which provides that 'nothing is an offence which is done by a person who is bound by law to do it'.",
+            "negative": "When property is in the possession of a person's spouse, clerk or servant, on account of that person, it is in that person's possession within the meaning of this Sanhita."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "My client's wife held stolen jewellery for him at her house. The prosecution claims the jewellery was in his 'possession' even though it was physically in her custody. Does the General Explanations chapter address this?",
+            "positive": "When property is in the possession of a person's spouse, clerk or servant, on account of that person, it is in that person's possession within the meaning of this Sanhita. Explanation.—A person employed temporarily or on a particular occasion in the capacity of a clerk or servant, is a clerk or servant within the meaning of this sub-section.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "Section 3(6) BNS - essential ingredients where an act criminal only by reason of criminal knowledge or intention is done by several persons, each joining with that knowledge or intention",
+            "positive": "Whenever an act, which is criminal only by reason of its being done with a criminal knowledge or intention, is done by several persons, each of such persons who joins in the act with such knowledge or intention is liable for the act in the same manner as if the act were done by him alone with that knowledge or intention.",
+            "negative": "When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "What is the distinction between section 3(5) 'common intention' liability and section 3(6) liability for an act criminal only by reason of criminal knowledge or intention done by several persons?",
+            "positive": "(5) When a criminal act is done by several persons in furtherance of the common intention of all, each of such persons is liable for that act in the same manner as if it were done by him alone. (6) Whenever an act, which is criminal only by reason of its being done with a criminal knowledge or intention, is done by several persons, each of such persons who joins in the act with such knowledge or intention is liable for the act in the same manner as if the act were done by him alone with that knowledge or intention.",
+            "negative": "(9) Where several persons are engaged or concerned in the commission of a criminal act, they may be guilty of different offences by means of that act."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "A and B are joint jailors who alternate six-hour shifts guarding prisoner Z. Both, intending Z's death, knowingly cooperate by each omitting to feed him during their respective shifts, and Z dies of hunger. Are both guilty of murder?",
+            "positive": "A and B are joint jailors, and as such have the charge of Z, a prisoner, alternatively for six hours at a time. A and B, intending to cause Z's death, knowingly cooperate in causing that effect by illegally omitting, each during the time of his attendance, to furnish Z with food supplied to them for that purpose. Z dies of hunger. Both A and B are guilty of the murder of Z.",
+            "negative": "A, a jailor, has the charge of Z, a prisoner. A, intending to cause Z's death, illegally omits to supply Z with food... A is dismissed from his office, and B succeeds him. B, without collusion or cooperation with A, illegally omits to supply Z with food... Z dies of hunger. B is guilty of murder, but, as A did not cooperate with B, A is guilty only of an attempt to commit murder."
+        },
+        {
+            "target_section_id": "Section 3(5)-(9) - Common Intention and Cooperation",
+            "anchor": "Does section 3(9) on different persons being guilty of different offences for the same criminal act apply only to homicide cases, or is it a general rule of the General Explanations chapter applicable across the Sanhita?",
+            "positive": "Where several persons are engaged or concerned in the commission of a criminal act, they may be guilty of different offences by means of that act.",
+            "negative": "When an offence is committed by means of several acts, whoever intentionally cooperates in the commission of that offence by doing any one of those acts, either singly or jointly with any other person, commits that offence."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "text1": "A person is said to act 'dishonestly' when they do something with the intention of causing wrongful gain to one person or wrongful loss to another person.",
+            "text2": "A person acts dishonestly when they transfer property from a company account to their own account knowing they have no legal entitlement to it, thereby causing wrongful loss to the company.",
+            "label": 1
+        },
+        {
+            "text1": "'Fraudulently' under BNS means doing anything with the intention to defraud but not otherwise.",
+            "text2": "'Dishonestly' under BNS requires the intention of causing wrongful gain to one person or wrongful loss to another.",
+            "label": 0
+        },
+        {
+            "text1": "A 'document' under BNS includes any matter expressed upon any substance by letters, figures or marks intended to be used as evidence, and expressly includes electronic and digital records.",
+            "text2": "A cheque upon a banker, a power-of-attorney, and a map intended to be used as evidence are all examples of 'documents' under the Sanhita.",
+            "label": 1
+        },
+        {
+            "text1": "A 'valuable security' is a document whereby any legal right is created, extended, transferred, restricted, extinguished or released, or one whereby a person acknowledges legal liability.",
+            "text2": "A 'document' includes any matter expressed upon a substance by letters or marks intended to be used as evidence, including electronic records.",
+            "label": 0
+        },
+        {
+            "text1": "The BNS applies to a citizen of India who commits a crime in a foreign country, and they may be tried in India as if the act were committed within India.",
+            "text2": "An Indian national who commits robbery in Singapore can be arrested upon return to India and tried under the Bharatiya Nyaya Sanhita.",
+            "label": 1
+        },
+        {
+            "text1": "Section 1(5) of BNS extends jurisdiction to any person outside India who targets a computer resource located in India.",
+            "text2": "Section 1(4) of BNS applies where an existing Indian law makes a person triable in India for acts committed outside India, and the BNS governs the procedure and punishment.",
+            "label": 0
+        },
+        {
+            "text1": "When several persons act in furtherance of a common intention to commit a crime, each person is liable for the criminal act as if they had done it alone.",
+            "text2": "In a conspiracy to rob a bank, all conspirators who shared the common intention to commit robbery are each individually liable as though they were the sole perpetrator.",
+            "label": 1
+        },
+        {
+            "text1": "Where several persons are engaged in a criminal act, they may each be guilty of different offences depending on their individual intention or knowledge at the time of the act.",
+            "text2": "When a criminal act is done by several persons in furtherance of the common intention of all, each is liable for that act in the same manner as if it were done by him alone.",
+            "label": 0
+        },
+        {
+            "text1": "The BNS does not affect Acts punishing mutiny or desertion by military personnel and does not override special or local laws.",
+            "text2": "A law dealing specifically with desertion of officers in the armed forces of India continues to operate independently of the Bharatiya Nyaya Sanhita.",
+            "label": 1
+        },
+        {
+            "text1": "General Exceptions contained in the relevant chapter of BNS apply to every penal provision even if they are not repeated in each individual section defining an offence.",
+            "text2": "Every definition of an offence, every penal provision, and every Illustration in the Sanhita must be read subject to the General Exceptions chapter, regardless of whether the exception is explicitly re-stated in that section.",
+            "label": 1
+        }
+    ],
+    "evaluation_set": [
+        {
+            "difficulty": "hard",
+            "query": "A software engineer who is a citizen of India travels to the United Kingdom and while there, he accesses the computer systems of a rival company based in Chennai, India, and steals proprietary data. Upon returning to India he is arrested. The defence counsel argues that since the act was committed outside India, Indian criminal law has no jurisdiction. The prosecution relies on a provision of the Bharatiya Nyaya Sanhita that explicitly extends its reach to such persons. Which provision governs this jurisdictional question?",
+            "ground_truth_section_id": "Section 1(5)"
+        },
+        {
+            "difficulty": "hard",
+            "query": "A, a senior official at a state-owned corporation, transfers funds belonging to the corporation into a private account, knowing he has no legal entitlement to do so. Investigators are debating whether his act qualifies as 'dishonest' under the BNS. The key question is whether the definitional requirement of 'wrongful gain' or 'wrongful loss' is satisfied. A second investigator argues the act was also 'fraudulent.' The legal team must distinguish between 'dishonestly' and 'fraudulently' as defined in the preliminary chapter of the BNS. Which section and definitions are directly at issue?",
+            "ground_truth_section_id": "Section 2 - Definitions (General)"
+        },
+        {
+            "difficulty": "hard",
+            "query": "Two jailers, A and B, are assigned to guard prisoner Z on alternating six-hour shifts. Both independently decide to withhold food from Z with the intention of causing his death. They do not communicate or coordinate with each other. Z dies of starvation. During trial, the question arises whether both A and B can be held liable for murder, or whether the absence of a shared plan limits liability. The court must apply the provision of the Sanhita dealing with cooperative commission of offences through separate acts and common intention. Which provision applies?",
+            "ground_truth_section_id": "Section 3(5)-(9) - Common Intention and Cooperation"
+        },
+        {
+            "difficulty": "hard",
+            "query": "An army colonel is charged both with committing assault under the Bharatiya Nyaya Sanhita and with deserting his post during active duty. His lawyer argues that the BNS governs all matters and the separate military law on desertion is superseded. The prosecution contends that a specific saving clause in the BNS preserves the applicability of the Armed Forces Act for desertion. The court must identify which provision of the BNS determines whether it displaces or co-exists with laws governing military offences like desertion.",
+            "ground_truth_section_id": "Section 1(6)"
+        },
+        {
+            "difficulty": "hard",
+            "query": "During a trial for grievous hurt, the accused pleads that he was a child under seven years of age at the time of the act. The relevant section defining grievous hurt in the BNS does not expressly mention any exception for children. The judge must determine whether the exception for children under seven nonetheless applies by operation of a general provision in the preliminary chapter, without the exception needing to be re-stated in the offence-defining section itself. Which provision of Chapter I governs the judge's reasoning?",
+            "ground_truth_section_id": "Section 3(1) - General Explanations"
+        }
+    ]
+}

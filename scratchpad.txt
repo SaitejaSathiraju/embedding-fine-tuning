@@ -1,0 +1,34 @@
+# Dataset Generation Scratchpad
+
+## Process Instructions
+1. Split `bns.md` into individual chapter files under `chapters/` folder using a temporary script.
+2. Open Claude.ai in browser.
+3. For each chapter (Chapter II to Chapter XX):
+   a. Open the corresponding chapter file in the browser or read its content.
+   b. Copy the content of `prompt.txt`.
+   c. Paste the prompt and the chapter text into Claude.
+   d. Wait for Claude's response.
+   e. Copy the generated JSON output.
+   f. Save/Append the JSON output to `1.json`.
+
+## Progress Tracker
+- [x] Chapter I (Already present in 1.json)
+- [ ] Chapter II
+- [ ] Chapter III
+- [ ] Chapter IV
+- [ ] Chapter V
+- [ ] Chapter VI
+- [ ] Chapter VII
+- [ ] Chapter VIII
+- [ ] Chapter IX
+- [ ] Chapter X
+- [ ] Chapter XI
+- [ ] Chapter XII
+- [ ] Chapter XIII
+- [ ] Chapter XIV
+- [ ] Chapter XV
+- [ ] Chapter XVI
+- [ ] Chapter XVII
+- [ ] Chapter XVIII
+- [ ] Chapter XIX
+- [ ] Chapter XX

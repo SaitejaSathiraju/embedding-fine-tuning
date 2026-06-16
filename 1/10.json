@@ -1,0 +1,686 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter X: Of Offences Relating to Coin, Currency-Notes, Bank-Notes, and Government Stamps (Sections 178-188)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 178",
+            "anchor": "A person manufactures fake hundred-rupee notes. What offence under BNS has been committed?",
+            "positive": "Whoever counterfeits, or knowingly performs any part of the process of counterfeiting, any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life or with imprisonment up to ten years and fine.",
+            "negative": "Whoever imports, exports, sells, delivers, or traffics in or uses as genuine any forged or counterfeit coin, stamp, currency-note or bank-note knowing the same to be forged or counterfeit shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "Counsel researching: what is the prescribed punishment range under Section 178 BNS for counterfeiting currency-notes or bank-notes, including whether life imprisonment is mandatory or discretionary?",
+            "positive": "Under Section 178, counterfeiting coin, Government stamps, currency-notes or bank-notes (or knowingly performing any part of the counterfeiting process) is punishable with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. The court has discretion to impose either life imprisonment or a term up to ten years, but a fine is mandatory in addition.",
+            "negative": "Section 187 punishes a person employed in a mint who, with intent to cause coins to be of different weight or composition than fixed by law, does any act or omits a legally bound act — punishable with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "What are the essential ingredients that must be proved to convict someone of counterfeiting under Section 178?",
+            "positive": "To convict under Section 178, the prosecution must show: (1) the accused counterfeited, or knowingly performed any part of the process of counterfeiting; (2) the subject-matter was a coin, a Government revenue stamp, a currency-note, or a bank-note; and (3) the act falls within the statutory definitions of 'counterfeiting coin' or 'counterfeiting Government stamp' under the Explanation to this section, including diminishing the weight, altering the composition, or altering the appearance of a coin.",
+            "negative": "Section 181 requires that the accused made, mended, bought, sold, disposed of, or possessed any machinery, die, instrument or material for forging or counterfeiting, for the purpose of being so used or knowing/having reason to believe it was intended to be so used."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "Under the Explanation to Section 178, what does 'bank-note' mean, and does it cover notes issued by foreign banks?",
+            "positive": "Under clause (1) of the Explanation to Section 178, 'bank-note' means a promissory note or engagement for the payment of money to bearer on demand issued by any person carrying on the business of banking in any part of the world, or issued by or under the authority of any State or Sovereign Power, and intended to be used as equivalent to, or as a substitute for, money. This definition is not limited to Indian banks — it expressly covers banking businesses anywhere in the world.",
+            "negative": "Clause (3) of the Explanation defines a person as committing the offence of 'counterfeiting Government stamp' who counterfeits by causing a genuine stamp of one denomination to appear like a genuine stamp of a different denomination."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "Under Section 178's Explanation, when does altering a genuine coin amount to 'counterfeiting coin'?",
+            "positive": "Under clause (4) of the Explanation to Section 178, a person commits the offence of counterfeiting coin who, intending to practise deception or knowing it likely that deception will thereby be practised, causes a genuine coin to appear like a different coin. Clause (5) further provides that the offence of 'counterfeiting coin' includes diminishing the weight or alteration of the composition, or alteration of the appearance, of the coin.",
+            "negative": "Section 187 deals with a person employed in a mint who, with intention, causes a coin issued from that mint to be of a different weight or composition from that fixed by law — punishable with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "How does counterfeiting under Section 178 differ from possessing instruments for counterfeiting under Section 181?",
+            "positive": "Section 178 punishes the actual act of counterfeiting, or knowingly performing any part of the process of counterfeiting, any coin, Government revenue stamp, currency-note or bank-note, with imprisonment for life or up to ten years and fine.",
+            "negative": "Section 181 punishes a preparatory stage — making, mending, buying, selling, disposing of, or possessing machinery, dies, instruments or material intended or believed to be intended for forging or counterfeiting — also punishable with imprisonment for life or up to ten years and fine, the same penalty as the completed offence."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "If someone alters a genuine ten-rupee coin to make it pass off as a different denomination coin, does this fall under Section 178 or under document-resembling offences?",
+            "positive": "It falls under Section 178. The Explanation to Section 178 defines counterfeiting coin to include causing a genuine coin to appear like a different coin with intent or knowledge that deception will be practised, and also includes diminishing the weight or altering the composition or appearance of the coin. This is punishable with imprisonment for life or up to ten years and fine.",
+            "negative": "Section 182 deals with making or using documents that purport to be, or resemble, currency-notes or bank-notes — punishable only with a fine which may extend to three hundred rupees, a much lesser offence than counterfeiting."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "A factory worker is found operating one machine in a sequence of machines used to print counterfeit currency, but did not handle the finished notes. Is this person liable under Section 178?",
+            "positive": "Yes. Section 178 criminalises whoever 'counterfeits, or knowingly performs any part of the process of counterfeiting' a currency-note or bank-note. A worker who knowingly operates even one machine in the counterfeiting chain performs 'part of the process' and is liable to imprisonment for life or up to ten years and fine, just as the principal counterfeiter is.",
+            "negative": "Section 179 instead targets persons who import, export, sell, deliver, buy, receive, traffic in, or use as genuine forged or counterfeit currency knowing or having reason to believe it to be forged — i.e., those handling the finished counterfeit product rather than producing it."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "A shopkeeper knowingly accepts and passes on counterfeit currency notes. What offence is committed?",
+            "positive": "Whoever imports or exports, or sells or delivers to, or buys or receives from, any other person, or otherwise traffics or uses as genuine, any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit, shall be punished with imprisonment for life or with imprisonment up to ten years and fine.",
+            "negative": "Whoever has in his possession any forged or counterfeit coin, stamp, currency-note or bank-note, knowing it to be forged or counterfeit and intending to use it as genuine, shall be punished with imprisonment up to seven years or fine or both."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "Practitioner query: under Section 179 BNS, does the offence require actual export/import of counterfeit notes, or is mere domestic sale or receipt sufficient?",
+            "positive": "Section 179 is satisfied by any of several alternative acts: importing, exporting, selling or delivering to, buying or receiving from, any other person, or otherwise trafficking or using as genuine, any forged or counterfeit coin, stamp, currency-note or bank-note, provided the person knew or had reason to believe it was forged or counterfeit. Cross-border movement is not required — a purely domestic sale or receipt with the requisite knowledge suffices, and the punishment is imprisonment for life or up to ten years and fine.",
+            "negative": "Section 180 punishes mere possession of forged or counterfeit currency where the possessor knows or has reason to believe it is forged and intends to use it as genuine or that it may be used as genuine — punishable with imprisonment up to seven years or fine or both."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "What are the essential ingredients of the offence of using as genuine forged or counterfeit currency under Section 179?",
+            "positive": "The essential ingredients of Section 179 are: (1) the article in question is a forged or counterfeit coin, Government stamp, currency-note or bank-note; (2) the accused imports, exports, sells, delivers, buys, receives, traffics in, or uses it as genuine; and (3) the accused knows or has reason to believe it to be forged or counterfeit. On proof of these elements, the punishment is imprisonment for life or imprisonment of either description up to ten years, along with fine.",
+            "negative": "Section 178's essential ingredients are that the accused counterfeited, or knowingly performed any part of the process of counterfeiting, a coin, Government revenue stamp, currency-note or bank-note — the act of creation, not dealing in an already-counterfeit item."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "Does Section 179 apply if a person only 'has reason to believe' a note is fake, even without actual knowledge?",
+            "positive": "Yes. Section 179 expressly covers a person who 'knows or has reason to believe' the coin, stamp, currency-note or bank-note to be forged or counterfeit. Reason to believe — i.e., constructive knowledge from surrounding circumstances — is sufficient to satisfy the mens rea requirement, and such a person who imports, exports, sells, delivers, buys, receives, traffics in, or uses the item as genuine is punishable with imprisonment for life or up to ten years and fine.",
+            "negative": "Section 184 requires that the person 'knows' the Government stamp to have been before used when fraudulently using it for any purpose — punishable with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "How is 'trafficking' in counterfeit currency under Section 179 different from merely 'possessing' it under Section 180?",
+            "positive": "Section 179 criminalises active dealing — importing, exporting, selling, delivering, buying, receiving, trafficking in, or using as genuine — forged or counterfeit coin, stamp, currency-note or bank-note, with the requisite knowledge or reason to believe, and is punishable with imprisonment for life or up to ten years and fine.",
+            "negative": "Section 180 criminalises the lesser act of merely having such forged or counterfeit items in one's possession, with knowledge or reason to believe they are forged and an intention to use them (or have them used) as genuine, punishable with a comparatively lower maximum of imprisonment up to seven years or fine or both. Section 180 also provides a defence where the possession is shown to be from a lawful source."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "A money-changer receives a bundle of foreign currency notes from a customer, later discovering some are counterfeit, but had already sold some of them on to another person before discovering this. If the money-changer had reason to suspect the notes were fake at the time of receiving and selling, which BNS provision applies?",
+            "positive": "Section 179 would apply. It covers a person who 'sells or delivers to, or buys or receives from, any other person' forged or counterfeit currency-notes, knowing or having reason to believe them to be forged or counterfeit. If the money-changer had reason to believe the notes were fake at the time of receiving and onward sale, both acts fall within Section 179's prohibition on trafficking, punishable with imprisonment for life or up to ten years and fine.",
+            "negative": "Section 178 instead applies to the person who actually counterfeited the notes or knowingly performed part of the counterfeiting process, not to a subsequent dealer in already-counterfeit notes."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "Cross-reference question: does Section 179 incorporate the Explanation definitions of 'coin', 'bank-note' and 'counterfeiting' found in Section 178?",
+            "positive": "Yes. The Explanation following Section 178 states 'For the purposes of this Chapter' it defines 'bank-note', 'coin', and the offences of 'counterfeiting Government stamp' and 'counterfeiting coin'. Since Section 179 falls within the same Chapter X, the terms 'forged or counterfeit coin, stamp, currency-note or bank-note' used in Section 179 are governed by those same Chapter-wide definitions.",
+            "negative": "Section 186(4) contains its own chapter-linking clause, providing that for purposes of that section and sections 178 to 181 and 183 to 185, the word 'Government' in relation to a postage stamp includes persons authorised by law to administer executive Government in any part of India or in any foreign country."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "If a person sells forged Government revenue stamps to another dealer knowing them to be forged, but the stamps are never actually used to pay any duty, is an offence still committed under Section 179?",
+            "positive": "Yes. Section 179 is complete upon the act of selling or delivering forged or counterfeit Government stamps to another person with knowledge or reason to believe they are forged, regardless of whether the stamps are subsequently used. The section punishes the trafficking transaction itself — imprisonment for life or up to ten years and fine — and does not require proof of actual use of the forged stamp.",
+            "negative": "Section 185 instead deals with erasing or removing from a genuine Government revenue stamp any mark denoting that it has been used, or knowingly possessing or selling such a stamp from which the cancellation mark has been erased, punishable with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "A person is found with fake currency notes in their pocket, intending to use them. What is the maximum punishment?",
+            "positive": "Whoever has in his possession any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit and intending to use it as genuine or that it may be used as genuine, shall be punished with imprisonment up to seven years or with fine or with both.",
+            "negative": "Whoever counterfeits any coin, stamp, currency-note or bank-note or knowingly performs any part of the counterfeiting process shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "Practitioner query: what is the precise mens rea standard required under Section 180 for possession of forged currency to attract liability, and is there a statutory burden-shifting defence?",
+            "positive": "Section 180 requires that the accused, while in possession of forged or counterfeit coin, stamp, currency-note or bank-note, must know or have reason to believe it to be forged or counterfeit, AND must intend to use it as genuine or intend that it may be used as genuine. The punishment is imprisonment up to seven years or fine or both. The Explanation to Section 180 creates a defence: if the person establishes that possession of the forged or counterfeit item is from a lawful source, it shall not constitute an offence under this section — placing the burden on the accused to establish lawful origin.",
+            "negative": "Section 179 requires that a person who imports, exports, sells, delivers, buys, receives, traffics in, or uses as genuine forged or counterfeit currency knows or has reason to believe it is forged — but does not require proof of any additional intention to use it as genuine, since the dealing itself constitutes the offence, punishable with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "What are the essential ingredients the prosecution must establish for a conviction under Section 180 for possession of counterfeit currency?",
+            "positive": "The essential ingredients of Section 180 are: (1) possession by the accused of a forged or counterfeit coin, Government stamp, currency-note or bank-note; (2) knowledge or reason to believe that it is forged or counterfeit; and (3) an intention to use it as genuine, or that it may be used as genuine. If all three are proved, the punishment is imprisonment of either description up to seven years, or fine, or both — unless the accused establishes the lawful-source defence under the Explanation.",
+            "negative": "The essential ingredients of Section 181 are: making, mending, or performing part of the process of making or mending, or buying, selling, disposing of, or possessing any machinery, die, instrument or material, for the purpose of, or with knowledge or reason to believe it is intended for, forging or counterfeiting coin, stamp, currency-note or bank-note — punishable with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "Edge case: a person finds a counterfeit five-hundred-rupee note on the street, picks it up not knowing it is fake, and keeps it in their wallet. Have they committed an offence under Section 180?",
+            "positive": "No. Section 180 requires that the possessor 'know or have reason to believe' the note to be forged or counterfeit, and additionally intend to use it as genuine or that it may be used as genuine. A person who innocently picks up a note without any knowledge or reason to believe it is counterfeit, and without the requisite intention, does not satisfy the mens rea elements of Section 180 and commits no offence under this section merely by possessing it.",
+            "negative": "Section 179 similarly requires knowledge or reason to believe that the coin, stamp, currency-note or bank-note is forged or counterfeit before liability attaches for importing, exporting, selling, delivering, buying, receiving, trafficking in, or using it as genuine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "If a bank cashier receives counterfeit notes in the ordinary course of business and can show they were deposited by a customer through normal banking channels, can the cashier rely on the Explanation to Section 180?",
+            "positive": "Potentially yes. The Explanation to Section 180 provides that if a person establishes the possession of the forged or counterfeit coin, stamp, currency-note or bank-note to be from a lawful source, it shall not constitute an offence under this section. A cashier who can show the notes came into their possession through ordinary, lawful banking transactions (e.g., a customer deposit through normal channels) may be able to invoke this defence, provided the other elements of knowledge and intention to use as genuine are also absent or rebutted.",
+            "negative": "No comparable lawful-source defence exists for Section 179 (using as genuine, trafficking in, forged currency) — that section is made out simply by the prohibited dealing combined with knowledge or reason to believe the item is forged, irrespective of how the item was originally acquired."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "How does the maximum punishment for possession of counterfeit currency under Section 180 compare to the maximum punishment for counterfeiting itself under Section 178?",
+            "positive": "Section 180 (possession of forged or counterfeit coin, Government stamp, currency-note or bank-note with knowledge and intent to use as genuine) carries a maximum of imprisonment of either description for a term up to seven years, or fine, or both.",
+            "negative": "Section 178 (counterfeiting, or knowingly performing any part of the counterfeiting process) carries a substantially higher maximum punishment of imprisonment for life, or imprisonment of either description for a term up to ten years, and shall also be liable to fine — reflecting that the creation of counterfeit currency is treated as the more serious offence."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "A person is caught with a bag of counterfeit hundred-rupee notes and admits they intended to circulate them at a local market. Which BNS section squarely covers mere possession with such intent, as opposed to the actual circulation?",
+            "positive": "Section 180 squarely covers this — possession of forged or counterfeit coin, stamp, currency-note or bank-note, with knowledge or reason to believe it is forged or counterfeit and intent to use it as genuine or that it may be used as genuine, is punishable with imprisonment up to seven years or fine or both, even before the actual circulation occurs.",
+            "negative": "If the person had gone further and actually sold or delivered the notes to vendors at the market knowing them to be forged, that act of trafficking would instead fall under Section 179, which carries a higher maximum of imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "Does Section 180 require the forged item to be 'used' as genuine, or is the intention to use it (or have it used) as genuine sufficient on its own?",
+            "positive": "The intention is sufficient on its own. Section 180 punishes possession of forged or counterfeit coin, stamp, currency-note or bank-note where the possessor knows or has reason to believe it is forged or counterfeit 'and intending to use the same as genuine or that it may be used as genuine.' Actual use is not an element of this offence — possession coupled with the requisite knowledge and intention completes the offence, punishable with imprisonment up to seven years or fine or both.",
+            "negative": "Section 179, by contrast, is centred on actual dealing acts — importing, exporting, selling, delivering, buying, receiving, trafficking in, or using as genuine — rather than mere possession with intent, and carries the higher punishment of imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "A person possesses a printing machine specifically for making fake currency. What offence is committed?",
+            "positive": "Whoever makes or mends, or performs any part of the process of making or mending, or buys, sells, disposes of, or has in his possession any machinery, die or instrument or material for the purpose of being used, or knowing it is intended to be used, for forging or counterfeiting any coin, stamp, currency-note or bank-note, shall be punished with imprisonment for life or up to ten years and fine.",
+            "negative": "Whoever counterfeits any coin, stamp, currency-note or bank-note shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "Practitioner query: under Section 181 BNS, is there an objective 'purpose' test independent of the accused's actual knowledge, for possession of counterfeiting machinery?",
+            "positive": "Yes. Section 181 covers possession (or making, mending, buying, selling, or disposing of) any machinery, die, instrument or material 'for the purpose of being used, OR knowing or having reason to believe that it is intended to be used,' for forging or counterfeiting coin, Government revenue stamps, currency-notes or bank-notes. This creates two alternative bases for liability: an objective purpose-based test (the item is for the purpose of being so used) and a subjective knowledge-based test (the possessor knows or has reason to believe it is intended for such use). Either suffices, and the punishment is imprisonment for life or up to ten years and fine.",
+            "negative": "Section 178 instead requires the act of counterfeiting itself, or knowingly performing any part of the process of counterfeiting — i.e., actual involvement in producing the counterfeit item, not merely possessing tools that could be used for that purpose."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "What are the essential ingredients of the offence under Section 181 for possessing instruments for counterfeiting?",
+            "positive": "The essential ingredients of Section 181 are: (1) the accused makes, mends, performs part of the process of making or mending, buys, sells, disposes of, or possesses any machinery, die, instrument or material; (2) such item is for the purpose of being used, or the accused knows or has reason to believe it is intended to be used, for forging or counterfeiting coin, a Government revenue stamp, a currency-note, or a bank-note. On proof, the punishment is imprisonment for life or imprisonment of either description up to ten years, and fine.",
+            "negative": "The essential ingredients of Section 178 are that the accused counterfeited, or knowingly performed any part of the process of counterfeiting, a coin, Government revenue stamp, currency-note or bank-note — focusing on the act of counterfeiting, not on dealing in the tools used for it."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "Edge case: a metal die used in legitimate jewellery-making is later discovered to also be capable of striking counterfeit coins, but the owner had no knowledge of this capability and never intended such use. Is the owner liable under Section 181?",
+            "positive": "No, not on these facts alone. Section 181 requires either that the item be possessed 'for the purpose of being used' for forging or counterfeiting, or that the possessor 'knows or has reason to believe' that it is intended to be so used. An owner who possesses a die for legitimate jewellery-making, with no knowledge or reason to believe it is intended for counterfeiting and no purpose of using it for that, does not satisfy the mens rea or purpose requirements of Section 181, even if the die is objectively capable of striking counterfeit coins.",
+            "negative": "Section 178's Explanation clause (5) provides that the offence of 'counterfeiting coin' includes diminishing the weight or alteration of the composition, or alteration of the appearance, of the coin — relevant if the die were actually used to alter genuine coins with the requisite intent or knowledge of likely deception."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "How does the offence of possessing counterfeiting instruments under Section 181 compare in punishment severity to the actual act of counterfeiting under Section 178?",
+            "positive": "Section 181 (making, mending, buying, selling, disposing of, or possessing machinery, dies, instruments or materials for forging or counterfeiting coin, Government stamp, currency-note or bank-note) is punishable with imprisonment for life, or imprisonment of either description up to ten years, and fine.",
+            "negative": "Section 178 (the completed act of counterfeiting, or knowingly performing any part of the process of counterfeiting) carries an identical maximum punishment of imprisonment for life or up to ten years and fine — the legislature treats preparatory possession of counterfeiting tools as equally serious as the act of counterfeiting itself."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "If a person sells a specialised currency-printing press to a buyer, knowing the buyer intends to print fake bank-notes, but the person never personally prints any notes, what offence under this Chapter has the seller committed?",
+            "positive": "The seller has committed an offence under Section 181, which covers a person who 'buys or sells or disposes of' any machinery, die, instrument or material, knowing or having reason to believe that it is intended to be used for forging or counterfeiting any coin, Government stamp, currency-note or bank-note. This is punishable with imprisonment for life or up to ten years and fine, even though the seller never personally performed any counterfeiting.",
+            "negative": "Section 179 instead applies to a person who imports, exports, sells, delivers, buys, or receives an already forged or counterfeit coin, stamp, currency-note or bank-note (i.e., the finished counterfeit product), knowing or having reason to believe it to be forged — not to a dealer in the tools used to make such products."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "Does Section 181 require that the machinery or instrument actually be used for counterfeiting, or is possession with the requisite intent/knowledge alone sufficient?",
+            "positive": "Possession (or making, mending, buying, selling, or disposing of) with the requisite purpose, knowledge, or reason to believe is alone sufficient under Section 181 — actual use of the machinery, die, instrument or material to produce counterfeit coin, stamp, currency-note or bank-note is not required for the offence to be complete. The punishment is imprisonment for life or up to ten years and fine.",
+            "negative": "Section 178's Explanation clause (4) similarly does not require that deception actually occur — it is enough that the person, in causing a genuine coin to appear like a different coin, intends to practise deception or knows it likely that deception will thereby be practised."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "A workshop is raided and police find half-finished counterfeit currency-note printing plates alongside fully-printed counterfeit notes. What offences under Sections 178, 179, 180 and 181 might separately apply to the workshop owner?",
+            "positive": "The workshop owner could face liability under multiple provisions of this Chapter for different facets of the operation: Section 178 for counterfeiting/performing part of the counterfeiting process on the finished notes (imprisonment for life or up to ten years and fine); Section 181 for possessing the half-finished plates and printing instruments for the purpose of forging or counterfeiting currency-notes (also imprisonment for life or up to ten years and fine); and Section 180 for possession of the already-counterfeit finished notes with intent to use them as genuine (imprisonment up to seven years or fine or both), subject to the lawful-source defence under its Explanation not applying here.",
+            "negative": "Section 179 would apply only if the owner had additionally imported, exported, sold, delivered, bought, received, trafficked in, or used as genuine the counterfeit notes, knowing or having reason to believe them to be forged — i.e., dealings beyond mere possession or production."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "An artist makes a document resembling a currency note for a school project. Can they be convicted?",
+            "positive": "Whoever makes, causes to be made, or uses for any purpose whatsoever, or delivers to any person, any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive, any currency-note or bank-note shall be punished with fine up to three hundred rupees — regardless of intent.",
+            "negative": "Whoever makes or possesses instruments or materials for forging or counterfeiting currency-notes or bank-notes shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "Practitioner query: under Section 182(2) BNS, what is the consequence if a person whose name appears on a 'currency-note-resembling' document refuses to disclose the printer's name and address to police?",
+            "positive": "Under sub-section (2) of Section 182, if any person whose name appears on a document the making of which is an offence under sub-section (1) refuses, without lawful excuse, to disclose to a police officer on being so required the name and address of the person by whom it was printed or otherwise made, such person shall be punished with fine which may extend to six hundred rupees — double the fine prescribed for the underlying offence under sub-section (1).",
+            "negative": "Section 178's Explanation clause (1) defines 'bank-note' for the purposes of this Chapter as a promissory note or engagement for payment of money to bearer on demand, issued by a banking business anywhere in the world, or by or under the authority of any State or Sovereign Power, intended as equivalent to or substitute for money."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "What are the essential ingredients of the offence under Section 182(1) for making or using documents resembling currency-notes?",
+            "positive": "The essential ingredients of Section 182(1) are: (1) the accused makes, causes to be made, uses for any purpose whatsoever, or delivers to any person; (2) any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive; (3) any currency-note or bank-note. Notably, no fraudulent intent or intent to deceive needs to be proved as a separate mental element — the test is whether the document is 'calculated to deceive' by its resemblance. The punishment is fine which may extend to three hundred rupees.",
+            "negative": "The essential ingredients of Section 178 require that the accused counterfeit, or knowingly perform any part of the process of counterfeiting, a coin, Government revenue stamp, currency-note or bank-note — a far more serious offence punishable with imprisonment for life or up to ten years and fine, requiring genuine counterfeiting rather than mere resemblance."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "Edge case: a presumption under Section 182(3) — if a person's name appears on a document resembling a currency-note, can they be presumed to have caused it to be made?",
+            "positive": "Yes. Sub-section (3) of Section 182 provides that where the name of any person appears on any document in respect of which any person is charged with an offence under sub-section (1), or on any other document used or distributed in connection with that document, it may, until the contrary is proved, be presumed that the person caused the document to be made. This is a rebuttable presumption that shifts the evidentiary burden to the named person.",
+            "negative": "Section 180's Explanation similarly creates a defence mechanism, but in the opposite direction: if a person establishes that possession of a forged or counterfeit coin, stamp, currency-note or bank-note is from a lawful source, it shall not constitute an offence under Section 180."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "How does the punishment for making a document resembling a currency-note under Section 182 compare with the punishment for actual counterfeiting under Section 178?",
+            "positive": "Section 182(1) — making, causing to be made, using, or delivering any document purporting to be, or resembling, or so nearly resembling as to be calculated to deceive, a currency-note or bank-note — is punishable only with a fine which may extend to three hundred rupees, with no imprisonment prescribed.",
+            "negative": "Section 178 — counterfeiting, or knowingly performing any part of the process of counterfeiting, a currency-note or bank-note — is punishable with imprisonment for life, or imprisonment of either description up to ten years, and fine, reflecting a vastly more severe penalty for genuine counterfeits versus mere resembling documents."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "A company prints promotional 'fake money' vouchers for an advertising campaign that closely resemble genuine currency notes in design and color. The printer's name does not appear on the vouchers. What offences might apply?",
+            "positive": "The printing and use of vouchers 'so nearly resembling as to be calculated to deceive' a currency-note or bank-note would fall under Section 182(1), punishable with a fine up to three hundred rupees, regardless of the promotional intent. If the printer's name is deliberately omitted and a person whose name does appear on the voucher refuses, without lawful excuse, to disclose the printer's name and address when required by police, that person becomes additionally liable under Section 182(2) to a fine up to six hundred rupees.",
+            "negative": "If the vouchers were instead so accurate as to constitute counterfeit currency-notes proper — i.e., genuine attempts to pass as real currency rather than merely resembling documents — the matter would fall under Section 178, carrying imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "Is intent to defraud a necessary element for an offence under Section 182, unlike Section 178 which requires deceptive intent for counterfeiting coins?",
+            "positive": "Section 182(1) does not require proof of fraudulent intent — it applies to whoever makes, causes to be made, uses for any purpose whatsoever, or delivers to any person, any document 'purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive' a currency-note or bank-note, punishable with fine up to three hundred rupees regardless of the maker's purpose.",
+            "negative": "By contrast, the Explanation to Section 178, clause (4), requires that for counterfeiting coin the person must be 'intending to practise deception, or knowing it to be likely that deception will thereby be practised' when causing a genuine coin to appear like a different coin."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "What is the maximum fine a person can face under Section 182 if they both make a document resembling a bank-note AND refuse to disclose the printer's identity to police without lawful excuse?",
+            "positive": "Such a person could face two separate fines under Section 182: a fine up to three hundred rupees under sub-section (1) for making, causing to be made, using, or delivering the document resembling a bank-note; and a separate fine up to six hundred rupees under sub-section (2) for refusing, without lawful excuse, to disclose to a police officer the name and address of the person by whom the document was printed or otherwise made, when required to do so.",
+            "negative": "Section 186(1) prescribes a single fine up to two hundred rupees for making, uttering, dealing in, selling, using for postal purposes, possessing without lawful excuse, or making/possessing dies or instruments for making, any fictitious stamp falsely purporting to be issued by Government for denoting a rate of postage."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "Distinguish: a person possesses a die for making documents that resemble currency-notes (Section 182) versus a person possessing a die for forging actual currency-notes (Section 181). How do the punishments differ?",
+            "positive": "Section 182 does not separately criminalise mere possession of dies or instruments for making documents resembling currency-notes; it punishes the making, causing to be made, using, or delivering of such resembling documents, with a fine up to three hundred rupees under sub-section (1).",
+            "negative": "Section 181, by contrast, expressly criminalises making, mending, buying, selling, disposing of, or possessing any machinery, die, instrument or material for the purpose of, or with knowledge or reason to believe it is intended for, forging or counterfeiting any coin, Government stamp, currency-note or bank-note — punishable with imprisonment for life or up to ten years and fine, a vastly more severe consequence reflecting the genuine forgery purpose."
+        },
+        {
+            "target_section_id": "Section 182",
+            "anchor": "If a person under sub-section (1) of Section 182 is charged, and their name appears on a related distributed pamphlet (not the resembling document itself), can the presumption under sub-section (3) still apply to them?",
+            "positive": "Yes. Sub-section (3) of Section 182 extends the presumption beyond the resembling document itself: where the name of a person appears 'on any other document used or distributed in connection with that document' (i.e., the document that is the subject of the sub-section (1) charge), it may, until the contrary is proved, be presumed that the person caused the document to be made. So a name appearing on a connected, distributed pamphlet can trigger the presumption.",
+            "negative": "No equivalent presumption mechanism appears in Section 179; liability there depends on proof that the person actually imported, exported, sold, delivered, bought, received, trafficked in, or used as genuine the forged or counterfeit item, with the requisite knowledge or reason to believe."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "A person removes a government revenue stamp from one document and reuses it on another. What offence is committed?",
+            "positive": "Whoever fraudulently or with intent to cause loss to the Government removes or effaces from any substance bearing any stamp issued by Government for the purpose of revenue any writing or document for which such stamp has been used, or removes from any writing or document a stamp which has been used for such writing or document in order that such stamp may be used for a different writing or document, shall be punished with imprisonment up to three years or fine or both.",
+            "negative": "Whoever fraudulently or with intent to cause loss to Government uses for any purpose a stamp issued by Government for revenue which he knows to have been before used shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "Practitioner query: under Section 183 BNS, what is the precise mens rea required — is 'fraudulently' an alternative to or in addition to 'intent to cause loss to the Government'?",
+            "positive": "Section 183 uses the disjunctive 'fraudulently or with intent to cause loss to the Government' — meaning either mental state suffices independently. The accused must either act fraudulently, OR with intent to cause loss to the Government (even without classic fraud), in (a) removing or effacing from any substance bearing a Government revenue stamp any writing or document for which the stamp has been used, or (b) removing from a writing or document a used stamp so that it may be used for a different writing or document. The punishment is imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 187 requires that a mint employee act 'with the intention of causing' coins to be of a different weight or composition from that fixed by law — a single specific intent requirement, not a disjunctive fraud/loss-to-Government formulation, punishable with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "What are the two distinct acts covered by Section 183 regarding Government revenue stamps?",
+            "positive": "Section 183 covers two distinct acts, each requiring fraud or intent to cause loss to the Government: (1) removing or effacing from any substance bearing a Government revenue stamp any writing or document for which such stamp has been used; and (2) removing from a writing or document a stamp which has been used for that writing or document, in order that the stamp may be used for a different writing or document. Both are punishable with imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 185 covers a different act: erasing or removing from a Government revenue stamp any mark put or impressed upon it to denote that it has been used, or knowingly possessing, selling, or disposing of such a stamp from which the cancellation mark has been erased or removed, or selling/disposing of a stamp known to have been used — punishable with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "Edge case: if a person effaces writing from a document bearing a Government revenue stamp purely by accident, with no fraudulent purpose and no intent to cause loss to the Government, are they liable under Section 183?",
+            "positive": "No. Section 183 requires that the removal or effacement be done 'fraudulently or with intent to cause loss to the Government.' Accidental effacement of writing from a stamped document, without either fraudulent intent or intent to cause loss to the Government, does not satisfy the mens rea requirement of Section 183 and would not attract liability under this section.",
+            "negative": "Section 184 likewise requires that the use of a previously-used Government stamp be 'fraudulently or with intent to cause loss to the Government' and that the person 'knows' the stamp to have been before used — an innocent or unknowing reuse would similarly not attract liability under Section 184."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "How does the punishment for removing a used Government stamp for reuse under Section 183 compare to using a stamp already known to be used under Section 184?",
+            "positive": "Section 183 (fraudulently or with intent to cause loss to Government, removing/effacing writing from a stamped substance, or removing a used stamp from a document to enable its use on a different document) is punishable with imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 184 (fraudulently or with intent to cause loss to Government, using for any purpose a Government revenue stamp known to have been before used) carries a lower maximum of imprisonment up to two years, or fine, or both — the act of physically removing a stamp for reuse is treated as marginally more serious than simply reusing an already-known-used stamp."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "A clerk peels off a used revenue stamp from an old agreement, intending to affix it to a new agreement to avoid paying fresh stamp duty, but is caught before affixing it to the new document. Has an offence under Section 183 already been completed?",
+            "positive": "Yes. Section 183 punishes the removal of a used stamp 'from any writing or document... in order that such stamp may be used for a different writing or document' — the offence is complete upon the fraudulent removal with that purpose, the punishment being imprisonment up to three years or fine or both. It is not necessary that the stamp actually be affixed to or used on the new document for the offence under Section 183 to be complete.",
+            "negative": "If the clerk had instead gone on to actually use that previously-used stamp for the new agreement, knowing it to have been before used, that subsequent act of use would separately fall under Section 184, punishable with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "Does Section 183 apply only to Government revenue stamps, or does it extend to postage stamps as well, given Section 186(4)'s cross-reference?",
+            "positive": "Section 186(4) provides that in sections 178 to 181 and sections 183 to 185 (both ranges inclusive), the word 'Government' — when used in connection with a stamp issued for denoting a rate of postage — shall be deemed to include the person or persons authorised by law to administer executive Government in any part of India or in any foreign country, notwithstanding the definition in clause (12) of section 2. This means Section 183's protection extends to postage stamps issued under such authority, not merely stamps issued by the Government of India for revenue in the strict sense.",
+            "negative": "Section 178's Explanation, by contrast, defines 'coin' by reference to the Coinage Act, 2011, and defines 'bank-note' to include notes issued by any banking business in any part of the world or by or under the authority of any State or Sovereign Power — separate definitional machinery applicable to Sections 178-182."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "What is the essential distinction between 'removing or effacing... any writing or document' versus 'removing... a stamp' under Section 183?",
+            "positive": "Section 183 criminalises two alternative acts when done fraudulently or with intent to cause loss to Government: first, removing or effacing from a stamped substance the writing or document for which the Government revenue stamp was used (destroying the record while leaving the stamp); and second, removing from a writing or document the used stamp itself, in order that the stamp may be reused on a different writing or document (preserving the stamp for fraudulent reuse). Both attract imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 185 addresses yet a third scenario: erasing or removing the cancellation mark from a Government revenue stamp (leaving both the stamp and its underlying document intact but altering the stamp's appearance to look unused), or knowingly possessing or selling such a tampered stamp — also punishable with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 183",
+            "anchor": "If someone removes a used Government revenue stamp from a document but their purpose was to destroy evidence in a civil dispute, not to enable reuse of the stamp or evade revenue, would Section 183 apply?",
+            "positive": "It depends on whether the act was done 'fraudulently or with intent to cause loss to the Government' — Section 183 requires this specific mental element for the removal or effacement of writing/document from a stamped substance, or removal of a stamp for reuse on a different document. If the sole purpose was destruction of civil evidence with no fraudulent intent and no intent to cause loss to the Government (e.g., no intention to reuse the stamp or evade duty), the specific elements of Section 183 may not be made out, though other provisions of the Sanhita relating to evidence destruction could potentially apply instead.",
+            "negative": "Section 184 similarly requires fraud or intent to cause loss to Government as the operative mental element for using a stamp known to have been previously used — a person using such a stamp purely by innocent mistake, without this intent, would not fall within Section 184."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "A person knowingly reuses a government stamp that has already been used to pay duty. What offence is this?",
+            "positive": "Whoever fraudulently or with intent to cause loss to the Government uses for any purpose a stamp issued by Government for the purpose of revenue which he knows to have been before used shall be punished with imprisonment up to two years or fine or both.",
+            "negative": "Whoever fraudulently removes from any substance bearing a government stamp the document for which such stamp was used, or removes a used stamp in order to reuse it on another document, shall be punished with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "Practitioner query: under Section 184 BNS, what knowledge element must the prosecution prove regarding the stamp's prior use, and does negligent failure to check suffice?",
+            "positive": "Section 184 requires that the accused 'knows' the Government revenue stamp to have been before used — actual knowledge is the standard, not mere negligence or a 'reason to believe' standard (unlike Sections 179 and 180, which extend to 'reason to believe'). The accused must also act fraudulently or with intent to cause loss to the Government in using the stamp for any purpose. On proof, the punishment is imprisonment of either description up to two years, or fine, or both.",
+            "negative": "Section 179, by contrast, extends liability to a person who 'knows or has reason to believe' the coin, stamp, currency-note or bank-note to be forged or counterfeit when importing, exporting, selling, delivering, buying, receiving, trafficking in, or using it as genuine — a broader standard than Section 184's 'knows'."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "What are the essential ingredients of the offence under Section 184 for using a previously-used Government stamp?",
+            "positive": "The essential ingredients of Section 184 are: (1) the accused uses for any purpose a stamp issued by Government for the purpose of revenue; (2) the accused knows the stamp to have been before used; and (3) the use is done fraudulently or with intent to cause loss to the Government. On proof of these elements, the punishment is imprisonment of either description for a term up to two years, or fine, or both.",
+            "negative": "The essential ingredients of Section 185 are different: erasing or removing from a Government revenue stamp any mark denoting that it has been used, or knowingly possessing, selling, or disposing of such a stamp from which the mark has been erased or removed, or selling/disposing of a stamp known to have been used — done fraudulently or with intent to cause loss to Government — punishable with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "Edge case: a person affixes a Government revenue stamp to a new document, believing in good faith it to be a fresh, unused stamp, but it turns out the stamp had been used before and the cancellation mark had been erased by a previous holder. Is this person liable under Section 184?",
+            "positive": "Not under Section 184 on these facts. Section 184 requires that the person 'knows' the stamp to have been before used and acts fraudulently or with intent to cause loss to the Government. A person who genuinely and reasonably believes the stamp to be unused (e.g., because the cancellation mark was erased by someone else) lacks the requisite knowledge and fraudulent intent, and would not be liable under Section 184.",
+            "negative": "The person who actually erased the cancellation mark from the stamp, or who knowingly possessed or sold the stamp after such erasure, would instead be liable under Section 185, which punishes erasure of a used-mark from a Government revenue stamp, or knowingly possessing or selling such a stamp, done fraudulently or with intent to cause loss to Government — imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "Why does Section 184 prescribe a lower maximum punishment (two years) than Section 183 (three years) and Section 185 (three years), given all three deal with Government revenue stamp fraud?",
+            "positive": "Section 184 punishes using for any purpose a Government stamp issued for revenue which the person knows to have been before used, done fraudulently or with intent to cause loss to Government, with imprisonment of either description up to two years, or fine, or both. This is the lowest maximum among the trio of stamp-fraud provisions (Sections 183-185), reflecting that simply reusing a known-used stamp is treated as a less grave act than physically tampering with the stamp itself.",
+            "negative": "Section 183 (fraudulently removing/effacing writing or removing a used stamp for reuse on another document) and Section 185 (fraudulently erasing the cancellation mark on a stamp, or knowingly possessing/selling such a tampered stamp) both carry the higher maximum of imprisonment up to three years, or fine, or both, reflecting the additional act of physical tampering involved in those offences."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "A trader is found to have used the same postage stamp twice on two different letters, knowing the stamp had already been franked once, with intent to avoid paying for fresh postage. Does Section 184 apply given the postal context?",
+            "positive": "Yes, by virtue of Section 186(4), which provides that for the purposes of sections 178 to 181 and sections 183 to 185 (both ranges inclusive), the word 'Government,' when used in connection with a stamp issued for denoting a rate of postage, is deemed to include the person or persons authorised by law to administer executive Government in any part of India or in any foreign country. Thus Section 184's reference to 'a stamp issued by Government for the purpose of revenue' extends to postage stamps in this context, and using a known-already-used postage stamp fraudulently or with intent to cause loss falls within Section 184, punishable with imprisonment up to two years or fine or both.",
+            "negative": "Section 186(1)(a) separately punishes whoever knowingly utters, deals in, sells, or uses for any postal purpose any 'fictitious stamp' — i.e., a stamp falsely purporting to be issued by Government for denoting a rate of postage, or any facsimile, imitation or representation of such a stamp — with fine up to two hundred rupees, a distinct offence from reusing a genuine but already-used stamp."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "Does the word 'uses for any purpose' in Section 184 limit the offence to using the stamp for its original revenue-stamping function, or does it cover any use whatsoever?",
+            "positive": "Section 184's phrase 'uses for any purpose' is broad and is not limited to the stamp's original revenue function — it covers any use whatsoever of a Government revenue stamp which the person knows to have been before used, provided the use is fraudulent or done with intent to cause loss to the Government. The punishment is imprisonment up to two years or fine or both.",
+            "negative": "Section 183's first limb similarly uses broad language — 'removes or effaces from any substance... any writing or document for which such stamp has been used' — covering effacement of the underlying writing regardless of the specific method used, provided done fraudulently or with intent to cause loss to Government, punishable with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "If a person sells, rather than personally uses, a Government revenue stamp which they know to have been previously used and from which the cancellation mark has been erased, which section applies — 184 or 185?",
+            "positive": "Section 185 would apply to the act of selling or disposing of such a stamp. Section 185 expressly covers a person who 'sells or disposes of any such stamp which he knows to have been used' (in addition to covering erasure of the cancellation mark and possession/sale of stamps from which the mark has been erased), done fraudulently or with intent to cause loss to Government, punishable with imprisonment up to three years or fine or both.",
+            "negative": "Section 184 instead targets a person who personally 'uses for any purpose' a Government revenue stamp known to have been before used, fraudulently or with intent to cause loss to Government — punishable with the lower maximum of imprisonment up to two years or fine or both. Mere sale to another person, without personal use, is not the conduct targeted by Section 184."
+        },
+        {
+            "target_section_id": "Section 184",
+            "anchor": "Comparison question: in terms of the chapter's structure, how do Sections 183, 184 and 185 collectively form a scheme addressing fraud involving Government revenue stamps, and where does Section 184 fit?",
+            "positive": "Sections 183-185 form a progressive scheme targeting fraud on Government revenue through stamp reuse: Section 183 punishes the physical removal of a used stamp from a document (or effacement of the writing) in order to enable reuse elsewhere, with imprisonment up to three years; Section 184 — the middle provision — punishes the actual subsequent use, for any purpose, of a Government revenue stamp known to have been before used, fraudulently or with intent to cause loss to Government, with imprisonment up to two years; and Section 185 punishes erasing the cancellation mark on a stamp (a means of disguising prior use) or knowingly possessing or selling such a tampered or known-used stamp, with imprisonment up to three years.",
+            "negative": "By contrast, Sections 178-181 form a separate scheme addressing counterfeiting of coin, currency-notes, bank-notes and Government stamps: Section 178 punishes the act of counterfeiting itself (imprisonment for life or up to ten years and fine), Section 179 punishes trafficking in the resulting counterfeit items (same maximum), Section 180 punishes mere possession of counterfeit items with intent to use as genuine (imprisonment up to seven years or fine or both), and Section 181 punishes possession of the instruments used for counterfeiting (imprisonment for life or up to ten years and fine)."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "A person erases the cancellation mark from a used government revenue stamp to make it appear unused. What offence has been committed?",
+            "positive": "Whoever fraudulently or with intent to cause loss to Government erases or removes from a stamp issued by Government for the purpose of revenue any mark put or impressed upon such stamp for the purpose of denoting that the same has been used, or knowingly has in his possession or sells such stamp from which such mark has been erased or removed, shall be punished with imprisonment up to three years or fine or both.",
+            "negative": "Whoever fraudulently uses for any purpose a government revenue stamp which he knows to have been before used shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "Practitioner query: how many distinct acts does Section 185 BNS criminalise in relation to a Government revenue stamp's cancellation mark, and what is the common mental element across all of them?",
+            "positive": "Section 185 criminalises three distinct acts in relation to a Government revenue stamp: (1) erasing or removing from the stamp any mark put or impressed upon it for the purpose of denoting that it has been used; (2) knowingly possessing, selling, or disposing of any such stamp from which such mark has been erased or removed; and (3) selling or disposing of any such stamp which the person knows to have been used. The common mental element across all three is that the act must be done 'fraudulently or with intent to cause loss to Government.' The punishment for any of these is imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 183, by contrast, criminalises only two acts — removing/effacing writing from a stamped substance, and removing a used stamp from a document to enable its reuse on a different document — both also requiring fraud or intent to cause loss to Government, punishable with the same maximum of imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "What are the essential ingredients for a conviction under Section 185 based on 'knowingly possessing' a tampered stamp, as opposed to the erasure act itself?",
+            "positive": "For the possession-based limb of Section 185, the essential ingredients are: (1) the accused knowingly has in his possession (or sells or disposes of) a stamp issued by Government for the purpose of revenue; (2) from which the cancellation mark has been erased or removed; and (3) the possession/sale/disposal is done fraudulently or with intent to cause loss to Government. Note that this limb does not require the accused to have personally performed the erasure — knowing possession or dealing with an already-tampered stamp suffices, punishable with imprisonment up to three years or fine or both.",
+            "negative": "Section 181's essential ingredients require making, mending, or performing part of the process of making or mending, or buying, selling, disposing of, or possessing machinery, dies, instruments or material for forging or counterfeiting coin, Government stamp, currency-note or bank-note — a separate possession-based offence but concerning counterfeiting tools rather than tampered revenue stamps, punishable with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "Edge case: a stamp collector innocently buys an old, used postage stamp from which the cancellation mark appears to have faded naturally over decades, unaware that it was deliberately erased. Is the collector liable under Section 185?",
+            "positive": "No, not without the requisite mens rea. Section 185 requires that the possession, sale, or disposal of a stamp from which the cancellation mark has been erased or removed be done 'knowingly' AND 'fraudulently or with intent to cause loss to Government.' An innocent collector who is unaware that the mark was deliberately erased, and who has no fraudulent purpose or intent to cause loss to Government (e.g., is not attempting to use the stamp for its revenue or postal function), would not satisfy the mental elements of Section 185.",
+            "negative": "Similarly, Section 184 requires that the person 'knows' the stamp to have been before used and acts fraudulently or with intent to cause loss to Government when using it — an innocent purchaser using an apparently-fresh stamp without such knowledge would not be liable under Section 184 either."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "How does the maximum punishment under Section 185 for erasing a stamp's cancellation mark compare with Section 184's punishment for using a known-used stamp?",
+            "positive": "Section 185 — fraudulently or with intent to cause loss to Government, erasing or removing the used-mark from a Government revenue stamp, or knowingly possessing, selling, or disposing of such a stamp (or one known to have been used) — is punishable with imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 184 — fraudulently or with intent to cause loss to Government, using for any purpose a Government revenue stamp known to have been before used (without any erasure of marks) — carries a lower maximum of imprisonment up to two years, or fine, or both. The act of tampering with the stamp's cancellation mark under Section 185 is treated more seriously than simply reusing a stamp known to be used."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "A person sells a batch of Government revenue stamps to a buyer, and the seller knows the stamps have already been used (even though no cancellation mark was ever erased — the marks are still visible). Is the seller liable under Section 185?",
+            "positive": "Yes, potentially. Section 185 expressly covers a person who, fraudulently or with intent to cause loss to Government, 'sells or disposes of any such stamp which he knows to have been used' — this limb does not require that any cancellation mark be erased; selling a stamp known to be used, with the requisite fraudulent intent or intent to cause loss to Government, is itself sufficient for liability under Section 185, punishable with imprisonment up to three years or fine or both.",
+            "negative": "Section 179 similarly penalises selling or delivering forged or counterfeit coin, stamp, currency-note or bank-note to another person, knowing or having reason to believe it to be forged or counterfeit — but that offence concerns counterfeit items generally (punishable with imprisonment for life or up to ten years and fine), not specifically the sale of genuine-but-previously-used revenue stamps."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "Distinguish Section 185's erasure-of-cancellation-mark offence from Section 178's counterfeiting-of-Government-stamp offence — could the same conduct fall under both?",
+            "positive": "Section 185 deals with a genuine Government revenue stamp that has been used and bears a cancellation mark — the offence lies in erasing that mark (or dealing in a stamp from which it has been erased), fraudulently or with intent to cause loss to Government, punishable with imprisonment up to three years or fine or both.",
+            "negative": "Section 178's Explanation clause (3) defines 'counterfeiting Government stamp' as causing a genuine stamp of one denomination to appear like a genuine stamp of a different denomination — an entirely different act (altering the apparent denomination of a stamp) from erasing a used-mark, punishable far more severely with imprisonment for life or up to ten years and fine. The two offences address different forms of stamp manipulation and would not typically overlap on the same facts."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "If postage stamps are involved rather than revenue stamps in the strict sense, does Section 185's reference to 'a stamp issued by Government for the purpose of revenue' still apply to erasing the franking/cancellation mark on a postage stamp?",
+            "positive": "Yes. By operation of Section 186(4), for the purposes of sections 183 to 185 (among others), the word 'Government' — when used in connection with a stamp issued for denoting a rate of postage — is deemed to include the person or persons authorised by law to administer executive Government in any part of India or in any foreign country. Accordingly, Section 185's prohibition on erasing the used-mark (e.g., a postal cancellation/franking mark), or knowingly possessing or selling such a tampered postage stamp, fraudulently or with intent to cause loss to Government, applies to postage stamps as well, punishable with imprisonment up to three years or fine or both.",
+            "negative": "Section 186(3) separately defines 'fictitious stamp' for the purposes of Section 186 itself as any stamp falsely purporting to be issued by Government for denoting a rate of postage, or any facsimile, imitation or representation of such a stamp — a definition specific to the fictitious-stamp offence in Section 186, distinct from the genuine-but-tampered stamps addressed in Section 185."
+        },
+        {
+            "target_section_id": "Section 185",
+            "anchor": "What is the difference in conduct between 'knowingly has in his possession... such stamp from which such mark has been erased' and 'sells or disposes of any such stamp which he knows to have been used' under Section 185?",
+            "positive": "Section 185 distinguishes between possessing/selling/disposing of a stamp 'from which such mark has been erased or removed' (i.e., a stamp that has been physically tampered with to remove the cancellation indicator) and selling or disposing of a stamp 'which he knows to have been used' (i.e., a stamp that still bears its used/cancelled status but is being sold or disposed of anyway, with knowledge of its used status). Both categories of conduct, when done fraudulently or with intent to cause loss to Government, attract the same punishment of imprisonment up to three years or fine or both.",
+            "negative": "Section 184 addresses only the act of 'using for any purpose' a stamp known to have been before used — it does not separately address possession, sale, or disposal of such stamps to third parties, which instead fall within Section 185's broader scope; Section 184 carries the lower maximum of imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "A person makes stamps that falsely purport to be postal stamps issued by the Government. What offence is committed?",
+            "positive": "Whoever makes, knowingly utters, deals in or sells any fictitious stamp, or knowingly uses for any postal purpose any fictitious stamp, or has in possession without lawful excuse any fictitious stamp, or makes or has any die or instrument for making any fictitious stamp, shall be punished with fine up to two hundred rupees. Fictitious stamp means a stamp falsely purporting to be issued by Government for denoting a rate of postage.",
+            "negative": "Whoever counterfeits any stamp issued by Government for the purpose of revenue shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "Practitioner query: under Section 186(1) BNS, what are the three distinct paragraphs (a), (b) and (c) covering fictitious stamps, and is the punishment the same for all three?",
+            "positive": "Section 186(1) sets out three limbs, all carrying the same punishment of fine up to two hundred rupees: clause (a) covers whoever makes, knowingly utters, deals in or sells any fictitious stamp, or knowingly uses for any postal purpose any fictitious stamp; clause (b) covers whoever has in his possession, without lawful excuse, any fictitious stamp; and clause (c) covers whoever makes or, without lawful excuse, has in his possession any die, plate, instrument or materials for making any fictitious stamp. Sub-section (2) additionally provides that any such stamp, die, plate, instrument or materials in a person's possession for making a fictitious stamp may be seized and, if seized, shall be forfeited.",
+            "negative": "Section 182(1) and (2) instead deal with documents resembling currency-notes or bank-notes: making, causing to be made, using, or delivering such a document attracts a fine up to three hundred rupees under sub-section (1), while refusing without lawful excuse to disclose the printer's identity to police attracts a separate fine up to six hundred rupees under sub-section (2)."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "What is the statutory definition of 'fictitious stamp' under Section 186(3), and what are the essential ingredients of the offence built around that definition?",
+            "positive": "Section 186(3) defines 'fictitious stamp' as any stamp falsely purporting to be issued by Government for the purpose of denoting a rate of postage, or any facsimile or imitation or representation, whether on paper or otherwise, of any stamp issued by Government for that purpose. The essential ingredients of the Section 186(1) offence are therefore: (1) the existence of a 'fictitious stamp' as so defined; and (2) the accused makes, utters, deals in, sells, uses for postal purposes, or possesses without lawful excuse such a stamp, or makes or possesses (without lawful excuse) a die, plate, instrument or materials for making one. The punishment is fine up to two hundred rupees, with seizure and forfeiture under sub-section (2).",
+            "negative": "Section 178's Explanation clause (2) defines 'coin' by reference to section 2 of the Coinage Act, 2011, and includes metal used for the time being as money, stamped and issued by or under the authority of any State or Sovereign Power and intended to be so used — a completely different definitional anchor from 'fictitious stamp.'"
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "Edge case: a souvenir shop sells novelty stamp-shaped stickers that are clearly marked 'NOT FOR POSTAGE — SOUVENIR ONLY' and bear no resemblance to any real postage rate denomination. Would these qualify as 'fictitious stamps' under Section 186(3)?",
+            "positive": "It is arguable that such stickers would not fall within Section 186(3)'s definition of 'fictitious stamp,' which requires the item to be a stamp 'falsely purporting to be issued by Government for the purpose of denoting a rate of postage,' or a facsimile, imitation or representation of a genuine Government postage stamp. A novelty sticker clearly marked as a non-postal souvenir, with no design purporting to denote an actual postage rate or resembling a genuine Government stamp, may not 'falsely purport' to be a Government postage stamp and so may fall outside the definition — though this would be a question of fact and degree in each case.",
+            "negative": "By contrast, Section 182(1) covers documents 'so nearly resembling as to be calculated to deceive' a currency-note or bank-note — a broader 'calculated to deceive' standard that focuses on resemblance and deceptive potential rather than the narrower 'falsely purporting to be issued by Government' formulation in Section 186(3)."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "How does the punishment for dealing in fictitious postal stamps under Section 186 compare with the punishment for counterfeiting Government revenue stamps under Section 178?",
+            "positive": "Section 186(1) — making, uttering, dealing in, selling, using for postal purposes, or possessing without lawful excuse a fictitious stamp (or making/possessing the means to make one) — is punishable only with a fine which may extend to two hundred rupees, the lowest monetary maximum among the offences in this Chapter, alongside seizure and forfeiture of the offending items under sub-section (2).",
+            "negative": "Section 178 — counterfeiting (or knowingly performing any part of the process of counterfeiting) a coin, a Government revenue stamp, a currency-note, or a bank-note — carries the most severe punishment in the Chapter: imprisonment for life, or imprisonment of either description up to ten years, and fine. The vast gap reflects that 'fictitious' postal stamps under Section 186 are treated as a minor deception, whereas counterfeiting genuine Government instruments under Section 178 is treated as among the most serious offences."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "What happens to fictitious stamps, dies, plates, instruments or materials that are seized under Section 186?",
+            "positive": "Under sub-section (2) of Section 186, any such stamp, die, plate, instrument or materials in the possession of any person for making any fictitious stamp may be seized, and if seized, shall be forfeited. This is in addition to the fine up to two hundred rupees prescribed under sub-section (1) for the underlying offence.",
+            "negative": "No equivalent seizure-and-forfeiture provision is found within Sections 178-181; those sections (counterfeiting and possession of counterfeiting instruments) prescribe imprisonment for life or up to ten years and fine, but do not separately codify a forfeiture mechanism for the seized instruments within the section text itself."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "A person possesses a die for making fictitious postal stamps and claims they have a 'lawful excuse' for possessing it (e.g., they are a licensed stamp designer for a private courier company). Does Section 186(1)(c) still apply?",
+            "positive": "Section 186(1)(c) punishes whoever 'makes or, without lawful excuse, has in his possession any die, plate, instrument or materials for making any fictitious stamp.' The phrase 'without lawful excuse' qualifies the possession limb — a person who can establish a lawful excuse for possessing such a die (such as legitimate licensed work unrelated to falsely purporting Government postage stamps) would fall outside this particular limb of the offence. However, note that the 'makes' limb of clause (c) is not itself qualified by 'lawful excuse' in the same way, so actually making such a die could still be scrutinised separately.",
+            "negative": "Section 186(1)(b) similarly punishes whoever 'has in his possession, without lawful excuse, any fictitious stamp' itself — the 'lawful excuse' qualifier applies to mere possession of the fictitious stamp, separate from clause (a)'s prohibition on making, uttering, dealing in, selling, or using such a stamp for postal purposes (which carries no 'lawful excuse' qualifier)."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "Cross-reference question: Section 186(4) extends the meaning of 'Government' for certain other sections in this Chapter when postage stamps are involved — which sections does this extension cover, and what does it provide?",
+            "positive": "Section 186(4) provides that in Section 186 itself, and also in sections 178 to 181 (both inclusive) and sections 183 to 185 (both inclusive), the word 'Government,' when used in connection with or in reference to any stamp issued for the purpose of denoting a rate of postage, shall — notwithstanding anything in clause (12) of section 2 — be deemed to include the person or persons authorised by law to administer executive Government in any part of India or in any foreign country. Note that this extension expressly covers Sections 178-181 and 183-185, but Section 182 (documents resembling currency-notes) is not listed among the sections to which this extension applies.",
+            "negative": "Section 178's own Explanation, clause (1), defines 'bank-note' for purposes of the whole Chapter as covering notes issued by banking businesses 'in any part of the world,' or issued by or under the authority of any State or Sovereign Power — a separate, broader internationalisation of scope specific to bank-notes, distinct from Section 186(4)'s narrower extension concerning postage stamps."
+        },
+        {
+            "target_section_id": "Section 186",
+            "anchor": "Distinguish: a person knowingly uses a 'fictitious stamp' for postal purposes under Section 186(1)(a) versus a person fraudulently uses a genuine Government revenue stamp known to have been before used under Section 184. How do the two differ in subject-matter and punishment?",
+            "positive": "Section 186(1)(a) targets the use, for postal purposes, of a 'fictitious stamp' — i.e., an item falsely purporting to be a Government postage stamp, or a facsimile, imitation or representation of one, that was never a genuine Government-issued stamp at all. This is punishable with fine up to two hundred rupees.",
+            "negative": "Section 184 targets the use, for any purpose, of a genuine stamp that WAS validly issued by Government for revenue purposes but has already been used once before — the stamp itself is authentic, but its reuse is fraudulent or done with intent to cause loss to Government. This is punishable with imprisonment of either description up to two years, or fine, or both — a materially more severe penalty than Section 186(1)(a), reflecting the difference between a wholly fake item and the fraudulent reuse of a genuine one."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "A mint employee deliberately adjusts coin presses to produce coins of incorrect weight. What offence is committed?",
+            "positive": "Whoever, being employed in any mint lawfully established in India, does any act or omits what he is legally bound to do with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law, shall be punished with imprisonment up to seven years and fine.",
+            "negative": "Whoever, without lawful authority, takes out of any mint lawfully established in India any coining tool or instrument shall be punished with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "Practitioner query: under Section 187 BNS, can liability arise from an omission as well as a positive act, and what must be the specific intent?",
+            "positive": "Yes. Section 187 covers a person 'employed in any mint lawfully established in India' who 'does any act, or omits what he is legally bound to do, with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law.' Both a positive act and a legally-bound omission can found liability, provided the specific intent — to cause the resulting coin to deviate in weight or composition from the legally fixed standard — is established. The punishment is imprisonment of either description up to seven years, and fine (fine is mandatory, not merely discretionary).",
+            "negative": "Section 178's Explanation clause (5) provides that the offence of 'counterfeiting coin' includes diminishing the weight or alteration of the composition, or alteration of the appearance, of the coin — but Section 178 applies generally to anyone who counterfeits, not specifically to a person employed in a lawfully established mint acting on the mint's own production."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "What are the essential ingredients required to convict a mint employee under Section 187?",
+            "positive": "The essential ingredients of Section 187 are: (1) the accused is employed in a mint lawfully established in India; (2) the accused does any act, or omits an act they are legally bound to do; and (3) the act or omission is done with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law. On proof, the punishment is imprisonment of either description for a term up to seven years, and the accused shall also be liable to fine.",
+            "negative": "The essential ingredients of Section 188 are: (1) the accused takes out of a mint lawfully established in India any coining tool or instrument; (2) the accused does so without lawful authority. No employment relationship with the mint is required for Section 188, unlike Section 187's requirement that the accused be 'employed in' the mint."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "Edge case: a mint employee, due to a genuine mechanical malfunction they were unaware of, produces coins of incorrect weight, with no intention of causing this deviation. Are they liable under Section 187?",
+            "positive": "No. Section 187 requires that the act or omission be done 'with the intention of causing' the coin to be of a different weight or composition from that fixed by law. A mint employee who, due to a genuine mechanical malfunction of which they were unaware, inadvertently produces coins of incorrect weight, without any such intention, does not satisfy the specific intent requirement of Section 187 and is not liable under this section.",
+            "negative": "Section 188 requires that the taking of a coining tool or instrument out of the mint be 'without lawful authority' — an employee who removes a tool with proper authorisation (e.g., for authorised repair off-site) would not satisfy this element of Section 188 either, since the taking would be with lawful authority."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "How does the punishment under Section 187 for a mint employee causing coins to deviate from the legally fixed weight or composition compare to the punishment under Section 178 for counterfeiting coin generally?",
+            "positive": "Section 187 — a person employed in a lawfully established Indian mint who, with intent, causes coins issued from that mint to be of a different weight or composition from that fixed by law — is punishable with imprisonment of either description up to seven years, and fine.",
+            "negative": "Section 178 — counterfeiting coin generally (including, per its Explanation, diminishing the weight or altering the composition or appearance of a coin with intent to deceive or knowledge that deception is likely) — carries a far higher maximum punishment of imprisonment for life, or imprisonment of either description up to ten years, and fine. Section 187 is thus treated as a less severe, insider-specific offence relative to general counterfeiting."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "A senior mint official deliberately fails to recalibrate a coin-stamping machine that they are duty-bound to inspect weekly, knowing this omission will result in coins being struck with a slightly lower metal content than legally prescribed, in order to skim the difference in metal for personal gain. Which BNS provision applies, and is the omission itself enough?",
+            "positive": "Section 187 applies. It expressly covers a person employed in a lawfully established mint who 'omits what he is legally bound to do' — here, the duty-bound weekly recalibration — 'with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law.' The deliberate omission, coupled with the intent to cause the weight/composition deviation (for the purpose of skimming metal), satisfies Section 187, punishable with imprisonment up to seven years and fine. The omission alone, combined with the requisite intent, is sufficient — no separate positive act is required.",
+            "negative": "If the same official also physically removed a die or coining tool from the mint premises without authorisation to facilitate this scheme, that separate act would additionally fall under Section 188, which punishes taking any coining tool or instrument out of a mint lawfully established in India without lawful authority, punishable with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "Does Section 187 apply to employees of any mint, or only mints 'lawfully established in India'? What about a counterfeit/illegal private mint?",
+            "positive": "Section 187 expressly applies only to a person 'employed in any mint lawfully established in India.' The reference to a mint 'lawfully established in India' is a jurisdictional and definitional limitation — it confines Section 187 to official, legally constituted minting facilities.",
+            "negative": "A person operating, or employed at, an illegal/counterfeit private minting operation producing fake coins would instead fall under Section 178 (counterfeiting coin, or knowingly performing any part of the counterfeiting process) and potentially Section 181 (possessing machinery, dies or instruments for counterfeiting coin) — both punishable with imprisonment for life or up to ten years and fine — since such an operation is not a mint 'lawfully established in India' for purposes of Section 187."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "Is fine mandatory in addition to imprisonment under Section 187, or is it an alternative to imprisonment?",
+            "positive": "Under Section 187, the punishment is 'imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine' — the phrase 'and shall also be liable to fine' indicates that fine is imposed in addition to imprisonment, not as an alternative to it.",
+            "negative": "By contrast, Section 180 prescribes 'imprisonment of either description for a term which may extend to seven years, or with fine, or with both' for possession of forged or counterfeit currency — here fine and imprisonment are alternatives (or may be combined), giving the court more flexible sentencing options than under Section 187."
+        },
+        {
+            "target_section_id": "Section 187",
+            "anchor": "Both Section 187 and Section 188 carry the same maximum imprisonment of seven years and mandatory fine — what is the key factual distinction between the conduct each addresses?",
+            "positive": "Section 187 addresses conduct by a person employed in a lawfully established Indian mint who, by act or legally-bound omission, intentionally causes coins issued from that mint to deviate in weight or composition from the legally fixed standard — i.e., tampering with the integrity of the coins themselves as products of the mint.",
+            "negative": "Section 188 addresses the unauthorised physical removal of a coining tool or instrument from a lawfully established Indian mint — i.e., theft or unauthorised taking of the mint's equipment, without lawful authority, rather than tampering with the coins produced. Both carry imprisonment up to seven years and fine, but target different stages and aspects of mint security."
+        },
+        {
+            "target_section_id": "Section 188",
+            "anchor": "A person removes a coining die from an Indian government mint without lawful authority. What offence is committed?",
+            "positive": "Whoever without lawful authority takes out of any mint lawfully established in India any coining tool or instrument shall be punished with imprisonment up to seven years and fine.",
+            "negative": "Whoever being employed in any mint does any act with the intention of causing coins to be of different weight or composition from that fixed by law shall be punished with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 178",
+            "anchor": "Is a person who only performs one step in the counterfeiting process (e.g., only inks the press) guilty under Section 178?",
+            "positive": "Yes. Section 178 expressly provides that whoever knowingly performs any part of the process of counterfeiting any coin, currency-note or bank-note is guilty — not just the person who completes the full process.",
+            "negative": "Whoever possesses instruments or materials knowing they are intended to be used for counterfeiting coins or currency-notes shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 180",
+            "anchor": "Can a person avoid liability for possession of counterfeit notes if they can prove the notes came from a lawful source?",
+            "positive": "Yes. Section 180 provides that if a person establishes the possession of the forged or counterfeit note to be from a lawful source, it shall not constitute an offence under this section.",
+            "negative": "Whoever imports, exports, sells, delivers or traffics in forged or counterfeit currency notes knowing them to be forged shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 179",
+            "anchor": "What element of knowledge is required for the offence of trafficking counterfeit currency?",
+            "positive": "The person must know or have reason to believe the coin, stamp, currency-note or bank-note to be forged or counterfeit. Mere possession without knowledge is insufficient; the mens rea requirement is knowledge or reason to believe.",
+            "negative": "For possession of counterfeit notes (Section 180) the person must know or have reason to believe they are forged and must intend to use them as genuine or intend that they may be used as genuine."
+        },
+        {
+            "target_section_id": "Section 181",
+            "anchor": "Is merely buying a counterfeiting machine without yet using it a crime under BNS?",
+            "positive": "Yes. Section 181 provides that whoever buys or sells or has in his possession any machinery, die or instrument or material knowing or having reason to believe that it is intended to be used for counterfeiting any coin, stamp, currency-note or bank-note shall be punished with imprisonment for life or up to ten years and fine.",
+            "negative": "Whoever counterfeits any coin, stamp or currency-note or performs any part of the counterfeiting process shall be punished with imprisonment for life or up to ten years and fine."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 178 – Counterfeiting coin/currency/stamp",
+            "section_b": "Section 179 – Using/trafficking counterfeit currency",
+            "text_a": "Counterfeiting or performing any part of the counterfeiting process — imprisonment for life or up to ten years and fine.",
+            "text_b": "Importing, exporting, selling, delivering, trafficking or using as genuine forged/counterfeit currency knowing it to be so — imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 178 punishes the maker; Section 179 punishes the distributor or user. Both attract identical maximum penalties reflecting their equal contribution to the harm."
+        },
+        {
+            "section_a": "Section 179 – Trafficking counterfeit currency",
+            "section_b": "Section 180 – Possession of counterfeit currency",
+            "text_a": "Trafficking/using as genuine forged currency knowing it to be counterfeit — imprisonment for life or up to ten years and fine.",
+            "text_b": "Possessing forged currency knowing it to be counterfeit and intending to use it as genuine — imprisonment up to seven years or fine or both.",
+            "label": "similar",
+            "explanation": "Both involve knowingly dealing with counterfeit currency; possession (Section 180) attracts a lower maximum (seven years) because it is a preparatory act, while active trafficking (Section 179) attracts up to life imprisonment."
+        },
+        {
+            "section_a": "Section 181 – Instruments for counterfeiting",
+            "section_b": "Section 178 – Counterfeiting itself",
+            "text_a": "Making, buying, selling, possessing machinery/instruments for counterfeiting — imprisonment for life or up to ten years and fine.",
+            "text_b": "Counterfeiting or performing any part of the counterfeiting process — imprisonment for life or up to ten years and fine.",
+            "label": "similar",
+            "explanation": "Both attract the same penalty. Section 181 criminalises possession of counterfeiting tools (preparatory act); Section 178 criminalises the act of counterfeiting itself. Equal penalties reflect the legislature's intent to deter even preparatory steps."
+        },
+        {
+            "section_a": "Section 182 – Documents resembling currency-notes",
+            "section_b": "Section 178 – Counterfeiting currency",
+            "text_a": "Making or using any document resembling a currency-note — fine up to three hundred rupees.",
+            "text_b": "Counterfeiting any currency-note or bank-note — imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Both involve creating currency-like items but Section 178 requires intent to deceive with quality counterfeits; Section 182 captures even artistic or educational reproductions merely because they resemble notes — attracting only a modest fine."
+        },
+        {
+            "section_a": "Section 183 – Removing stamp from document for reuse",
+            "section_b": "Section 184 – Using a previously used Government stamp",
+            "text_a": "Removing a used stamp from one document to reuse it on another — imprisonment up to three years or fine or both.",
+            "text_b": "Knowingly using a government revenue stamp that has already been used — imprisonment up to two years or fine or both.",
+            "label": "similar",
+            "explanation": "Both sections target stamp fraud against government revenue; Section 183 addresses the physical removal of a stamp, while Section 184 addresses the subsequent use of a known-used stamp. Removal carries a slightly higher penalty."
+        },
+        {
+            "section_a": "Section 184 – Using previously used Government stamp",
+            "section_b": "Section 185 – Erasure of cancellation mark on Government stamp",
+            "text_a": "Using a government revenue stamp known to have been previously used — imprisonment up to two years or fine or both.",
+            "text_b": "Erasing or removing from a government stamp any mark denoting it has been used — imprisonment up to three years or fine or both.",
+            "label": "similar",
+            "explanation": "Both address fraudulent re-use of government revenue stamps; Section 185 targets tampering with the physical stamp itself (higher penalty) while Section 184 targets simply reusing it after the fact."
+        },
+        {
+            "section_a": "Section 186 – Fictitious stamps",
+            "section_b": "Section 178 – Counterfeiting Government stamps",
+            "text_a": "Making, possessing, or using fictitious stamps (postal) — fine up to two hundred rupees.",
+            "text_b": "Counterfeiting any stamp issued by Government for revenue — imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 186 targets fictitious postal stamps (a much lower-value fraud) with only a fine; Section 178 targets counterfeiting revenue stamps (serious fiscal fraud) with potential life imprisonment."
+        },
+        {
+            "section_a": "Section 187 – Mint employee altering coin weight",
+            "section_b": "Section 188 – Unlawfully taking coining instrument from mint",
+            "text_a": "Mint employee intentionally causing coins to be of incorrect weight or composition — imprisonment up to seven years and fine.",
+            "text_b": "Taking a coining tool or instrument out of a mint without lawful authority — imprisonment up to seven years and fine.",
+            "label": "similar",
+            "explanation": "Both relate to insider threats at a mint and carry the same penalty; Section 187 covers tampering with the production process, while Section 188 covers theft of coining tools."
+        },
+        {
+            "section_a": "Section 178 – Counterfeiting",
+            "section_b": "Section 180 – Possession of counterfeit currency",
+            "text_a": "Counterfeiting — imprisonment for life or up to ten years and fine.",
+            "text_b": "Possession of counterfeit currency with intent to use — imprisonment up to seven years or fine or both.",
+            "label": "different",
+            "explanation": "Both occur before currency enters circulation, but counterfeiting (Section 178) is the primary offence carrying the highest penalty; possession (Section 180) is a downstream offence with a lower maximum."
+        },
+        {
+            "section_a": "Section 179 – Trafficking counterfeit currency",
+            "section_b": "Section 181 – Instruments for counterfeiting",
+            "text_a": "Trafficking or using as genuine forged currency with knowledge — imprisonment for life or up to ten years and fine.",
+            "text_b": "Possessing/buying/selling instruments intended for counterfeiting — imprisonment for life or up to ten years and fine.",
+            "label": "similar",
+            "explanation": "Both attract maximum life imprisonment; Section 181 addresses the supply of counterfeit production infrastructure while Section 179 addresses the distribution of the counterfeit product itself."
+        },
+        {
+            "section_a": "Section 182 – Documents resembling currency",
+            "section_b": "Section 186 – Fictitious stamps",
+            "text_a": "Making/using documents resembling currency-notes — fine up to three hundred rupees.",
+            "text_b": "Making/possessing/using fictitious postal stamps — fine up to two hundred rupees.",
+            "label": "similar",
+            "explanation": "Both are fine-only offences for creating items that resemble official instruments but at a lower level of sophistication — Section 182 covers currency-like documents; Section 186 covers postal stamp imitations."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What is the difference between counterfeiting currency (Section 178) and possessing counterfeit currency (Section 180)?",
+            "relevant_section": "Section 178 and 180",
+            "relevant_text": "Counterfeiting (S.178): making or performing any part of the counterfeiting process — imprisonment for life or up to ten years and fine. Possession (S.180): having counterfeit currency knowing it to be fake and intending to use it as genuine — imprisonment up to seven years or fine. Counterfeiting carries a higher maximum because it is the primary offence.",
+            "distractor_section": "Section 179",
+            "distractor_text": "Trafficking counterfeit currency (using/selling/importing knowing it to be fake) — imprisonment for life or up to ten years and fine."
+        },
+        {
+            "query": "Can a person avoid conviction under Section 180 by proving their counterfeit notes came from a lawful source?",
+            "relevant_section": "Section 180",
+            "relevant_text": "Yes. Section 180 provides an express defence: if a person establishes that possession of the forged or counterfeit note was from a lawful source, it shall not constitute an offence.",
+            "distractor_section": "Section 179",
+            "distractor_text": "Whoever traffics in or uses as genuine counterfeit currency knowing it to be fake — imprisonment for life or up to ten years."
+        },
+        {
+            "query": "Is buying a counterfeiting press without actually counterfeiting anything a crime under BNS?",
+            "relevant_section": "Section 181",
+            "relevant_text": "Yes. Whoever buys or has in his possession any machinery, instrument or material knowing or having reason to believe that it is intended to be used for counterfeiting coins or currency-notes shall be punished with imprisonment for life or up to ten years and fine.",
+            "distractor_section": "Section 178",
+            "distractor_text": "Counterfeiting or performing any part of the process of counterfeiting coins or currency-notes — imprisonment for life or up to ten years and fine."
+        },
+        {
+            "query": "What is the distinction between Section 183 and Section 184 stamp offences?",
+            "relevant_section": "Section 183 and 184",
+            "relevant_text": "Section 183: physically removing a used government revenue stamp from one document to reuse it on another — imprisonment up to three years. Section 184: knowingly using for any purpose a government revenue stamp already known to have been used — imprisonment up to two years. Section 183 targets the act of physical removal; Section 184 targets the subsequent fraudulent use.",
+            "distractor_section": "Section 185",
+            "distractor_text": "Erasing or removing from a government stamp any mark denoting it has been used — imprisonment up to three years or fine or both."
+        },
+        {
+            "query": "Can a person be imprisoned for making documents that resemble currency-notes?",
+            "relevant_section": "Section 182",
+            "relevant_text": "No. Making, using or delivering any document resembling a currency-note or bank-note (Section 182) is punishable with fine only — up to three hundred rupees. No imprisonment is prescribed. This is distinct from actual counterfeiting under Section 178, which carries life imprisonment.",
+            "distractor_section": "Section 178",
+            "distractor_text": "Counterfeiting any coin, stamp or currency-note — imprisonment for life or up to ten years and fine."
+        }
+    ]
+}

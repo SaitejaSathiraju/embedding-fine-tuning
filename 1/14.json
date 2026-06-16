@@ -1,0 +1,858 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter XIV: Of False Evidence and Offences Against Public Justice (Sections 227-263)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 227",
+            "anchor": "A witness on oath states that he believes a signature to be genuine when he actually does not believe it to be so. Is this false evidence?",
+            "positive": "Yes. A false statement as to the belief of the person attesting is within the meaning of false evidence under Section 227. A person may be guilty of giving false evidence by stating that he believes a thing which he does not believe, as well as by stating that he knows a thing which he does not know.",
+            "negative": "Fabricating false evidence involves causing any circumstance to exist or making a false entry in a book or record, or making a document containing a false statement, intending it to appear in evidence in a judicial proceeding."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "My neighbour was a witness in my property dispute and lied to the judge under oath about what he saw. Can I file a police complaint for this?",
+            "positive": "Section 227 (Giving false evidence) applies to a person legally bound by an oath or an express provision of law to state the truth, who makes a statement which is false and which he either knows or believes to be false or does not believe to be true. Such a person is said to give false evidence and can be proceeded against under this provision.",
+            "negative": "Section 230 deals with giving or fabricating false evidence with intent to procure conviction of a capital offence — if an innocent person is convicted and executed in consequence, the false witness shall be punished either with death or with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "definition ingredients giving false evidence Section 227 BNS oath legally bound statement",
+            "positive": "Section 227 requires: (1) the person must be legally bound by an oath or an express provision of law to state the truth, or bound by law to make a declaration upon any subject; (2) the person makes a statement which is false; and (3) the person either knows or believes the statement to be false, or does not believe it to be true. A statement is within the meaning of this section whether made verbally or otherwise.",
+            "negative": "Section 228 defines fabricating false evidence as causing any circumstance to exist or making a false entry in any book, record or electronic record, or a document or electronic record containing a false statement, intending that it may appear in evidence in a judicial proceeding and cause an erroneous opinion on a material point."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "essential ingredients of the offence of giving false evidence under the Bharatiya Nyaya Sanhita",
+            "positive": "Giving false evidence under Section 227 is established where a person legally bound by oath or by law to state the truth, or bound to make a declaration, makes any statement which is false and which he either knows or believes to be false or does not believe to be true. Explanation 2 clarifies that a false statement as to belief is also within the meaning of this section.",
+            "negative": "Section 232 punishes threatening any person with injury to person, reputation or property, with intent to cause that person to give false evidence — punishable with imprisonment up to seven years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "An interpreter in court certifies a translation he does not believe to be accurate. Has he given false evidence under Section 227?",
+            "positive": "Yes. Illustration (e) to Section 227 covers an interpreter or translator who gives or certifies as a true interpretation or translation of a statement or document, which he is bound by oath to interpret or translate truly, something which is not and which he does not believe to be a true interpretation or translation — such a person has given false evidence.",
+            "negative": "Section 233 (Using evidence known to be false) punishes whoever corruptly uses or attempts to use as true or genuine evidence any evidence which he knows to be false or fabricated, in the same manner as if he gave or fabricated false evidence."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "If a witness honestly believes a signature is genuine based on familiarity with someone's handwriting, but the signature turns out to be forged, has the witness given false evidence under Section 227?",
+            "positive": "No. Per Illustration (c) to Section 227, where A, knowing the general character of Z's handwriting, states in good faith that he believes a certain signature to be Z's handwriting, A's statement is true as to his belief — therefore, even if the signature is not actually Z's handwriting, A has not given false evidence.",
+            "negative": "Section 236 punishes a false statement made in a declaration which is by law receivable as evidence — in the same manner as if the person gave false evidence under Section 227, where the declarant knows or believes the statement to be false or does not believe it to be true."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "What is the punishment prescribed for the offence of giving false evidence under Section 227, and where is it specified?",
+            "positive": "Section 227 itself only defines the offence of giving false evidence; it does not prescribe punishment. The punishment for giving false evidence is separately provided in Section 229: imprisonment up to seven years and fine up to ten thousand rupees for false evidence in a judicial proceeding, or up to three years and fine up to five thousand rupees in other cases.",
+            "negative": "Section 234 (Issuing or signing false certificate) and Section 235 (Using as true a certificate known to be false) both provide that the offender shall be punished in the same manner as if he gave false evidence, i.e., by reference to Section 229's punishment scheme."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "How does giving false evidence under Section 227 differ from fabricating false evidence under Section 228?",
+            "positive": "Section 227 (giving false evidence) concerns a person legally bound by oath or law to state the truth who makes a false statement that he knows or believes to be false, or does not believe to be true — it is about false testimony or declarations. It is distinct from fabrication, which involves manufacturing physical evidence or documents rather than making a false statement under oath.",
+            "negative": "Section 228 (fabricating false evidence) covers causing any circumstance to exist, or making a false entry in a book, record or document, intending that it appear in evidence in a judicial proceeding and mislead the fact-finder on a material point — no oath or duty to state the truth is required for this offence."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "A makes a statement under oath that he heard Z admit a debt to B, but A never actually heard any such admission. Which provision of BNS does this fall under and what is it called?",
+            "positive": "This falls under Section 227, Giving false evidence. Illustration (a) is precisely this scenario: A, in support of a just claim which B has against Z for one thousand rupees, falsely swears on a trial that he heard Z admit the justice of B's claim — A has given false evidence.",
+            "negative": "Section 242 (False personation for purpose of act or proceeding in suit or prosecution) punishes whoever falsely personates another and, in such assumed character, makes any admission or statement, confesses judgment, causes any process to be issued, or becomes bail or security in any suit or criminal prosecution."
+        },
+        {
+            "target_section_id": "Section 227",
+            "anchor": "Does an investigation conducted by a Magistrate to decide whether an accused should be committed for trial count as a 'judicial proceeding' for purposes of false evidence given during it?",
+            "positive": "Yes, in the context of Section 227 read with Section 229's explanations — a trial before a Court-martial is a judicial proceeding, and an investigation directed by law preliminary to a proceeding before a Court is a stage of a judicial proceeding, even though that investigation may not take place before a Court itself. A false statement made on oath in such an enquiry amounts to giving false evidence under Section 227.",
+            "negative": "Section 248 punishes a false charge of offence made with intent to injure — where a person institutes or causes to be instituted a criminal proceeding against another, or falsely charges that person, knowing there is no just or lawful ground for such proceeding or charge."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "A person plants forged documents in a suspect's car before a police search. Is this fabricating false evidence?",
+            "positive": "Yes. Whoever causes any circumstance to exist (e.g., planting objects) or makes any false entry or document intending that such circumstance, false entry or false statement may appear in evidence in a judicial proceeding and may cause the fact-finder to entertain an erroneous opinion touching any material point, is said to fabricate false evidence.",
+            "negative": "Giving false evidence involves making a statement which is false while legally bound by an oath or law to state the truth."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "Someone wrote a fake letter imitating my handwriting and left it where police would find it, to make it look like I was part of a criminal conspiracy. What offence has been committed against me?",
+            "positive": "This amounts to fabricating false evidence under Section 228. Illustration (c) describes exactly this: a person, with the intention of causing another to be convicted of a criminal conspiracy, writes a letter in imitation of that person's handwriting purporting to be addressed to an accomplice in the conspiracy, and places the letter where police officers are likely to search — such a person has fabricated false evidence.",
+            "negative": "Section 227 (Giving false evidence) applies to a person legally bound by oath or by law to state the truth, who makes a statement which is false and which he knows or believes to be false or does not believe to be true."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "ingredients of fabricating false evidence Section 228 BNS false entry document electronic record judicial proceeding erroneous opinion",
+            "positive": "Section 228 is made out where a person causes any circumstance to exist, or makes any false entry in any book or record (including electronic record), or makes any document or electronic record containing a false statement, intending that such circumstance, false entry or false statement may appear in evidence in a judicial proceeding, a proceeding before a public servant, or before an arbitrator, and may cause the person forming an opinion on the evidence to entertain an erroneous opinion touching a point material to the result of the proceeding.",
+            "negative": "Section 241 punishes destruction of a document or electronic record to prevent its production as evidence — whoever secretes or destroys, or obliterates or renders illegible, a document he may be lawfully compelled to produce as evidence in Court, with imprisonment up to three years or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "essential elements that must be proved to establish the offence of fabricating false evidence",
+            "positive": "To establish fabrication of false evidence under Section 228, it must be shown that the accused either (i) caused a circumstance to exist, (ii) made a false entry in a book, record or electronic record, or (iii) made a document or electronic record containing a false statement — and that this was done with the intention that it appear in evidence in a judicial proceeding (or proceeding before a public servant or arbitrator) and cause an erroneous opinion on a material point.",
+            "negative": "Section 233 (Using evidence known to be false) punishes corruptly using or attempting to use as true or genuine evidence any evidence which the person knows to be false or fabricated, in the same manner as if he gave or fabricated false evidence."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "A shopkeeper backdates an entry in his account books so it can later be used to corroborate his claim in a civil suit. Does this amount to fabricating false evidence under Section 228?",
+            "positive": "Yes. Illustration (b) to Section 228 covers exactly this — A makes a false entry in his shop-book for the purpose of using it as corroborative evidence in a Court; A has fabricated false evidence.",
+            "negative": "Section 245 (Fraudulently suffering decree for sum not due) punishes a person who fraudulently causes or suffers a decree or order to be passed against him for a sum not due, or for a larger sum than is due, or fraudulently causes such a decree to be executed after it has been satisfied."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "If a person hides stolen jewels in someone else's box intending that the jewels be discovered there and that person be wrongly suspected of theft, which BNS provision covers this conduct?",
+            "positive": "This falls under Section 228 (Fabricating false evidence). Illustration (a) describes precisely this scenario: A puts jewels into a box belonging to Z, with the intention that they may be found in that box and that this circumstance may cause Z to be convicted of theft — A has fabricated false evidence.",
+            "negative": "Section 238 punishes causing disappearance of evidence of an offence, or giving false information to screen an offender, with punishment scaled according to the severity of the offence sought to be screened — up to seven years if the underlying offence is punishable with death."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "What is the punishment if a person is found to have fabricated false evidence for use in a judicial proceeding?",
+            "positive": "Section 228 itself defines the act of fabricating false evidence but does not prescribe the punishment. Under Section 229(1), whoever fabricates false evidence for the purpose of being used in any stage of a judicial proceeding shall be punished with imprisonment of either description up to seven years and fine up to ten thousand rupees.",
+            "negative": "Section 230 prescribes that if a person gives or fabricates false evidence intending to cause conviction of a capital offence, the punishment is imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees, escalating to death if an innocent person is convicted and executed as a result."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "Does fabricating false evidence under Section 228 require the person to be under oath or bound by law to tell the truth?",
+            "positive": "No. Section 228 requires no oath or legal duty to state the truth. It is satisfied by the act of causing a circumstance to exist, making a false entry, or creating a document/electronic record containing a false statement, with the intention that it appear in evidence and mislead the fact-finder — distinguishing it from Section 227, which specifically requires the person to be legally bound by an oath or law to state the truth.",
+            "negative": "Section 227 (Giving false evidence) applies only where the person is legally bound by an oath or by an express provision of law to state the truth, or bound by law to make a declaration, and makes a statement that is false and which he knows or believes to be false or does not believe to be true."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "Compare the scope of 'fabricating false evidence' under Section 228 with 'causing disappearance of evidence' under Section 238.",
+            "positive": "Section 228 concerns creating false evidence — causing a circumstance, false entry, or false document to come into existence so that it appears in evidence and causes an erroneous opinion on a material point in a judicial proceeding. The act is constructive: manufacturing something that did not exist before.",
+            "negative": "Section 238 concerns destructive conduct after a real offence has occurred — knowingly causing evidence of an actually committed offence to disappear, or giving false information, with the intention of screening the offender, punishable on a sliding scale of up to seven years (capital offences), three years (life/ten-year offences), or one-fourth of the term for lesser offences."
+        },
+        {
+            "target_section_id": "Section 228",
+            "anchor": "Can fabricated false evidence be intended for a proceeding before an arbitrator or a public servant, or only before a Court?",
+            "positive": "Section 228 expressly extends to circumstances, false entries or false statements intended to appear in evidence not only in a judicial proceeding, but also in a proceeding taken by law before a public servant as such, or before an arbitrator — provided the fabrication may cause the fact-finder in such proceeding to entertain an erroneous opinion on a material point.",
+            "negative": "Section 234 (Issuing or signing false certificate) punishes a person who issues or signs any certificate required by law, or relating to a fact admissible in evidence by such certificate, knowing or believing it to be false in a material point — punished in the same manner as if he gave false evidence."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "A person deliberately lies under oath in a civil court proceeding. What is the punishment?",
+            "positive": "Whoever intentionally gives false evidence in any stage of a judicial proceeding shall be punished with imprisonment up to seven years and fine up to ten thousand rupees. False evidence in non-judicial proceedings attracts up to three years and fine up to five thousand rupees.",
+            "negative": "Whoever gives or fabricates false evidence intending to cause a person to be convicted of a capital offence shall be punished with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "My opponent's witness lied during the trial in my civil case in the district court. What punishment can he face under the new criminal code?",
+            "positive": "Under Section 229(1), whoever intentionally gives false evidence in any stage of a judicial proceeding, or fabricates false evidence for the purpose of being used in any stage of a judicial proceeding, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine which may extend to ten thousand rupees.",
+            "negative": "Section 232(1) punishes threatening any person with injury to person, reputation or property, with intent to cause that person to give false evidence — punishable with imprisonment up to seven years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "Section 229 BNS punishment false evidence judicial proceeding versus other proceeding sub-section 1 sub-section 2",
+            "positive": "Section 229 has two limbs: sub-section (1) punishes intentionally giving or fabricating false evidence in any stage of a judicial proceeding with imprisonment up to seven years and fine up to ten thousand rupees; sub-section (2) punishes intentionally giving or fabricating false evidence in any other case (i.e., non-judicial proceedings) with imprisonment up to three years and fine up to five thousand rupees.",
+            "negative": "Section 227 defines giving false evidence as a person legally bound by an oath or by an express provision of law to state the truth, or bound by law to make a declaration, making a statement which is false and which he either knows or believes to be false or does not believe to be true."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "essential ingredients for punishment of false evidence under Section 229 of the Bharatiya Nyaya Sanhita",
+            "positive": "To attract punishment under Section 229(1), the prosecution must show that the accused intentionally gave false evidence, or fabricated false evidence for the purpose of being used, in any stage of a judicial proceeding. Explanation 1 clarifies a trial before a Court-martial is a judicial proceeding; Explanation 2 and 3 clarify that investigations directed by law preliminary to, or under the authority of, a Court are stages of a judicial proceeding even if not conducted before a Court itself.",
+            "negative": "Section 233 (Using evidence known to be false) punishes whoever corruptly uses or attempts to use as true or genuine evidence any evidence which he knows to be false or fabricated, in the same manner as if he gave or fabricated false evidence — i.e., by reference to the Section 229 punishment scheme."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "A makes a false statement on oath before a Magistrate during an enquiry to decide whether Z should be committed for trial. Is A liable under Section 229, and at what level of punishment?",
+            "positive": "Yes. Per the Illustration to Explanation 2 of Section 229, an enquiry before a Magistrate to ascertain whether Z ought to be committed for trial is a stage of a judicial proceeding. A, who makes on oath a statement he knows to be false in such an enquiry, has given false evidence and is liable under Section 229(1) to imprisonment up to seven years and fine up to ten thousand rupees.",
+            "negative": "Section 230(1) applies where the false evidence is intended to cause, or is known to be likely to cause, a person to be convicted of a capital offence — punishable with imprisonment for life, or rigorous imprisonment up to ten years, and fine up to fifty thousand rupees."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "If false evidence is given in a proceeding that is not a judicial proceeding at all — for example, a departmental enquiry that is not a stage of any judicial proceeding — what punishment applies under Section 229?",
+            "positive": "Section 229(2) applies: whoever intentionally gives or fabricates false evidence in any case other than that referred to in sub-section (1) (i.e., not in a judicial proceeding or a stage thereof) shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine which may extend to five thousand rupees.",
+            "negative": "Section 236 punishes a false statement made in a declaration which is by law receivable as evidence — such a person shall be punished in the same manner as if he gave false evidence under Section 227/229, where he knows or believes the statement to be false or does not believe it to be true on a point material to the object of the declaration."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "Is an investigation conducted by an officer deputed by a Court to determine land boundaries 'on the spot' considered a stage of a judicial proceeding for the purposes of Section 229?",
+            "positive": "Yes. Explanation 3 to Section 229, together with its Illustration, makes clear that an investigation directed by a Court according to law and conducted under the authority of a Court is a stage of a judicial proceeding, even though it may not take place before a Court. A person who makes a false statement on oath in such an enquiry before an officer deputed by the Court has given false evidence under Section 229.",
+            "negative": "Section 240 punishes giving false information respecting an offence which has been committed — whoever, knowing or having reason to believe that an offence has been committed, gives information which he knows or believes to be false, shall be punished with imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "How does the punishment under Section 229 for ordinary false evidence compare to the enhanced punishment under Section 230 for false evidence aimed at a capital conviction?",
+            "positive": "Section 229(1) punishes ordinary false evidence (or fabrication for use) in a judicial proceeding with imprisonment up to seven years and fine up to ten thousand rupees — this is the general/default punishment provision for false evidence.",
+            "negative": "Section 230 is a specially aggravated offence: giving or fabricating false evidence intending or knowing it likely to cause conviction of a capital offence is punished with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees, and if an innocent person is convicted and executed in consequence, the false witness may be punished with death."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "Does Section 229 punish only the giving of false evidence, or also the act of fabricating false evidence intended for use in a judicial proceeding?",
+            "positive": "Section 229(1) punishes both: whoever intentionally gives false evidence in any stage of a judicial proceeding, or fabricates false evidence for the purpose of being used in any stage of a judicial proceeding, is liable to imprisonment up to seven years and fine up to ten thousand rupees. The two distinct acts (defined separately in Sections 227 and 228) share the same punishment under Section 229 when connected to a judicial proceeding.",
+            "negative": "Section 234 (Issuing or signing false certificate) punishes whoever issues or signs a certificate required by law, knowing or believing it to be false in any material point, in the same manner as if he gave false evidence — extending the false-evidence punishment regime to false certificates."
+        },
+        {
+            "target_section_id": "Section 229",
+            "anchor": "A trial conducted before a Court-martial — does false evidence given in such a trial attract punishment under Section 229?",
+            "positive": "Yes. Explanation 1 to Section 229 expressly states that a trial before a Court-martial is a judicial proceeding. Consequently, intentionally giving false evidence in such a trial attracts the punishment under Section 229(1) — imprisonment up to seven years and fine up to ten thousand rupees.",
+            "negative": "Section 258 punishes a person having legal authority to commit persons for trial or confinement who corruptly or maliciously commits or keeps a person in confinement, knowing he is acting contrary to law — punishable with imprisonment up to seven years or fine or both."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "A person gives false evidence in court specifically to get an innocent person convicted and executed for a capital offence, and the innocent person is indeed executed. What is the punishment?",
+            "positive": "If a person gives or fabricates false evidence intending to cause conviction of a capital offence and an innocent person is convicted and executed in consequence, the person who gives such false evidence shall be punished with death or with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees.",
+            "negative": "Whoever gives false evidence to cause conviction of an offence punishable with imprisonment for life or seven or more years shall be punished as a person convicted of that offence would be liable to be punished."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "A witness lied in court hoping to get my brother convicted of murder, which carries the death penalty in India. My brother was acquitted though. Has any offence been committed even though he wasn't convicted?",
+            "positive": "Yes. Section 230(1) applies even where conviction does not occur, as long as the false evidence was given or fabricated with intent to cause, or with knowledge that it is likely to cause, a person to be convicted of an offence which is capital by law. Such a person shall be punished with imprisonment for life, or rigorous imprisonment up to ten years, and fine up to fifty thousand rupees — the enhanced death/life punishment under sub-section (2) applies only if the innocent person is actually convicted and executed.",
+            "negative": "Section 229(1) covers the general offence of intentionally giving false evidence in a judicial proceeding, punishable with imprisonment up to seven years and fine up to ten thousand rupees, where there is no specific intent to procure a capital conviction."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "Section 230 BNS sub-section 1 sub-section 2 capital offence false evidence death penalty punishment innocent person executed",
+            "positive": "Section 230(1): Whoever gives or fabricates false evidence, intending thereby to cause, or knowing it to be likely that he will thereby cause, any person to be convicted of an offence which is capital by the law for the time being in force in India, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine which may extend to fifty thousand rupees. Section 230(2): If an innocent person be convicted and executed in consequence of such false evidence, the person who gives such false evidence shall be punished either with death or the punishment specified in sub-section (1).",
+            "negative": "Section 231 applies to false evidence intended to procure conviction of an offence which is not capital but is punishable with imprisonment for life, or for a term of seven years or upwards — the false witness is punished as a person convicted of that offence would be liable to be punished."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "essential ingredients of the offence under Section 230 for procuring conviction of a capital offence through false evidence",
+            "positive": "Section 230(1) requires: (i) the accused gives or fabricates false evidence; (ii) with intent to cause, or with knowledge that it is likely to cause, a person to be convicted; and (iii) of an offence which is capital by the law for the time being in force in India. If these are satisfied, punishment is imprisonment for life or rigorous imprisonment up to ten years, with fine up to fifty thousand rupees, irrespective of whether conviction actually occurs.",
+            "negative": "Section 232(2) applies where false evidence given as a result of threats (under Section 232(1)) causes an innocent person to be convicted and sentenced to death or imprisonment for more than seven years — the person who issued the threats is then punished with the same punishment and sentence as the innocent person received."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "Under what circumstance can a person who merely gave false testimony in a trial be sentenced to death under the BNS?",
+            "positive": "Under Section 230(2), if a person gives or fabricates false evidence with intent or knowledge as described in Section 230(1) (i.e., aimed at procuring conviction of a capital offence), and an innocent person is in fact convicted and executed as a consequence of that false evidence, the giver of the false evidence shall himself be punished either with death or with the punishment specified in sub-section (1) (life imprisonment, or rigorous imprisonment up to ten years, with fine up to fifty thousand rupees).",
+            "negative": "Section 238(a) provides that whoever, knowing that an offence punishable with death has been committed, causes evidence of that offence to disappear with intent to screen the offender, shall be punished with imprisonment up to seven years and shall also be liable to fine — a much lower maximum than the death penalty possible under Section 230(2)."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "Does Section 230 require the false evidence to actually result in a conviction for the enhanced punishment of life imprisonment or ten years' rigorous imprisonment to apply?",
+            "positive": "No. The punishment in Section 230(1) — imprisonment for life, or rigorous imprisonment up to ten years, and fine up to fifty thousand rupees — applies based on the accused's intent or knowledge that the false evidence is likely to cause conviction of a capital offence, regardless of whether a conviction actually results. Only the death-penalty enhancement under Section 230(2) is conditional on the innocent person actually being convicted and executed.",
+            "negative": "Section 248(b) provides that if a criminal proceeding is instituted on a false charge of an offence punishable with death, life imprisonment, or imprisonment for ten years or upwards, the person making the false charge shall be punished with imprisonment up to ten years and shall also be liable to fine — this turns on the institution of a false charge, not on giving false testimony in an ongoing proceeding."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "Compare the punishment scheme of Section 230 (false evidence aimed at capital conviction) with Section 229 (general punishment for false evidence).",
+            "positive": "Section 230 is a special, aggravated provision: where false evidence is given or fabricated with intent or knowledge that it is likely to cause conviction of a capital offence, the punishment is imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees — escalating to death if an innocent person is actually convicted and executed as a result.",
+            "negative": "Section 229 is the general provision: intentionally giving or fabricating false evidence for use in a judicial proceeding is punishable with imprisonment up to seven years and fine up to ten thousand rupees (sub-section 1), or up to three years and fine up to five thousand rupees in non-judicial cases (sub-section 2) — without any requirement of intent to procure a particular kind of conviction."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "If false evidence is given intending to procure a capital conviction, but the offence the accused is being framed for turns out to be one punishable with life imprisonment rather than death, which provision applies — Section 230 or Section 231?",
+            "positive": "Section 230 applies only where the offence is 'capital by the law for the time being in force in India' — i.e., punishable with death. If the offence in question is not capital, but is punishable with imprisonment for life or for a term of seven years or upwards, Section 231 applies instead, and the false witness is punished as a person convicted of that (non-capital) offence would be liable to be punished.",
+            "negative": "Section 231 provides that whoever gives or fabricates false evidence intending thereby to cause, or knowing it likely to cause, conviction of an offence which is not capital but is punishable with imprisonment for life or for a term of seven years or upwards, shall be punished as a person convicted of that offence would be liable to be punished."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "Can fabricating false evidence (as opposed to giving oral false testimony) attract the enhanced punishment under Section 230 for capital offences?",
+            "positive": "Yes. Section 230(1) covers 'whoever gives or fabricates false evidence' — both giving false evidence (Section 227) and fabricating false evidence (Section 228) fall within Section 230's scope where done with intent or knowledge that it is likely to cause conviction of a capital offence, attracting imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees.",
+            "negative": "Section 233 punishes corruptly using or attempting to use as true or genuine evidence any evidence known to be false or fabricated, in the same manner as if the user had himself given or fabricated that false evidence — extending liability to the user of fabricated evidence, not just its creator."
+        },
+        {
+            "target_section_id": "Section 230",
+            "anchor": "A person fabricates documentary evidence to frame someone for an offence punishable with death, but the framed person manages to get bail and the trial is still ongoing. What liability has already accrued under Section 230?",
+            "positive": "Liability under Section 230(1) accrues as soon as the person fabricates false evidence with the intent (or knowledge that it is likely) to cause conviction of a capital offence — the offence is complete regardless of the trial's outcome. The fabricator is liable to imprisonment for life, or rigorous imprisonment up to ten years, and fine up to fifty thousand rupees. The death penalty under Section 230(2) would only become relevant if the framed person is later actually convicted and executed.",
+            "negative": "Section 241 punishes secreting or destroying a document or electronic record which a person may be lawfully compelled to produce as evidence in Court, with intent to prevent its production or use as evidence — punishable with imprisonment up to three years or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "A person gives false evidence intending to get someone convicted of dacoity (punishable with life imprisonment). What is the punishment for the false witness?",
+            "positive": "Whoever gives or fabricates false evidence intending to cause, or knowing it likely to cause, conviction of an offence punishable with imprisonment for life or seven or more years, shall be punished as a person convicted of that offence would be liable to be punished. For dacoity (life imprisonment possible), the false witness is thus liable to life imprisonment.",
+            "negative": "Whoever gives false evidence in a judicial proceeding shall be punished with imprisonment up to seven years and fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "Someone threatened to harm my reputation if I didn't lie as a witness in their court case. I refused, but I'm scared. What offence has this person committed even though I didn't actually lie?",
+            "positive": "Section 232(1) is complete the moment a person threatens another with any injury to his person, reputation or property, or to the person or reputation of someone in whom that person is interested, with intent to cause that person to give false evidence — it does not require that false evidence actually be given. Such threatening is punishable with imprisonment of either description up to seven years, or fine, or both.",
+            "negative": "Section 229(1) punishes whoever intentionally gives false evidence in any stage of a judicial proceeding, or fabricates false evidence for use in such a proceeding, with imprisonment up to seven years and fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "Section 232 BNS sub-section 1 sub-section 2 threatening witness false evidence injury person reputation property",
+            "positive": "Section 232(1): Whoever threatens another with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause that person to give false evidence, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Section 232(2): If an innocent person is convicted and sentenced in consequence of such false evidence with death or imprisonment for more than seven years, the person who threatens shall be punished with the same punishment and sentence as that innocent person.",
+            "negative": "Section 230(2) provides that if an innocent person is convicted and executed in consequence of false evidence given or fabricated with intent to procure a capital conviction, the giver of such false evidence shall be punished either with death or with the punishment specified in Section 230(1)."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "essential ingredients of the offence of threatening a person to give false evidence under Section 232",
+            "positive": "Section 232(1) requires: (i) a threat of injury to a person's body, reputation or property, or to the body or reputation of someone in whom that person is interested; (ii) made with intent to cause that person to give false evidence. The offence is complete upon the making of such a threat with that intent, irrespective of whether false evidence is ultimately given.",
+            "negative": "Section 227 defines giving false evidence as being made by a person legally bound by an oath or by law to state the truth, who makes a statement which is false and which he either knows or believes to be false or does not believe to be true."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "If a person is threatened into giving false evidence, and as a result an innocent person is sentenced to six years' imprisonment (not death and not more than seven years), what punishment applies to the person who made the threats under Section 232?",
+            "positive": "Section 232(2) only enhances the punishment for the threatener where the innocent person, in consequence of the false evidence, is convicted and sentenced with death or imprisonment for more than seven years. If the sentence is only six years (i.e., not more than seven years and not death), Section 232(2) is not triggered, and the threatener remains liable only under Section 232(1) — imprisonment of either description up to seven years, or fine, or both.",
+            "negative": "Section 250(a) punishes a person who accepts or agrees to accept any gratification in consideration of concealing an offence punishable with death, or screening its offender, with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "Does Section 232 require the threat to be directed at the witness personally, or can it cover threats against the witness's family members?",
+            "positive": "Section 232(1) covers threats to the person, reputation or property of the witness, as well as threats to the person or reputation of any one in whom the witness is interested — this would cover, for example, threats against the witness's family members, made with intent to cause the witness to give false evidence.",
+            "negative": "Section 254 punishes whoever, knowing or having reason to believe that persons are about to commit or have recently committed robbery or dacoity, harbours them with the intention of facilitating such robbery or dacoity, or of screening them from punishment, with rigorous imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "Compare Section 232 (threatening a person to give false evidence) with Section 227/229 (giving false evidence itself) — who is punished under each?",
+            "positive": "Section 232 punishes the person who issues threats with intent to procure false evidence from another — it targets the instigator/coercer, not the witness who actually testifies falsely. The threatener is liable under Section 232(1) for up to seven years, or fine, or both, regardless of whether the threatened witness actually complies.",
+            "negative": "Sections 227 and 229 punish the witness who actually gives the false evidence — a person legally bound by oath or law to state the truth who makes a false statement, punishable under Section 229(1) with imprisonment up to seven years and fine up to ten thousand rupees for false evidence in a judicial proceeding."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "What is the maximum punishment a person can face under Section 232(2) if, as a result of their threats, an innocent person was sentenced to death?",
+            "positive": "Under Section 232(2), if an innocent person is convicted and sentenced to death in consequence of false evidence given as a result of threats under Section 232(1), the person who made the threats shall be punished with the same punishment and sentence, in the same manner and to the same extent, as that innocent person was punished and sentenced — i.e., the threatener may also be sentenced to death.",
+            "negative": "Section 230(2) provides that if an innocent person is convicted and executed in consequence of false evidence given or fabricated with intent to procure conviction of a capital offence, the giver of such false evidence shall be punished either with death or with the punishment specified in Section 230(1) (life imprisonment or rigorous imprisonment up to ten years and fine up to fifty thousand rupees)."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "Is the offence under Section 232(1) of threatening a witness complete even if the witness ultimately refuses to give false evidence and the threat has no effect on the proceeding?",
+            "positive": "Yes. Section 232(1) penalises the act of threatening another with injury to person, reputation or property (or to a person in whom the threatened person is interested) with the requisite intent to cause that person to give false evidence. The offence under sub-section (1) is constituted by the threat made with that intent — imprisonment up to seven years, or fine, or both — and does not depend on the threat succeeding.",
+            "negative": "Section 233 (Using evidence known to be false) punishes whoever corruptly uses or attempts to use as true or genuine evidence any evidence which he knows to be false or fabricated, in the same manner as if he gave or fabricated such false evidence."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "A criminal gang threatens to destroy a shopkeeper's property unless he testifies falsely that the gang members were elsewhere at the time of a robbery. What offence under Chapter XIV is committed by the gang, and separately, what offence might the shopkeeper commit if he complies?",
+            "positive": "The gang commits an offence under Section 232(1) by threatening injury to the shopkeeper's property with intent to cause him to give false evidence — punishable with imprisonment up to seven years, or fine, or both. If the shopkeeper complies and testifies falsely in the judicial proceeding regarding the robbery, he separately commits the offence of giving false evidence under Section 227, punishable under Section 229.",
+            "negative": "Section 254 (Penalty for harbouring robbers or dacoits) punishes whoever, knowing or having reason to believe that persons are about to commit or have recently committed robbery or dacoity, harbours them with intent to facilitate the robbery/dacoity or to screen them from punishment, with rigorous imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "A witness gave false testimony in court intending to get my cousin convicted of robbery, which is punishable with up to ten years' imprisonment. What punishment does the false witness face?",
+            "positive": "Under Section 231, whoever gives or fabricates false evidence intending thereby to cause, or knowing it to be likely that he will thereby cause, any person to be convicted of an offence which is not capital but is punishable with imprisonment for life, or for a term of seven years or upwards (such as robbery punishable up to ten years), shall be punished as a person convicted of that offence would be liable to be punished.",
+            "negative": "Section 229(1) punishes the general offence of intentionally giving false evidence in any stage of a judicial proceeding with imprisonment up to seven years and fine up to ten thousand rupees, without reference to the severity of the offence the false evidence targets."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "Section 231 BNS false evidence intent procure conviction life imprisonment seven years upwards punishment as if convicted",
+            "positive": "Section 231 provides: Whoever gives or fabricates false evidence intending thereby to cause, or knowing it to be likely that he will thereby cause, any person to be convicted of an offence which by the law for the time being in force in India is not capital, but punishable with imprisonment for life, or imprisonment for a term of seven years or upwards, shall be punished as a person convicted of that offence would be liable to be punished.",
+            "negative": "Section 230(1) provides that whoever gives or fabricates false evidence intending or knowing it likely to cause conviction of a capital offence shall be punished with imprisonment for life, or rigorous imprisonment up to ten years, and fine up to fifty thousand rupees."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "essential ingredients of the offence under Section 231 for false evidence aimed at procuring conviction for life-imprisonment or seven-year-plus offences",
+            "positive": "Section 231 requires: (i) the accused gives or fabricates false evidence; (ii) with intent to cause, or knowledge that it is likely to cause, a person to be convicted; (iii) of an offence that is not capital under Indian law but is punishable with imprisonment for life, or for a term of seven years or upwards. If satisfied, the false witness is liable to the same punishment as a person convicted of that underlying offence would be liable to.",
+            "negative": "Section 233 (Using evidence known to be false) punishes whoever corruptly uses or attempts to use as true or genuine evidence any evidence which he knows to be false or fabricated, in the same manner as if he had given or fabricated that false evidence himself."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "A gives false evidence before a Court intending to cause Z to be convicted of dacoity. Dacoity is punishable with life imprisonment or rigorous imprisonment up to ten years, with or without fine. What is A liable to under Section 231?",
+            "positive": "Per the Illustration to Section 231, A gives false evidence before a Court, intending thereby to cause Z to be convicted of dacoity. The punishment for dacoity is imprisonment for life, or rigorous imprisonment up to ten years, with or without fine. A is therefore liable to imprisonment for life, or imprisonment (rigorous, up to ten years), with or without fine — i.e., the same punishment a person convicted of dacoity would face.",
+            "negative": "Section 254 punishes whoever, knowing or having reason to believe that persons are about to commit or have recently committed robbery or dacoity, harbours them with intent to facilitate the robbery or dacoity, or to screen them from punishment, with rigorous imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "If the offence that false evidence is intended to procure a conviction for carries a maximum punishment of exactly seven years' imprisonment, does Section 231 apply, or only if the punishment exceeds seven years?",
+            "positive": "Section 231 applies where the offence is punishable with imprisonment for a term of 'seven years or upwards' — the threshold of seven years itself is included ('or upwards'), so an offence carrying a maximum of exactly seven years' imprisonment falls within Section 231's scope, provided the offence is not capital.",
+            "negative": "Section 248(b) applies to false charges of an offence punishable with death, imprisonment for life, or imprisonment for ten years or upwards — a different and higher threshold (ten years) than the seven-year threshold under Section 231, and concerns false charges/institution of proceedings rather than false evidence given during a proceeding."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "Compare the punishment approach of Section 231 with Section 229 — does Section 231 set its own fixed term of imprisonment?",
+            "positive": "No. Section 231 does not specify its own fixed term of imprisonment or fine. Instead, it adopts a derivative punishment scheme: the false witness 'shall be punished as a person convicted of that offence would be liable to be punished' — meaning the punishment mirrors whatever punishment is prescribed for the underlying offence (provided it is non-capital but carries life imprisonment or seven-plus years).",
+            "negative": "Section 229 sets out its own fixed punishment ranges: up to seven years' imprisonment and fine up to ten thousand rupees for false evidence in a judicial proceeding (sub-section 1), and up to three years' imprisonment and fine up to five thousand rupees in other cases (sub-section 2) — independent of the severity of any underlying offence."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "Does Section 231 require that the targeted person actually be convicted as a result of the false evidence, or is intent/knowledge sufficient?",
+            "positive": "Section 231 is satisfied by giving or fabricating false evidence with intent to cause, OR with knowledge that it is likely to cause, conviction of the qualifying offence — actual conviction of the target is not stated as a precondition for the offence under Section 231 itself, though it may be relevant to sentencing in practice given the derivative punishment formula.",
+            "negative": "Section 232(2) explicitly requires actual consequence: it applies only 'if innocent person is convicted and sentenced' with death or imprisonment for more than seven years in consequence of false evidence given as a result of threats under Section 232(1)."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "How does Section 231 (false evidence for life/seven-year offences) sit between Section 229 (general false evidence) and Section 230 (false evidence for capital offences) in terms of severity?",
+            "positive": "Section 231 occupies the middle tier of severity for false-evidence offences based on the target offence's gravity: it applies to non-capital offences punishable with life imprisonment or seven years or more, and ties the false witness's punishment directly to the punishment for that underlying offence — potentially up to life imprisonment for offences like dacoity.",
+            "negative": "Section 229 is the baseline/general provision, capping punishment at seven years (judicial proceedings) or three years (other cases) regardless of the target offence's severity, while Section 230 is the most severe tier, reserved for false evidence aimed at capital offences, carrying up to life imprisonment, ten years' rigorous imprisonment, fine up to fifty thousand rupees, and potentially the death penalty if an innocent person is executed."
+        },
+        {
+            "target_section_id": "Section 231",
+            "anchor": "A fabricates a forged confession document intending it to be used as evidence to convict Z of an offence punishable with imprisonment for life. Does Section 231 or Section 228 govern A's liability and punishment?",
+            "positive": "Both provisions are implicated but serve different purposes: Section 228 defines the act of fabricating false evidence (creating the forged confession document intending it to appear in evidence and cause an erroneous opinion). Section 231 then determines A's punishment, because A fabricated this false evidence intending to cause Z's conviction for an offence punishable with life imprisonment — A 'shall be punished as a person convicted of that offence would be liable to be punished,' i.e., potentially life imprisonment.",
+            "negative": "Section 233 (Using evidence known to be false) would apply instead if a different person — not A, the fabricator — corruptly used or attempted to use this forged confession as true or genuine evidence, knowing it to be false or fabricated; that person would be punished in the same manner as if he gave or fabricated false evidence."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "A person helps a murderer conceal a body to protect him from punishment. What is the offence and punishment?",
+            "positive": "Whoever, knowing that an offence has been committed, causes any evidence of the commission of that offence to disappear with the intention of screening the offender from legal punishment: (a) if the offence is punishable with death: imprisonment up to seven years and fine; (b) if punishable with life or up to ten years: imprisonment up to three years and fine; (c) others: up to one-fourth the maximum term or fine or both.",
+            "negative": "Whoever harbours or conceals a person whom he knows or has reason to believe to be the offender, with the intention of screening him from legal punishment, is punished similarly on a sliding scale based on the offence's severity."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "After my neighbour was assaulted, the attacker's friend washed away the blood evidence and told the police a false story to protect him. What can the friend be charged with?",
+            "positive": "Under Section 238, whoever, knowing or having reason to believe that an offence has been committed, causes any evidence of the commission of that offence to disappear, with the intention of screening the offender from legal punishment, or with that intention gives any information respecting the offence which he knows or believes to be false, is liable to punishment scaled according to the severity of the underlying offence: up to seven years (if punishable with death), up to three years (if punishable with life or up to ten years), or up to one-fourth of the longest term provided for the offence (for lesser offences), with fine in each case.",
+            "negative": "Section 239 punishes intentional omission to give information of an offence by a person legally bound to give such information — a passive failure to report, punishable with imprisonment up to six months or fine up to five thousand rupees or both, distinct from the active concealment or false-information conduct under Section 238."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "Section 238 BNS clauses (a) (b) (c) punishment scale causing disappearance of evidence false information screen offender",
+            "positive": "Section 238 prescribes: (a) if the offence which the accused knows or believes to have been committed is punishable with death — imprisonment of either description up to seven years, and fine; (b) if the offence is punishable with imprisonment for life or up to ten years — imprisonment up to three years, and fine; (c) if the offence is punishable with imprisonment not extending to ten years — imprisonment of the description provided for that offence for a term up to one-fourth of the longest term provided, or fine, or both.",
+            "negative": "Section 249 punishes harbouring an offender — whoever harbours or conceals a person whom he knows or has reason to believe to be the offender, with intention to screen him, is punished: (a) up to five years (capital offence), (b) up to three years (life/ten years), (c) up to one-fourth the longest term (lesser offences)."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "essential ingredients of the offence under Section 238 — causing disappearance of evidence or giving false information to screen an offender",
+            "positive": "Section 238 requires: (i) the accused knows or has reason to believe that an offence has been committed; (ii) the accused either causes evidence of the commission of that offence to disappear, or gives information respecting the offence which he knows or believes to be false; and (iii) the act is done with the intention of screening the offender from legal punishment. Punishment depends on the severity of the offence sought to be screened.",
+            "negative": "Section 240 punishes giving false information respecting an offence committed — whoever, knowing or having reason to believe that an offence has been committed, gives information respecting that offence which he knows or believes to be false, is punished with imprisonment up to two years, or fine, or both, regardless of any intention to screen an offender."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "If A knows that B has murdered Z and helps B hide the body to protect B from punishment, what is A's liability under Section 238?",
+            "positive": "Per the Illustration to Section 238, A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. Since murder is punishable with death, A is liable under Section 238(a) to imprisonment of either description for a term which may extend to seven years, and is also liable to fine.",
+            "negative": "Section 254 punishes whoever, knowing or having reason to believe that persons are about to commit or have recently committed robbery or dacoity, harbours them with intent to facilitate the robbery/dacoity or to screen them, with rigorous imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "Does the term 'offence' in Section 238 cover acts committed outside India?",
+            "positive": "Yes. The Explanation to Sections 238, 239 and 240 provides that the word 'offence' includes any act committed at any place outside India, which, if committed in India, would be punishable under specified sections (including 103, 105, 307, and various sub-sections of 309, 310, 311, 312, 326, 331, and 332).",
+            "negative": "The Explanation to Section 249 similarly provides that 'offence' in that section includes acts committed outside India which, if committed in India, would be punishable under the same list of specified sections — but Section 249 concerns harbouring the offender, not causing evidence to disappear or giving false information."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "What is the difference between causing disappearance of evidence under Section 238 and destroying a document to prevent its production as evidence under Section 241?",
+            "positive": "Section 238 applies broadly to causing 'any evidence of the commission of an offence' to disappear (or giving false information about the offence), with the intention of screening the offender — its punishment is scaled (up to seven years/three years/one-fourth term) based on the severity of the underlying offence being screened.",
+            "negative": "Section 241 is narrower and specifically targets documents or electronic records which a person may be lawfully compelled to produce as evidence in a Court or before a public servant — secreting, destroying, obliterating or rendering them illegible to prevent their production or use as evidence, punishable with a flat maximum of imprisonment up to three years or fine up to five thousand rupees or both, irrespective of the underlying offence's severity."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "How does giving false information to screen an offender under Section 238 differ from giving false information under Section 240, which carries a lower punishment?",
+            "positive": "Section 238 covers giving false information respecting an offence, done with the specific intention of screening the offender from legal punishment — and its punishment is scaled according to the severity of the offence being screened (up to seven years for capital offences, three years for life/ten-year offences, or one-fourth the term for lesser offences).",
+            "negative": "Section 240 punishes giving false information respecting an offence committed, without requiring any specific intention to screen an offender — it carries a flat punishment of imprisonment up to two years, or fine, or both, regardless of the severity of the offence the false information relates to."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "A person knows that his neighbour committed theft (an offence punishable with imprisonment up to three years, say) and tells the police a false story to protect the neighbour. Under clause (c) of Section 238, what is the maximum punishment?",
+            "positive": "Under Section 238(c), if the offence is punishable with imprisonment not extending to ten years (such as theft punishable up to three years), the person who causes evidence to disappear or gives false information to screen the offender shall be punished with imprisonment of the description provided for that offence, for a term which may extend to one-fourth of the longest term of imprisonment provided for the offence, or with fine, or with both — i.e., up to nine months in this example (one-fourth of three years).",
+            "negative": "Section 250(c) provides that whoever accepts or agrees to accept any gratification in consideration of concealing an offence punishable with imprisonment not extending to ten years, or screening its offender, shall be punished with imprisonment of the description provided for the offence for a term up to one-fourth of the longest term provided for the offence, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 238",
+            "anchor": "Distinguish the conduct punished under Section 238 (causing disappearance of evidence/false information to screen offender) from Section 232 (threatening a person to give false evidence).",
+            "positive": "Section 238 punishes a person who, after an offence has already been committed and is known (or believed) to have been committed, takes steps to cause evidence of it to disappear or gives false information about it, with the intention of screening the actual offender — this is conduct directed at concealing a completed offence.",
+            "negative": "Section 232 punishes a person who threatens another (with injury to person, reputation or property) with the intent of causing that person to give false evidence in a proceeding — this is conduct directed at coercing future false testimony, and is complete upon the making of the threat with that intent, irrespective of whether any offence has been committed or concealed."
+        },
+        {
+            "target_section_id": "Section 249",
+            "anchor": "A friend hides a person he knows has committed a murder to shield him from the police. What is the punishment?",
+            "positive": "Whoever harbours or conceals a person whom he knows or has reason to believe to be the offender, with the intention of screening him from legal punishment: (a) if the offence is punishable with death: up to five years and fine; (b) if punishable with life or up to ten years: up to three years and fine; (c) if punishable with up to one year to ten years: up to one-fourth the maximum term. Exception: this section does not extend to harbouring by the spouse of the offender.",
+            "negative": "Whoever causes evidence of an offence to disappear to screen the offender shall be punished with up to seven years (if the offence is capital), up to three years (if life or ten years), etc."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "A person files a false criminal complaint against a rival knowing there is no lawful ground. What is the punishment?",
+            "positive": "Whoever with intent to cause injury to any person institutes or causes to be instituted any criminal proceeding against that person or falsely charges any person with having committed an offence, knowing there is no just or lawful ground: (a) imprisonment up to five years or fine up to two lakh rupees or both; (b) if the false charge is of an offence punishable with death, life or ten or more years: up to ten years and fine.",
+            "negative": "Whoever takes or agrees to take any gratification in consideration of screening an offender from punishment shall be punished on a sliding scale based on the severity of the offence screened."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "Someone reported me to the police for a crime I never committed, purely to get back at me after our argument. The police, knowing there was no basis, didn't act, but it's still on record that a complaint was made. Has my neighbour committed an offence?",
+            "positive": "Yes. Under Section 248, whoever, with intent to cause injury to any person, institutes or causes to be instituted any criminal proceeding against that person, or falsely charges any person with having committed an offence, knowing that there is no just or lawful ground for such proceeding or charge — is liable under clause (a) to imprisonment of either description up to five years, or fine up to two lakh rupees, or both, regardless of whether the police acted on the complaint.",
+            "negative": "Section 246 punishes whoever fraudulently or dishonestly, or with intent to injure or annoy any person, makes in a Court any claim which he knows to be false, with imprisonment up to two years and fine — this targets false claims in Court, distinct from false criminal charges/proceedings under Section 248."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "Section 248 BNS clauses (a) (b) false charge offence intent injure no just lawful ground criminal proceeding imprisonment five years ten years",
+            "positive": "Section 248 provides: Whoever, with intent to cause injury to any person, institutes or causes to be instituted any criminal proceeding against that person, or falsely charges any person with having committed an offence, knowing that there is no just or lawful ground for such proceeding or charge against that person — (a) shall be punished with imprisonment of either description for a term which may extend to five years, or with fine which may extend to two lakh rupees, or with both; (b) if such criminal proceeding be instituted on a false charge of an offence punishable with death, imprisonment for life, or imprisonment for ten years or upwards, shall be punishable with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+            "negative": "Section 230(1) punishes giving or fabricating false evidence intending or knowing it likely to cause conviction of a capital offence, with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees — a much higher fine cap than Section 248(b)'s provision for false charges of capital/serious offences."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "essential ingredients of the offence of false charge of offence made with intent to injure under Section 248",
+            "positive": "Section 248 requires: (i) intent to cause injury to a person; (ii) institution, or causing to be instituted, of a criminal proceeding against that person, or falsely charging that person with having committed an offence; and (iii) knowledge that there is no just or lawful ground for such proceeding or charge. The punishment escalates under clause (b) if the false charge relates to an offence punishable with death, life imprisonment, or imprisonment for ten years or upwards.",
+            "negative": "Section 211 (if it existed in this chapter) — not applicable. Instead, Section 233 (Using evidence known to be false) punishes whoever corruptly uses or attempts to use as true or genuine evidence which he knows to be false or fabricated, in the same manner as if he gave or fabricated such false evidence — a different offence relating to use of false evidence rather than instituting false criminal proceedings."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "If a false criminal charge is made alleging that the victim committed murder (punishable with death or life imprisonment), what is the enhanced punishment under Section 248(b) compared to the base punishment under Section 248(a)?",
+            "positive": "Under Section 248(b), if the criminal proceeding is instituted on a false charge of an offence punishable with death, imprisonment for life, or imprisonment for ten years or upwards (such as murder), the offender shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine — double the five-year maximum under the base provision in clause (a), with mandatory fine liability (no cap specified, unlike clause (a)'s two-lakh-rupee cap).",
+            "negative": "Section 248(a) provides the base punishment: imprisonment of either description up to five years, or fine which may extend to two lakh rupees, or both — applicable where the false charge does not relate to an offence punishable with death, life imprisonment, or ten years or upwards."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "Does Section 248 require that the criminal proceeding actually result in the victim's prosecution or conviction, or is merely 'instituting' or 'causing to be instituted' such a proceeding sufficient?",
+            "positive": "Merely instituting, or causing to be instituted, a criminal proceeding against a person — or falsely charging a person with having committed an offence — with intent to cause injury and knowledge that there is no just or lawful ground, is sufficient to constitute the offence under Section 248. The section does not require that the proceeding result in prosecution or conviction of the victim.",
+            "negative": "Section 230(2) does require an actual outcome — it applies 'if an innocent person be convicted and executed in consequence of false evidence' — without that consequence, only Section 230(1)'s punishment (life imprisonment or rigorous imprisonment up to ten years and fine up to fifty thousand rupees) applies based on intent/knowledge alone."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "What is the difference between Section 248 (false charge of offence with intent to injure) and Section 232 (threatening a person to give false evidence) — do both involve fabricating a criminal case against someone?",
+            "positive": "Section 248 punishes a person who directly institutes, or causes to be instituted, a criminal proceeding or false charge against another, knowing there is no just or lawful ground, with intent to cause injury — the offender is the false complainant/accuser themselves.",
+            "negative": "Section 232 punishes a person who threatens another (a potential witness) with injury to person, reputation or property, with intent to cause that witness to give false evidence in a proceeding — the offender here is coercing a third party's testimony, not personally instituting a false charge or proceeding."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "A files a police complaint alleging that Z committed dacoity (punishable with life imprisonment), knowing this allegation has absolutely no basis, purely to harass Z. What is A's maximum exposure under Section 248?",
+            "positive": "Since A has filed a false charge knowing there is no just or lawful ground, and the false charge relates to dacoity — an offence punishable with imprisonment for life — Section 248(b) applies: A shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+            "negative": "Section 254 punishes whoever, knowing or having reason to believe that persons are about to commit or have recently committed robbery or dacoity, harbours them with intent to facilitate the commission of such robbery or dacoity, or to screen them from punishment — with rigorous imprisonment up to seven years and fine; this is a distinct offence from falsely charging someone with dacoity."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "Is there a monetary cap on the fine under Section 248(a), and does the same cap apply under Section 248(b) for false charges relating to serious offences?",
+            "positive": "Under Section 248(a), the fine is capped at an amount which may extend to two lakh rupees (in addition to, or as an alternative to, imprisonment up to five years). Under Section 248(b), for false charges relating to offences punishable with death, life imprisonment, or ten years or upwards, the provision states the offender 'shall also be liable to fine' without specifying a monetary cap — distinguishing it from the explicit two-lakh-rupee cap in clause (a).",
+            "negative": "Section 246 caps neither imprisonment beyond two years nor specifies a fine amount — it simply states the offender 'shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine,' without a numeric fine ceiling, similar in structure to Section 248(b)'s open-ended fine liability."
+        },
+        {
+            "target_section_id": "Section 248",
+            "anchor": "Compare Section 248 with Section 246 in terms of which is the more appropriate charge where a person falsely tells the police that their neighbour committed theft, leading to the neighbour's arrest.",
+            "positive": "Section 248 is the appropriate provision here — the person 'falsely charges' the neighbour 'with having committed an offence' (theft) to the police, knowing there is no just or lawful ground, with intent to cause injury (the neighbour's arrest). Since theft is generally not punishable with death/life/ten-plus years, Section 248(a) would apply: imprisonment up to five years, or fine up to two lakh rupees, or both.",
+            "negative": "Section 246 is confined to false claims made 'in a Court' — it would not apply to a false report made to the police that does not itself constitute a claim made in a Court, even though both sections share the common theme of fraudulent/dishonest invocation of the legal process."
+        },
+        {
+            "target_section_id": "Section 257",
+            "anchor": "A judge corruptly pronounces an order he knows to be contrary to law. What is the punishment?",
+            "positive": "Whoever, being a public servant, corruptly or maliciously makes or pronounces in any stage of a judicial proceeding any report, order, verdict or decision which he knows to be contrary to law shall be punished with imprisonment up to seven years or fine or both.",
+            "negative": "Whoever commits for trial or keeps any person in confinement, being in an office giving him legal authority to do so, corruptly or maliciously, knowing he is acting contrary to law, shall be punished with imprisonment up to seven years or fine or both."
+        },
+        {
+            "target_section_id": "Section 262",
+            "anchor": "An accused person physically resists arrest when police attempt to lawfully apprehend him. What offence is committed?",
+            "positive": "Whoever intentionally offers any resistance or illegal obstruction to the lawful apprehension of himself for any offence with which he is charged or of which he has been convicted, or escapes or attempts to escape from lawful custody, shall be punished with imprisonment up to two years or fine or both. This is in addition to the punishment for the offence charged.",
+            "negative": "Whoever offers resistance or obstruction to the lawful apprehension of any other person for an offence (not oneself), or rescues another from lawful custody, shall be punished with up to two years; higher if the person rescued was charged with a serious offence."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "A party to a lawsuit destroys a key document that could be used against him in a court proceeding. What offence is committed?",
+            "positive": "Whoever secretes or destroys any document or electronic record which he may be lawfully compelled to produce as evidence in a Court, or obliterates or renders illegible the whole or any part of such document with the intention of preventing it from being produced or used as evidence, shall be punished with imprisonment up to three years or fine up to five thousand rupees or both.",
+            "negative": "Whoever, knowing that an offence has been committed, causes evidence of that offence to disappear to screen the offender shall be punished with up to seven years (if capital), up to three years (if life/ten years), or one-fourth the term for lesser offences."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "I was legally required to produce a contract as evidence in a court case, but the other party shredded their copy before the hearing so it couldn't be used against them. What offence has been committed?",
+            "positive": "Under Section 241, whoever secretes or destroys any document or electronic record which he may be lawfully compelled to produce as evidence in a Court or in any proceeding lawfully held before a public servant, or obliterates or renders illegible the whole or any part of such document or electronic record, with the intention of preventing it from being produced or used as evidence — whether before or after being lawfully summoned to produce it — shall be punished with imprisonment of either description up to three years, or fine up to five thousand rupees, or both.",
+            "negative": "Section 228 (Fabricating false evidence) punishes causing any circumstance to exist or making any false entry in a book, record or document, intending that it appear in evidence in a judicial proceeding and cause an erroneous opinion on a material point — the opposite of destroying genuine evidence."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "Section 241 BNS secretes destroys obliterates renders illegible document electronic record lawfully compelled produce evidence punishment",
+            "positive": "Section 241 provides: Whoever secretes or destroys any document or electronic record which he may be lawfully compelled to produce as evidence in a Court or in any proceeding lawfully held before a public servant as such, or obliterates or renders illegible the whole or any part of such document or electronic record with the intention of preventing the same from being produced or used as evidence before such Court or public servant, or after he shall have been lawfully summoned or required to produce the same for that purpose, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "Section 243 punishes fraudulent removal or concealment of property to prevent its seizure as forfeited or in execution — whoever fraudulently removes, conceals, transfers or delivers property intending to prevent it from being taken under a Court sentence or decree, with imprisonment up to three years or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "essential ingredients of the offence under Section 241 relating to destruction of documents to prevent their production as evidence",
+            "positive": "Section 241 requires: (i) the existence of a document or electronic record which the accused may be lawfully compelled to produce as evidence in a Court or in a proceeding before a public servant; (ii) an act of secreting, destroying, obliterating, or rendering illegible (in whole or part) that document or record; and (iii) the intention of preventing it from being produced or used as evidence — this intention may exist before or after the accused has been lawfully summoned to produce it.",
+            "negative": "Section 242 (False personation for purpose of act or proceeding in suit or prosecution) punishes whoever falsely personates another and, in such assumed character, makes any admission or statement, confesses judgment, causes any process to be issued, or becomes bail or security in any suit or criminal prosecution — imprisonment up to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "Does Section 241 apply only to physical documents, or does it also cover electronic records?",
+            "positive": "Section 241 expressly applies to both 'document or electronic record' — secreting, destroying, obliterating or rendering illegible an electronic record which a person may be lawfully compelled to produce as evidence in a Court or proceeding before a public servant, with the intention of preventing its production or use as evidence, is equally punishable under this section as is the destruction of a physical document.",
+            "negative": "Section 228 likewise applies to 'any book or record, or electronic record' — making a false entry in an electronic record, or a document or electronic record containing a false statement, intending it to appear in evidence in a judicial proceeding, amounts to fabricating false evidence."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "If a person destroys only a portion of a document — say, tears out one incriminating page while leaving the rest intact — and intends thereby to prevent its use as evidence, is this covered by Section 241?",
+            "positive": "Yes. Section 241 covers obliterating or rendering illegible 'the whole or any part of' a document or electronic record, with the intention of preventing it from being produced or used as evidence — so destroying or removing even a part of the document (such as one incriminating page) with that intention falls within the section.",
+            "negative": "Section 244 punishes a fraudulent claim to property to prevent its seizure as forfeited or in execution — whoever fraudulently accepts, receives or claims property, or practises deception touching any right to property, knowing he has no rightful claim, with intent to prevent the property from being taken under a Court sentence or decree, with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "What is the punishment under Section 241, and how does it compare to the punishment for fabricating false evidence under Section 228 read with Section 229?",
+            "positive": "Section 241 prescribes imprisonment of either description for a term which may extend to three years, or fine which may extend to five thousand rupees, or both — a fixed maximum regardless of the underlying proceeding's nature.",
+            "negative": "Fabricating false evidence for use in a judicial proceeding, under Section 228 read with Section 229(1), carries a higher maximum punishment — imprisonment up to seven years and fine up to ten thousand rupees — reflecting that creating false evidence is treated more severely than destroying genuine evidence under Section 241."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "Must the person be formally summoned by the Court before destroying the document for Section 241 to apply, or can the offence be committed even before any summons is issued?",
+            "positive": "Section 241 applies both where the document is destroyed before any summons (so long as the person 'may be lawfully compelled to produce' it as evidence, with the requisite intention to prevent its production/use), and also 'after he shall have been lawfully summoned or required to produce the same for that purpose' — the section covers destruction either before or after a summons, as long as the intention to prevent production/use as evidence is present.",
+            "negative": "Section 242 punishes false personation for the purpose of any act or proceeding in a suit or prosecution — falsely personating another and, in that assumed character, making admissions, statements, confessing judgment, causing process to issue, or becoming bail or security."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "Distinguish Section 241 (destroying a document to prevent its production as evidence) from Section 238 (causing disappearance of evidence of an offence to screen the offender).",
+            "positive": "Section 241 is specifically confined to documents or electronic records that a person may be lawfully compelled to produce as evidence in a Court or before a public servant — the act is secreting, destroying, obliterating, or rendering illegible such a record, with a flat punishment of up to three years or fine up to five thousand rupees or both, irrespective of the nature of any related offence.",
+            "negative": "Section 238 is broader — it covers causing 'any evidence' (not limited to documents) of the commission of an offence to disappear, or giving false information about the offence, with the specific intention of screening the offender from legal punishment, and its punishment (up to seven years, three years, or one-fourth the term) is scaled according to the severity of the offence being screened, unlike Section 241's flat cap."
+        },
+        {
+            "target_section_id": "Section 241",
+            "anchor": "A defendant in a civil suit, after being lawfully summoned to produce his diary as evidence, deliberately spills ink over the relevant pages to make them illegible. What offence under Chapter XIV has he committed, and what is the maximum punishment?",
+            "positive": "The defendant has committed the offence under Section 241 — rendering illegible part of a document (the diary) which he was lawfully required to produce as evidence in a Court, with the intention of preventing it from being used as evidence after being lawfully summoned to produce it. The maximum punishment is imprisonment of either description up to three years, or fine up to five thousand rupees, or both.",
+            "negative": "Section 245 punishes fraudulently suffering a decree for a sum not due — whoever fraudulently causes or suffers a decree or order to be passed against him for a sum not due, or for a larger sum than is due, or causes such a decree to be executed after it has been satisfied, with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "A person accepts money from a criminal in exchange for agreeing not to report the criminal's offence to police. What offence has been committed?",
+            "positive": "Whoever accepts or attempts to obtain, or agrees to accept, any gratification in consideration of concealing an offence or screening any person from legal punishment or not proceeding against any person: (a) if offence is punishable with death: up to seven years and fine; (b) if life or ten years: up to three years and fine; (c) otherwise: up to one-fourth the maximum term or fine. Exception: does not apply where the offence may lawfully be compounded.",
+            "negative": "Whoever gives gratification to a person in consideration of that person concealing an offence or screening a person from punishment: same sliding-scale punishment as Section 250."
+        },
+        {
+            "target_section_id": "Section 232",
+            "anchor": "A person threatens a witness with harm to his family unless the witness gives false testimony. The witness does give false testimony and an innocent person is imprisoned for more than seven years as a result. What is the punishment for the person who made the threats?",
+            "positive": "Whoever threatens another with injury intending to cause that person to give false evidence shall be punished with imprisonment up to seven years or fine or both. If an innocent person is convicted and sentenced with death or imprisonment for more than seven years in consequence of such false evidence, the person who threatens shall be punished with the same punishment as the innocent person was punished with.",
+            "negative": "Whoever corruptly uses or attempts to use as true evidence any evidence he knows to be false shall be punished in the same manner as if he gave or fabricated false evidence."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "A police informant told me he would only keep quiet about my brother's involvement in a robbery if I paid him a sum of money, and I agreed to pay. What offence has the informant committed, and what punishment can he face?",
+            "positive": "The informant has committed an offence under Section 250 — accepting or agreeing to accept gratification in consideration of concealing an offence or screening a person from legal punishment. Since robbery is punishable with imprisonment for a term which may extend to ten years (i.e., falls under clause (b)), he shall be punished with imprisonment of either description up to three years, and shall also be liable to fine.",
+            "negative": "Section 251 punishes the mirror conduct from the other side — whoever gives or causes, or offers or agrees to give, any gratification to any person, or restores property, in consideration of that person concealing an offence or screening someone from legal punishment, is punished on the same sliding scale as Section 250."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "Section 250 BNS clauses (a) (b) (c) gratification screening offender legal punishment punishment scale exception lawfully compounded",
+            "positive": "Section 250 provides: Whoever accepts or attempts to obtain, or agrees to accept, any gratification for himself or any other person, or any restitution of property to himself or any other person, in consideration of his concealing an offence or of his screening any person from legal punishment, or of his not proceeding against any person for the purpose of bringing him to legal punishment, shall be punished — (a) up to seven years and fine, if the offence is punishable with death; (b) up to three years and fine, if punishable with life imprisonment or up to ten years; (c) up to one-fourth of the longest term provided, or fine, or both, if punishable with imprisonment not extending to ten years.",
+            "negative": "Section 252 (Taking gift to help recover stolen property) punishes whoever takes or agrees to take any gratification under pretence of helping a person recover movable property of which he was deprived by an offence, unless the taker uses all means in his power to cause the offender to be apprehended and convicted — punishable with imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "essential ingredients of the offence of taking a gift to screen an offender under Section 250",
+            "positive": "Section 250 requires: (i) the accused accepts, attempts to obtain, or agrees to accept any gratification (for himself or another) or any restitution of property; (ii) in consideration of concealing an offence, or screening a person from legal punishment for an offence, or not proceeding against a person to bring him to legal punishment. The punishment then scales according to the severity of the offence being concealed/screened — up to seven years (capital), three years (life/ten years), or one-fourth the term (lesser offences).",
+            "negative": "Section 249 (Harbouring offender) requires that the accused harbours or conceals a person whom he knows or has reason to believe to be the offender, with the intention of screening him from legal punishment — this involves sheltering the offender personally, not accepting gratification in exchange for concealment."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "Is there any situation where accepting gratification to screen an offender, as described in Section 250, is NOT punishable?",
+            "positive": "Yes. The Exception under Section 251 (which applies equally to Section 250, as stated: 'The provisions of this section and section 250 do not extend to any case in which the offence may lawfully be compounded') provides that where the underlying offence may lawfully be compounded, accepting gratification in consideration of concealing it or screening the offender is not punishable under Section 250.",
+            "negative": "Section 249's Exception provides that harbouring or concealing an offender does not attract liability under that section if the harbour or concealment is by the spouse of the offender — a different and unrelated exception specific to harbouring."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "If the offence being screened under Section 250 is one punishable with imprisonment for life, what is the punishment for the person who accepted gratification to screen the offender?",
+            "positive": "Under Section 250(b), if the offence is punishable with imprisonment for life, or with imprisonment which may extend to ten years, the person who accepts or agrees to accept gratification in consideration of concealing that offence or screening its offender shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+            "negative": "Section 238(b) provides that if the offence (whose evidence is caused to disappear, or about which false information is given to screen the offender) is punishable with imprisonment for life, or up to ten years, the person shall be punished with imprisonment up to three years, and shall also be liable to fine — the same numerical punishment as Section 250(b), but for a different underlying act (causing evidence to disappear/false information vs. accepting gratification)."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "Does Section 250 require that the gratification actually be received, or is merely attempting to obtain or agreeing to accept it sufficient for the offence to be made out?",
+            "positive": "Section 250 is made out where the accused 'accepts or attempts to obtain, or agrees to accept' gratification — actual receipt of the gratification is not required; an attempt to obtain it, or a mere agreement to accept it, in consideration of concealing an offence or screening an offender, suffices for liability under this section.",
+            "negative": "Section 251 similarly does not require actual transfer — it punishes whoever 'gives or causes, or offers or agrees to give or cause' any gratification, or restores or causes restoration of property, in consideration of concealment or screening, mirroring the inchoate liability structure of Section 250 from the giver's side."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "Compare the conduct punished under Section 250 with that punished under Section 249 — does accepting a bribe to stay silent about an offence amount to 'harbouring' the offender under Section 249?",
+            "positive": "No, accepting a bribe to stay silent (or not proceed against a person) falls specifically under Section 250 — accepting gratification in consideration of concealing an offence or screening a person from legal punishment, or not proceeding against him.",
+            "negative": "Section 249 punishes a distinct act — harbouring or concealing a person whom the accused knows or has reason to believe to be the offender, with the intention of screening him from legal punishment — this requires sheltering/concealing the offender's person, not merely accepting payment to stay silent or not act."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "A government employee accepts a bribe in exchange for not reporting a colleague's theft (an offence punishable with imprisonment up to three years) to the authorities. Under Section 250(c), what is the maximum punishment?",
+            "positive": "Under Section 250(c), since the offence (theft, punishable with imprisonment up to three years, i.e., not extending to ten years) is punishable with imprisonment not extending to ten years, the government employee who accepted the gratification shall be punished with imprisonment of the description provided for the offence, for a term which may extend to one-fourth of the longest term of imprisonment provided for the offence — i.e., up to nine months in this example — or with fine, or with both.",
+            "negative": "Section 252 punishes taking a gift under the pretence of helping a person recover movable property of which he was deprived by an offence, unless the taker uses all means in his power to cause the offender to be apprehended and convicted — punishable with imprisonment up to two years, or fine, or both, regardless of the severity of the underlying offence."
+        },
+        {
+            "target_section_id": "Section 250",
+            "anchor": "How does Section 250 (taking gift to screen offender, general) relate to Section 253 (harbouring an offender who has escaped custody) and Section 254 (harbouring robbers or dacoits) in terms of scope?",
+            "positive": "Section 250 is a general provision applicable to any offence — it punishes accepting gratification in consideration of concealing 'an offence' or screening 'any person' from legal punishment for 'any offence', with punishment scaled by the severity of that offence (up to seven years for capital offences, down to one-fourth the term for lesser ones).",
+            "negative": "Section 254 is a specific provision targeting only robbers and dacoits — whoever, knowing that persons are about to commit or have recently committed robbery or dacoity, harbours them with intent to facilitate the offence or screen them, is punished with a fixed rigorous imprisonment up to seven years and fine, regardless of gratification; Section 253 similarly is specific to harbouring a person who has escaped lawful custody or whom a public servant has ordered to be apprehended."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "A person knowingly provides shelter to a group of robbers immediately before they commit a robbery. What offence is committed?",
+            "positive": "Whoever, knowing or having reason to believe that any persons are about to commit or have recently committed robbery or dacoity, harbours them or any of them with the intention of facilitating the commission of such robbery or dacoity or of screening them from punishment, shall be punished with rigorous imprisonment up to seven years and fine. Exception: does not extend to harbouring by the spouse.",
+            "negative": "Whoever harbours or conceals a person he knows to be an offender, with the intention of screening him from legal punishment, shall be punished on a sliding scale based on the severity of the offence — maximum five years for capital offences."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "A litigant files a false claim in court knowing it to be without merit, intending to harass the opposite party. What offence is this?",
+            "positive": "Whoever fraudulently or dishonestly or with intent to injure or annoy any person makes in a Court any claim which he knows to be false shall be punished with imprisonment up to two years and fine.",
+            "negative": "Whoever with intent to cause injury to any person institutes any criminal proceeding or falsely charges any person with having committed an offence knowing there is no just ground shall be punished with imprisonment up to five years or fine up to two lakh rupees or both."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "My ex-business partner filed a civil suit against me in court claiming I owe him a large sum, but he knows full well I owe him nothing — he is just trying to harass me. What offence under BNS has he committed?",
+            "positive": "Under Section 246 (Dishonestly making false claim in Court), whoever fraudulently or dishonestly, or with intent to injure or annoy any person, makes in a Court any claim which he knows to be false, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine.",
+            "negative": "Section 248(a) punishes whoever, with intent to cause injury to any person, institutes or causes to be instituted any criminal proceeding against that person, or falsely charges any person with having committed an offence, knowing there is no just or lawful ground for such proceeding or charge, with imprisonment up to five years, or fine up to two lakh rupees, or both."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "Section 246 BNS dishonestly making false claim Court fraudulent intent injure annoy imprisonment two years fine",
+            "positive": "Section 246 provides: Whoever fraudulently or dishonestly, or with intent to injure or annoy any person, makes in a Court any claim which he knows to be false, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine.",
+            "negative": "Section 247 (Fraudulently obtaining decree for sum not due) punishes whoever fraudulently obtains a decree or order against any person for a sum not due, or for a larger sum than is due, or for property to which he is not entitled, or fraudulently causes such a decree to be executed after satisfaction, or suffers or permits such an act to be done in his name — imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "essential ingredients of the offence of dishonestly making a false claim in Court under Section 246",
+            "positive": "Section 246 requires: (i) the accused makes a claim in a Court; (ii) the claim is one which the accused knows to be false; and (iii) the claim is made fraudulently, or dishonestly, or with intent to injure or annoy any person. Any one of these three mental states (fraudulent, dishonest, or intent to injure/annoy) suffices — they are stated in the alternative. The punishment is imprisonment up to two years and fine.",
+            "negative": "Section 245 (Fraudulently suffering decree for sum not due) requires that the accused fraudulently causes or suffers a decree or order to be passed against himself for a sum not due, or for a larger sum than is due, or for property to which the claimant is not entitled, or causes such a decree to be executed after satisfaction — a different act (suffering a decree against oneself) from making a false claim."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "Does Section 246 apply only to monetary claims, or can it cover any type of false claim made in Court?",
+            "positive": "Section 246 is broadly worded — it applies to 'any claim which he knows to be false' made in a Court, fraudulently or dishonestly or with intent to injure or annoy any person. The provision is not expressly limited to monetary claims and can extend to any false claim made in judicial proceedings with the requisite culpable state of mind, punishable with imprisonment up to two years and fine.",
+            "negative": "Section 247 is specifically confined to obtaining a 'decree or order...for a sum not due, or for a larger sum than is due or for any property or interest in property to which he is not entitled' — a narrower category limited to fraudulently obtained decrees/orders relating to sums or property, punishable with imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "If a person makes a false claim in Court purely to annoy the opposing party, without any intention to gain anything financially, is this still punishable under Section 246?",
+            "positive": "Yes. Section 246 explicitly includes 'intent to injure or annoy any person' as one of the alternative mental elements — alongside 'fraudulently' or 'dishonestly'. A false claim made purely with intent to annoy the opposite party, even without financial motive, satisfies Section 246 and is punishable with imprisonment up to two years and fine.",
+            "negative": "Section 248 requires 'intent to cause injury to any person' for instituting a false criminal proceeding or making a false charge — it does not include a standalone 'intent to annoy' limb as Section 246 does; Section 248 is concerned with false criminal charges/proceedings rather than false claims in Court generally."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "What is the maximum punishment for dishonestly making a false claim in Court under Section 246, and is fine mandatory in addition to imprisonment?",
+            "positive": "Under Section 246, the maximum punishment is imprisonment of either description for a term which may extend to two years, 'and shall also be liable to fine' — indicating that fine is liable to be imposed in addition to imprisonment, not merely as an alternative.",
+            "negative": "Section 242 (False personation for purpose of act or proceeding in suit or prosecution) prescribes imprisonment of either description up to three years, 'or with fine, or with both' — here, fine is only an alternative or additional option at the court's discretion, unlike the mandatory 'and shall also be liable to fine' framing in Section 246."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "Distinguish Section 246 (false claim in Court) from Section 248 (false charge of offence made with intent to injure) in terms of the nature of proceedings and severity of punishment.",
+            "positive": "Section 246 concerns making a false 'claim' in a Court — typically associated with civil-type assertions made fraudulently, dishonestly, or to injure/annoy — and carries a relatively modest maximum punishment of imprisonment up to two years and fine.",
+            "negative": "Section 248 concerns instituting or causing to be instituted a criminal proceeding, or falsely charging a person with an offence, knowing there is no just or lawful ground — this misuse of the criminal process carries a much higher maximum punishment of up to five years (or up to ten years if the false charge relates to an offence punishable with death, life imprisonment, or ten or more years), reflecting the greater harm of wrongful criminal prosecution."
+        },
+        {
+            "target_section_id": "Section 246",
+            "anchor": "A creditor, knowing that a debt has already been fully repaid, files a claim in Court for the same amount again, hoping the debtor will simply pay rather than contest it. What offence and punishment apply under Section 246?",
+            "positive": "This falls under Section 246 — the creditor fraudulently or dishonestly makes in a Court a claim (for the already-repaid debt) which he knows to be false. He shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine.",
+            "negative": "Section 247 punishes fraudulently obtaining a decree or order against a person for a sum not due, or causing a decree to be executed after it has already been satisfied, or suffering or permitting such an act to be done in his name — imprisonment up to two years, or fine, or both; this targets the fraudulent obtaining/execution of a decree rather than merely filing a false claim."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "I let a group of men I suspected had just committed a dacoity stay the night in my outhouse, even though I wasn't sure they'd actually done it. Could I be prosecuted under BNS even though I only 'had reason to believe' rather than knew for certain?",
+            "positive": "Yes. Section 254 applies to whoever, 'knowing or having reason to believe' that any persons are about to commit or have recently committed robbery or dacoity, harbours them or any of them with the intention of facilitating the commission of such robbery or dacoity, or of screening them or any of them from punishment — 'having reason to believe' is sufficient; actual knowledge is not required. The punishment is rigorous imprisonment up to seven years and fine.",
+            "negative": "Section 249 requires that the accused 'knows or has reason to believe' the person harboured to be 'the offender' of an offence that 'has been committed' — it applies generally to any offence, with punishment scaled by severity (up to five years for capital offences), and contains the same spouse exception as Section 254."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "Section 254 BNS harbouring robbers dacoits rigorous imprisonment seven years fine exception spouse explanation India",
+            "positive": "Section 254 provides: Whoever, knowing or having reason to believe that any persons are about to commit or have recently committed robbery or dacoity, harbours them or any of them, with the intention of facilitating the commission of such robbery or dacoity, or of screening them or any of them from punishment, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. The Explanation clarifies it is immaterial whether the robbery or dacoity is intended to be committed, or has been committed, within or without India. The Exception excludes harbouring by the spouse of the offender.",
+            "negative": "Section 253 punishes harbouring an offender who has escaped from custody or whose apprehension has been ordered — whoever, knowing of such escape or order for apprehension, harbours or conceals that person with the intention of preventing him from being apprehended, is punished on a sliding scale (up to seven years if the underlying offence is capital, down to one-fourth the term for lesser offences), with a similar spousal exception."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "essential ingredients of the offence of harbouring robbers or dacoits under Section 254",
+            "positive": "Section 254 requires: (i) the accused knows or has reason to believe that certain persons are about to commit, or have recently committed, robbery or dacoity; (ii) the accused harbours them or any of them; and (iii) the harbouring is done with the intention of either facilitating the commission of the robbery/dacoity, or screening the persons (or any of them) from punishment. The punishment is a flat rigorous imprisonment up to seven years and fine, subject to the spousal exception.",
+            "negative": "Section 249 requires that an offence has actually 'been committed' and that the accused harbours or conceals 'a person whom he knows or has reason to believe to be the offender' with intent to screen him from legal punishment — Section 249 does not cover harbouring done to facilitate a future offence, only screening after the fact."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "Does it matter, for the purposes of Section 254, whether the robbery or dacoity was actually committed in India or in a foreign country?",
+            "positive": "No. The Explanation to Section 254 states that for the purposes of this section, it is immaterial whether the robbery or dacoity is intended to be committed, or has been committed, within or without India.",
+            "negative": "Section 249's Explanation similarly extends 'offence' to acts committed outside India which, if committed in India, would be punishable under a specified list of sections (including 103, 105, 307, and various provisions of 309-312, 326, 331, 332) — but this is framed as an extension of the definition of 'offence', distinct from Section 254's blanket territorial-immateriality clause for robbery/dacoity specifically."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "A man's wife lets two of his accomplices, who she has reason to believe just committed a dacoity, hide in their home. Can the wife be prosecuted under Section 254?",
+            "positive": "No. The Exception to Section 254 provides that the provisions of this section do not extend to the case in which the harbour is by the spouse of the offender. Since the wife is the spouse of one of the offenders (her husband's accomplices being harboured does not change that the exception is framed around 'the offender' — and where the spouse herself does the harbouring of the offender, the exception applies), she would not be liable under Section 254 for harbouring her husband if he were among those harboured.",
+            "negative": "Section 250's Exception is entirely different — it provides (via Section 251's exception clause) that Sections 250 and 251 do not extend to any case in which the offence may lawfully be compounded; it contains no spousal exemption."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "What is the punishment prescribed under Section 254 for harbouring robbers or dacoits, and is it the same regardless of whether the robbery/dacoity is completed or merely about to be committed?",
+            "positive": "Section 254 prescribes a single, flat punishment of rigorous imprisonment for a term which may extend to seven years, and fine — this punishment applies whether the persons harboured are 'about to commit' or 'have recently committed' robbery or dacoity; the section does not distinguish in severity of punishment between these two temporal scenarios.",
+            "negative": "Section 238, by contrast, scales its punishment according to the severity of the offence already committed and being screened: up to seven years (capital offences), up to three years (life imprisonment or up to ten years), or up to one-fourth of the longest term (lesser offences) — a graduated scheme rather than Section 254's flat cap."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "Compare Section 254 (harbouring robbers/dacoits) with Section 249 (general harbouring of an offender) — which provision would apply to someone who shelters a known dacoit after the dacoity has already occurred?",
+            "positive": "Section 254 specifically applies: it covers harbouring persons 'who...have recently committed robbery or dacoity' with intent to screen them from punishment — a fixed rigorous imprisonment up to seven years and fine. As dacoity is a specifically named offence in Section 254, this special provision would govern rather than the general Section 249.",
+            "negative": "Section 249 is the general harbouring provision applicable to any offence — for dacoity (punishable with imprisonment for life), Section 249(b) would impose up to three years' imprisonment and fine, which is a lower maximum than Section 254's seven-year rigorous imprisonment specifically tailored to robbers and dacoits."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "Is the imprisonment under Section 254 'rigorous' by default, or can it also be simple imprisonment, similar to the 'imprisonment of either description' language used in other sections of this chapter?",
+            "positive": "Section 254 specifically prescribes 'rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine' — unlike many other sections in this chapter which use the phrase 'imprisonment of either description' (allowing simple or rigorous), Section 254 mandates rigorous imprisonment as the form of custodial sentence, up to the seven-year maximum.",
+            "negative": "Section 238 uses the phrase 'imprisonment of either description for a term which may extend to seven years' for clause (a) — allowing the court discretion between simple and rigorous imprisonment, in contrast to Section 254's mandatory rigorous imprisonment."
+        },
+        {
+            "target_section_id": "Section 254",
+            "anchor": "If a person harbours dacoits not to help them escape punishment, but specifically to help them succeed in committing a dacoity that has not yet occurred, is this covered by Section 254 or only by general abetment provisions?",
+            "positive": "This is directly covered by Section 254 itself, which applies to harbouring persons 'about to commit' robbery or dacoity 'with the intention of facilitating the commission of such robbery or dacoity' — this limb of Section 254 does not require that the offence has already occurred or that the harbouring is for the purpose of screening from punishment; facilitating a future robbery/dacoity by harbouring its intending perpetrators is itself sufficient, punishable with rigorous imprisonment up to seven years and fine.",
+            "negative": "Section 249 only applies 'whenever an offence has been committed' — it requires that the underlying offence has already occurred and the harbouring is done to screen the known offender from legal punishment for that already-committed offence; it does not cover harbouring done merely to facilitate a future offence."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 227 – Giving false evidence",
+            "section_b": "Section 228 – Fabricating false evidence",
+            "text_a": "Giving false evidence: making a false statement while legally bound by oath or law to state the truth, whether verbally or otherwise.",
+            "text_b": "Fabricating false evidence: causing any circumstance to exist, or making false entries or documents, intending them to appear as evidence in a judicial proceeding and mislead the fact-finder.",
+            "label": "different",
+            "explanation": "False evidence (Section 227) involves false oral or written statements made directly under a duty to tell the truth; fabrication (Section 228) involves actively manufacturing physical circumstances or documents to deceive — no oath is required."
+        },
+        {
+            "section_a": "Section 229 – False evidence in judicial proceeding",
+            "section_b": "Section 230 – False evidence to procure capital conviction",
+            "text_a": "Intentionally giving or fabricating false evidence in a judicial proceeding — imprisonment up to seven years and fine up to ten thousand rupees.",
+            "text_b": "Giving or fabricating false evidence intending to cause conviction of a capital offence — imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees; death if innocent person executed.",
+            "label": "different",
+            "explanation": "Section 229 is the general provision for false evidence in court; Section 230 is an aggravated form where the false evidence is intended to cause a capital conviction — carrying vastly higher penalties up to the death sentence itself."
+        },
+        {
+            "section_a": "Section 238 – Causing disappearance of evidence",
+            "section_b": "Section 249 – Harbouring offender",
+            "text_a": "Causing evidence of an offence to disappear to screen the offender — up to seven years (capital offence), three years (life/ten years), one-fourth the term for others.",
+            "text_b": "Harbouring a person known to be an offender to screen him from punishment — up to five years (capital offence), three years (life/ten years), one-fourth the term for others. Exception: spouse.",
+            "label": "similar",
+            "explanation": "Both are 'accessory after the fact' offences on the same sliding scale based on the principal offence's severity; Section 238 targets destruction of physical evidence while Section 249 targets sheltering the offender. Section 238 carries a higher maximum for capital offences (seven years vs five years)."
+        },
+        {
+            "section_a": "Section 248 – False charge/malicious prosecution",
+            "section_b": "Section 246 – False claim in court",
+            "text_a": "Instituting criminal proceedings or making false charges against a person with no just ground — up to five years or fine up to two lakh rupees; if involving capital charge: up to ten years.",
+            "text_b": "Making any false claim in a Court fraudulently or with intent to injure — imprisonment up to two years and fine.",
+            "label": "different",
+            "explanation": "Section 248 targets misuse of criminal process (initiating a false prosecution) and carries severe penalties; Section 246 targets false claims in civil/court proceedings without necessarily involving criminal charges — lower penalty of two years."
+        },
+        {
+            "section_a": "Section 250 – Taking gift to screen offender",
+            "section_b": "Section 251 – Offering gift to screen offender",
+            "text_a": "Accepting or agreeing to accept any gratification to conceal an offence or screen a person from punishment — sliding scale based on offence severity.",
+            "text_b": "Giving or offering any gratification to any person to conceal an offence or screen a person from punishment — same sliding scale penalties.",
+            "label": "similar",
+            "explanation": "Sections 250 and 251 are mirror offences — Section 250 punishes the recipient of the bribe to screen; Section 251 punishes the giver of the bribe to screen. Both carry identical penalties on the same sliding scale."
+        },
+        {
+            "section_a": "Section 241 – Destruction of evidence",
+            "section_b": "Section 228 – Fabricating false evidence",
+            "text_a": "Destroying or secreting a document that could be lawfully compelled to be produced as court evidence — imprisonment up to three years or fine up to five thousand rupees.",
+            "text_b": "Making false entries, documents or causing false circumstances to appear as evidence in a judicial proceeding — imprisonment up to seven years (judicial) or three years (non-judicial), and fine.",
+            "label": "different",
+            "explanation": "Both tamper with evidence but in opposite directions: Section 241 removes or conceals existing evidence; Section 228 creates new false evidence. Creating false evidence (up to seven years) is punished more severely than destroying evidence (up to three years)."
+        },
+        {
+            "section_a": "Section 254 – Harbouring robbers/dacoits",
+            "section_b": "Section 249 – Harbouring an offender (general)",
+            "text_a": "Knowingly sheltering persons about to commit or who have recently committed robbery or dacoity — rigorous imprisonment up to seven years and fine.",
+            "text_b": "Harbouring a known offender to screen him from legal punishment — up to five years (capital offence), three years (life/ten years), one-fourth for others.",
+            "label": "different",
+            "explanation": "Section 254 is a specific provision for dacoits and robbers that overrides the general scaling of Section 249 — imposing a fixed rigorous imprisonment of up to seven years, higher than Section 249's five-year maximum for capital offences."
+        },
+        {
+            "section_a": "Section 262 – Self-resistance to lawful arrest",
+            "section_b": "Section 263 – Resistance to arrest of another",
+            "text_a": "Intentionally resisting or obstructing one's own lawful apprehension, or escaping from lawful custody — imprisonment up to two years or fine or both (in addition to original offence's punishment).",
+            "text_b": "Resisting or obstructing the lawful apprehension of another person, or rescuing another from lawful custody — up to two years; higher if that person was charged with life/ten years or capital offence.",
+            "label": "similar",
+            "explanation": "Both criminalise obstruction of lawful arrest but Section 263 scales the penalty based on the severity of the rescued person's alleged offence, potentially reaching seven years — while Section 262 has a flat two-year maximum regardless of the charge."
+        },
+        {
+            "section_a": "Section 257 – Public servant making judicial order contrary to law",
+            "section_b": "Section 258 – Unlawful commitment for trial or confinement",
+            "text_a": "Public servant corruptly or maliciously making a report, order, verdict or decision in a judicial proceeding he knows to be contrary to law — imprisonment up to seven years or fine.",
+            "text_b": "Person in authority who corruptly or maliciously commits or keeps any person for trial or in confinement knowing he is acting contrary to law — imprisonment up to seven years or fine.",
+            "label": "similar",
+            "explanation": "Both carry identical seven-year maxima and both target public officials abusing judicial powers corruptly. Section 257 covers the making of orders/verdicts; Section 258 covers the act of committing or keeping persons in custody."
+        },
+        {
+            "section_a": "Section 229 – False evidence in judicial proceeding",
+            "section_b": "Section 231 – False evidence to procure conviction (non-capital offence)",
+            "text_a": "Intentionally giving false evidence in a judicial proceeding — imprisonment up to seven years and fine up to ten thousand rupees.",
+            "text_b": "False evidence intended to cause conviction of a non-capital but serious offence (life or seven or more years) — punished as if convicted of that offence.",
+            "label": "different",
+            "explanation": "Section 229 is the baseline offence (up to seven years); Section 231 is an aggravated version where the false evidence targets a specific serious conviction — the false witness receives the same punishment as the person they falsely accused would have received."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What is the difference between giving false evidence (Section 227) and fabricating false evidence (Section 228)?",
+            "relevant_section": "Section 227 and 228",
+            "relevant_text": "False evidence (S.227): making a false statement while bound by oath or law to state the truth — verbal or written, made directly under a duty to tell the truth. Fabricating false evidence (S.228): actively creating false physical circumstances or false documents intending them to appear in evidence in a judicial proceeding — no oath is required; the act is the manufacturing of deceptive material evidence.",
+            "distractor_section": "Section 229",
+            "distractor_text": "Intentionally giving or fabricating false evidence in a judicial proceeding — imprisonment up to seven years and fine up to ten thousand rupees."
+        },
+        {
+            "query": "What punishment does a false witness face if an innocent person is executed due to their false evidence?",
+            "relevant_section": "Section 230",
+            "relevant_text": "If the false witness gives or fabricates false evidence to cause conviction of a capital offence and an innocent person is convicted and executed in consequence, the false witness shall be punished with death or with imprisonment for life or rigorous imprisonment up to ten years and fine up to fifty thousand rupees.",
+            "distractor_section": "Section 229",
+            "distractor_text": "Intentionally giving false evidence in a judicial proceeding — imprisonment up to seven years and fine up to ten thousand rupees."
+        },
+        {
+            "query": "Does harbouring an offender by a spouse attract criminal liability under BNS?",
+            "relevant_section": "Section 249",
+            "relevant_text": "No. Section 249 contains an express Exception: this section shall not extend to any case in which the harbour or concealment is by the spouse of the offender.",
+            "distractor_section": "Section 238",
+            "distractor_text": "Causing disappearance of evidence of an offence to screen the offender — up to seven years (capital), three years (life/ten years), one-fourth for others."
+        },
+        {
+            "query": "Can a false complainant who initiates a baseless murder charge against someone be punished under BNS?",
+            "relevant_section": "Section 248",
+            "relevant_text": "Yes. Whoever with intent to cause injury institutes any criminal proceeding against a person or falsely charges any person with having committed an offence knowing there is no just or lawful ground: (a) up to five years or fine up to two lakh rupees; (b) if the false charge is of an offence punishable with death, life or ten or more years (murder qualifies): up to ten years and fine.",
+            "distractor_section": "Section 246",
+            "distractor_text": "Making a false claim in Court fraudulently or with intent to injure — imprisonment up to two years and fine."
+        },
+        {
+            "query": "What is the punishment for sheltering a gang of dacoits before they commit a crime?",
+            "relevant_section": "Section 254",
+            "relevant_text": "Whoever, knowing that any persons are about to commit robbery or dacoity, harbours them with the intention of facilitating the commission of such robbery or dacoity or of screening them from punishment, shall be punished with rigorous imprisonment up to seven years and fine. Exception: does not extend to harbouring by the spouse.",
+            "distractor_section": "Section 249",
+            "distractor_text": "Harbouring a known offender to screen him from legal punishment — up to five years (capital offence), three years (life/ten years) and fine."
+        }
+    ]
+}

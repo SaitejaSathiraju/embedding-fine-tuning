@@ -1,0 +1,606 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter XII: Of Offences by or Relating to Public Servants (Sections 198-205)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 198",
+            "anchor": "A police officer knowingly violates procedural directions of law while conducting an investigation, causing injury to a suspect. What offence has the officer committed?",
+            "positive": "Whoever, being a public servant, knowingly disobeys any direction of the law as to the way in which he is to conduct himself as such public servant, intending to cause or knowing it to be likely that he will by such disobedience cause injury to any person, shall be punished with simple imprisonment up to one year or fine or both.",
+            "negative": "Whoever, being a public servant, knowingly disobeys any direction of the law which prohibits him from requiring attendance for investigation, or fails to record information under BNSS Section 173 relating to cognizable offences, shall be punished with rigorous imprisonment not less than six months but up to two years and fine."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "A public servant fails to register an FIR for a cognizable sexual offence. What is the punishment?",
+            "positive": "Whoever, being a public servant, fails to record information given to him under sub-section (1) of Section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023 in relation to a cognizable offence punishable under specific sections (including Section 64, 66, 67, 74, 76, 77, 79, 124, 143 or 144), shall be punished with rigorous imprisonment not less than six months but up to two years and fine.",
+            "negative": "Whoever, being a public servant, knowingly disobeys any direction of the law as to the way in which he is to conduct himself, intending to cause injury to any person, shall be punished with simple imprisonment up to one year or fine or both."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "A hospital administrator refuses emergency treatment to a rape victim. What offence is committed?",
+            "positive": "Whoever, being in charge of a hospital (public or private, Central, State, local body or other), contravenes the provisions of Section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (which mandates medical treatment for victims), shall be punished with imprisonment up to one year or fine or both.",
+            "negative": "Whoever, being a public servant, fails to record information relating to a cognizable sexual offence shall be punished with rigorous imprisonment not less than six months but up to two years and fine."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "A court translator deliberately mistranslates a document to harm a litigant. What offence is committed?",
+            "positive": "Whoever, being a public servant charged with the preparation or translation of any document or electronic record, frames, prepares or translates it in a manner which he knows or believes to be incorrect, intending to cause or knowing he may thereby cause injury to any person, shall be punished with imprisonment up to three years or fine or both.",
+            "negative": "Whoever, being a public servant, knowingly disobeys any direction of the law as to the way he is to conduct himself, intending to cause injury to any person, shall be punished with simple imprisonment up to one year or fine or both."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "A government officer secretly runs a private business that he is legally prohibited from engaging in. What offence has he committed?",
+            "positive": "Whoever, being a public servant legally bound as such not to engage in trade, engages in trade, shall be punished with simple imprisonment up to one year or fine or both or with community service.",
+            "negative": "Whoever, being a public servant legally bound not to purchase or bid for certain property, purchases or bids for that property in his own name or in the name of another, shall be punished with simple imprisonment up to two years or fine or both, and the property shall be confiscated."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "A public servant bids for land at a court-ordered auction he is legally prohibited from purchasing. What is the consequence?",
+            "positive": "Whoever, being a public servant legally bound not to purchase or bid for certain property, purchases or bids for that property, either in his own name or in the name of another or jointly or in shares with others, shall be punished with simple imprisonment up to two years or fine or both, and the property if purchased shall be confiscated.",
+            "negative": "Whoever, being a public servant legally bound not to engage in trade, engages in trade, shall be punished with simple imprisonment up to one year or fine or both or community service."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "A private individual pretends to be a police officer and acts under colour of that office to intimidate someone. What offence has he committed?",
+            "positive": "Whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment not less than six months but up to three years and fine.",
+            "negative": "Whoever, not belonging to a certain class of public servants, wears any garb or carries any token used by that class of public servants with the intention it may be believed he belongs to that class, shall be punished with imprisonment up to three months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "A person wears a forest officer's uniform to mislead locals into thinking he has authority, without actually doing anything under colour of office. Which offence applies?",
+            "positive": "Whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with the intention that it may be believed or with the knowledge that it is likely to be believed that he belongs to that class, shall be punished with imprisonment up to three months or fine up to five thousand rupees or both.",
+            "negative": "Whoever pretends to hold any particular office as a public servant and in such assumed character does or attempts to do any act under colour of such office shall be punished with imprisonment not less than six months but up to three years and fine."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "What is the minimum punishment for personating a public servant under BNS?",
+            "positive": "Whoever personates a public servant and does or attempts any act under colour of such office shall be punished with imprisonment not less than six months (mandatory minimum) but which may extend to three years and fine.",
+            "negative": "Wearing garb or carrying token used by public servants carries only a maximum of three months imprisonment or fine up to five thousand rupees or both — there is no mandatory minimum."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "How does Section 199 differ from Section 198 in terms of the public servant's disobedience?",
+            "positive": "Section 198 covers general disobedience of law by a public servant intending to cause injury — punishable with simple imprisonment up to one year. Section 199 covers specific procedural disobedience during investigation (e.g., requiring illegal attendance, failing to register FIR for specified offences) — punishable with rigorous imprisonment not less than six months up to two years.",
+            "negative": "Section 200 punishes a hospital in-charge who denies treatment to a victim — imprisonment up to one year or fine or both."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "Does Section 200 apply only to government hospitals?",
+            "positive": "No. Section 200 applies to whoever is in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person. Both public and private hospital administrators are covered.",
+            "negative": "Section 199 applies to public servants who fail to record information relating to specified cognizable offences or who disobey investigative procedural directions."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "What alternative to imprisonment can be given under Section 202 for a public servant engaging in prohibited trade?",
+            "positive": "Under Section 202 a public servant engaging in trade in violation of law may be punished with simple imprisonment up to one year or fine or both, or with community service — making community service an explicit alternative sentence.",
+            "negative": "Under Section 203 a public servant who bids for prohibited property shall be punished with simple imprisonment up to two years or fine or both, and the property if purchased shall be confiscated — no community service alternative."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "What element distinguishes Section 201 (incorrect document by public servant) from a simple clerical error?",
+            "positive": "Section 201 requires the public servant to know or believe the document or translation to be incorrect — mere negligence or honest mistake is insufficient. The offender must act knowingly, either intending to cause injury or knowing injury may result.",
+            "negative": "Under Section 198 a public servant must knowingly disobey the direction of law with intent to cause injury. Both sections require knowledge, but Section 201 relates specifically to document preparation."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "Does Section 205 require the person to actually deceive anyone, or only to intend to be believed to be a public servant?",
+            "positive": "Section 205 requires only that the person wears the garb or carries the token with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants. Actual deception of any particular person is not required.",
+            "negative": "Section 204 (personation of a public servant) additionally requires the person to do or attempt to do some act under colour of the assumed office — mere wearing of garb without any such act would fall under Section 205, not Section 204."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "What happens to property purchased by a public servant in violation of Section 203?",
+            "positive": "Under Section 203, if the property is purchased by the public servant in contravention of the legal prohibition, the property shall be confiscated in addition to the punishment of simple imprisonment up to two years or fine or both.",
+            "negative": "Under Section 202, a public servant who engages in prohibited trade is punished with simple imprisonment up to one year or fine or community service — there is no confiscation consequence."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "My neighbour is a government tax inspector who deliberately ignored the rules he is supposed to follow while assessing my property, and now I am facing a huge wrongful penalty because of it. Can I file a complaint against him under the BNS?",
+            "positive": "Under Section 198, whoever, being a public servant, knowingly disobeys any direction of the law as to the way in which he is to conduct himself as such public servant, intending to cause, or knowing it to be likely that he will by such disobedience cause injury to any person, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Under Section 201, a public servant charged with the preparation or translation of a document or electronic record who frames, prepares or translates it in a manner he knows or believes to be incorrect, intending to cause or knowing it likely to cause injury, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "BNS 198 ingredients simple imprisonment one year direction of law public servant",
+            "positive": "Section 198 punishes a public servant who knowingly disobeys any direction of the law as to the manner of conducting himself as such public servant, where he intends to cause, or knows it likely that such disobedience will cause, injury to any person; punishment is simple imprisonment up to one year, or fine, or both.",
+            "negative": "Section 202 punishes a public servant who, being legally bound not to engage in trade, nevertheless engages in trade; punishment is simple imprisonment up to one year, or fine, or both, or community service."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "What are the essential ingredients that the prosecution must prove to establish an offence under Section 198 of the BNS?",
+            "positive": "To establish an offence under Section 198, the prosecution must show: (1) the accused is a public servant; (2) he knowingly disobeyed a direction of law regulating how he should conduct himself as such public servant; and (3) he intended to cause injury to a person, or knew it likely that such disobedience would cause injury to any person.",
+            "negative": "Section 200 requires that the person be in charge of a hospital, public or private, run by the Central Government, State Government, local bodies or any other person, and that he contravene section 397 of the BNSS, which mandates treatment of victims; punishment is imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "If a public servant disobeys a legal direction but causes no injury and did not know any injury was likely, is he still liable under Section 198?",
+            "positive": "No. Section 198 requires that the public servant, by knowingly disobeying the direction of law, intends to cause injury to any person or knows it to be likely that such disobedience will cause injury. Mere disobedience without this intention or knowledge of likely injury does not attract Section 198.",
+            "negative": "Under Section 199, a public servant who knowingly disobeys a direction of law prohibiting him from requiring a person's attendance for investigation, or who, to the prejudice of any person, disobeys any other direction regulating the manner of conducting such investigation, or who fails to record information under section 173(1) of the BNSS for specified cognizable offences, is punished with rigorous imprisonment of not less than six months but up to two years, and fine."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "Does Section 198 of the BNS apply only to police officers, or to public servants generally, and does it correspond to any provision referenced in the Bharatiya Nagarik Suraksha Sanhita, 2023?",
+            "positive": "Section 198 applies generally to 'a public servant' without restriction to any particular department or category, covering any public servant who knowingly disobeys a direction of law regulating his conduct as such, with intent to cause or knowledge of likelihood of causing injury to any person.",
+            "negative": "Section 199, by contrast, is specifically tied to the investigative process and cross-references section 173(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, dealing with recording of information relating to cognizable offences punishable under sections such as 64, 65, 66, 67, 68, 70, 71, 74, 76, 77, 79, 124, 143 or 144."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "A revenue officer is directed by law to attach property in execution of a court decree in favour of Z, but the officer knowingly disobeys that direction knowing it is likely to cause Z loss. Which BNS provision and illustration covers this scenario?",
+            "positive": "This is the illustration given under Section 198: 'A, being an officer directed by law to take property in execution, in order to satisfy a decree pronounced in Z's favour by a Court, knowingly disobeys that direction of law, with the knowledge that he is likely thereby to cause injury to Z. A has committed the offence defined in this section.'",
+            "negative": "Section 203 deals with a different scenario: a public servant legally bound not to purchase or bid for certain property who nevertheless purchases or bids for it, either in his own name, in another's name, or jointly or in shares with others — punishable with simple imprisonment up to two years, or fine, or both, with confiscation of the property if purchased."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "How does the offence of a public servant knowingly disobeying a legal direction under Section 198 compare with a private person merely pretending to be that public servant under Section 204?",
+            "positive": "Section 198 applies to a genuine public servant who knowingly disobeys a direction of law governing his own conduct, with intent or knowledge that injury to a person is likely — punishable with simple imprisonment up to one year, or fine, or both.",
+            "negative": "Section 204 applies to a person, whether or not actually a public servant, who pretends to hold a particular public office (or falsely personates another office-holder) and, in that assumed character, does or attempts to do an act under colour of that office — punishable with imprisonment of either description for not less than six months but up to three years, with fine."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "What is the maximum punishment prescribed under Section 198 of the Bharatiya Nyaya Sanhita, 2023?",
+            "positive": "The maximum punishment under Section 198 is simple imprisonment for a term which may extend to one year, or fine, or both.",
+            "negative": "The maximum punishment under Section 205 is imprisonment of either description for a term which may extend to three months, or fine which may extend to five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 198",
+            "anchor": "Section 198 BNS vs old IPC equivalent for public servant disobedience causing injury",
+            "positive": "Section 198 of the BNS, 2023 deals with a public servant disobeying any direction of law as to the way he is to conduct himself, intending or knowing it likely to cause injury to any person, and prescribes simple imprisonment up to one year, fine, or both.",
+            "negative": "Section 201 of the BNS, 2023 deals with a public servant charged with preparing or translating documents or electronic records who frames, prepares or translates them in a manner he knows or believes to be incorrect, intending or knowing it likely to cause injury — punishable with imprisonment up to three years, fine, or both."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "I gave a complaint at the police station about a serious assault under Section 64, but the duty officer refused to record it in the FIR register. What can I do?",
+            "positive": "Under Section 199(c), a public servant who fails to record any information given to him under sub-section (1) of section 173 of the Bharatiya Nagarik Suraksha Sanhita, 2023, in relation to a cognizable offence punishable under section 64 (among other listed sections), shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.",
+            "negative": "Section 198 instead deals with a public servant who knowingly disobeys any direction of law as to how he is to conduct himself, intending or knowing it likely that such disobedience will cause injury to any person, and is punishable with simple imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "BNS 199 clauses (a) (b) (c) public servant investigation direction disobey rigorous imprisonment",
+            "positive": "Section 199 punishes a public servant who: (a) knowingly disobeys any direction of law prohibiting him from requiring the attendance at any place of any person for the purpose of investigation into an offence or other matter; or (b) knowingly disobeys, to the prejudice of any person, any other direction of law regulating the manner of conducting such investigation; or (c) fails to record information given under section 173(1) of the BNSS relating to cognizable offences punishable under sections 64, 65, 66, 67, 68, 70, 71, 74, 76, 77, 79, 124, 143 or 144 — punishable with rigorous imprisonment not less than six months but up to two years, and fine.",
+            "negative": "Section 200 punishes a person in charge of a hospital, public or private, who contravenes section 397 of the BNSS, which relates to treatment of victims — punishable with imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "What are the three distinct limbs or modes of committing the offence under Section 199, and what is the common punishment for all of them?",
+            "positive": "Section 199 sets out three modes: (a) disobeying a direction prohibiting the requirement of a person's attendance for investigation; (b) disobeying, to the prejudice of any person, any other direction regulating the manner of conducting an investigation; and (c) failing to record information under section 173(1) of the BNSS for specified cognizable offences. All three modes attract the same punishment: rigorous imprisonment not less than six months but up to two years, and fine.",
+            "negative": "Section 198 is a single, general offence: a public servant knowingly disobeying any direction of law as to his conduct, intending or knowing it likely to cause injury to any person, punishable with simple imprisonment up to one year, or fine, or both — a comparatively lighter and non-mandatory sentence."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "Under clause (b) of Section 199, is it enough that the public servant disobeyed an investigation-related direction, or must there also be prejudice to a person?",
+            "positive": "Under Section 199(b), the public servant must knowingly disobey, 'to the prejudice of any person', any other direction of the law regulating the manner in which he shall conduct such investigation. Prejudice to a person is therefore an express requirement of clause (b), unlike clause (c) which requires only failure to record information for specified offences.",
+            "negative": "Under Section 198, the requirement is that the public servant intends to cause, or knows it likely that he will by such disobedience cause, injury to any person — a mental element framed in terms of injury rather than prejudice to the investigation."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "Which specific offence sections under the BNS, if not recorded as an FIR by a police officer under section 173(1) BNSS, attract the enhanced punishment under Section 199(c)?",
+            "positive": "Section 199(c) applies where the public servant fails to record information given to him under section 173(1) of the BNSS in relation to a cognizable offence punishable under section 64, section 65, section 66, section 67, section 68, section 70, section 71, section 74, section 76, section 77, section 79, section 124, section 143 or section 144 of the BNS.",
+            "negative": "Section 200 instead concerns contravention of section 397 of the BNSS by a person in charge of a hospital, public or private, regarding treatment of victims, and is punishable with imprisonment up to one year, or fine, or both — a wholly separate cross-reference to the BNSS."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "How does the mandatory minimum sentence under Section 199 compare with the sentencing structure of Section 202 (unlawful trade by a public servant)?",
+            "positive": "Section 199 prescribes rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and fine is also mandatory ('shall also be liable to fine') — i.e., a mandatory minimum custodial sentence plus mandatory fine.",
+            "negative": "Section 202 prescribes simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service — there is no mandatory minimum sentence, and community service is offered as an alternative."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "Is fine mandatory or discretionary for an offence under Section 199 of the BNS?",
+            "positive": "Fine is mandatory in addition to imprisonment under Section 199: the provision states the offender 'shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.'",
+            "negative": "Under Section 204 (personating a public servant), the punishment is imprisonment of either description for a term which shall not be less than six months but which may extend to three years 'and with fine' — fine is also mandatory there, but the imprisonment regime (either description, up to three years) differs from Section 199's rigorous imprisonment up to two years."
+        },
+        {
+            "target_section_id": "Section 199",
+            "anchor": "Section 199 BNS prejudice investigation FIR registration mandatory minimum six months",
+            "positive": "Section 199 of the BNS, 2023 covers a public servant who disobeys directions concerning compelled attendance for investigation, who to the prejudice of any person disobeys directions regulating the conduct of an investigation, or who fails to record information for specified cognizable offences under section 173(1) of the BNSS — punishable with rigorous imprisonment of six months to two years and fine.",
+            "negative": "Section 205 of the BNS, 2023 covers a person not belonging to a class of public servants who wears any garb or carries any token resembling that used by such a class, with intent or knowledge that it is likely to be believed he belongs to that class — punishable with imprisonment up to three months, or fine up to five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "A private nursing home turned away an accident victim brought in for emergency treatment by the police. Is the hospital administration liable under the BNS for refusing treatment?",
+            "positive": "Yes. Under Section 200, whoever is in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person, and contravenes the provisions of section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Section 199, on the other hand, applies to a public servant who fails to record information given under section 173(1) of the BNSS relating to specified cognizable offences, or who otherwise disobeys directions governing investigation, and is punishable with rigorous imprisonment of six months to two years and fine."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "Section 200 BNS hospital in-charge contravention BNSS 397 punishment imprisonment one year",
+            "positive": "Section 200, titled 'Punishment for non-treatment of victim', punishes whoever is in charge of a hospital, public or private, run by the Central Government, State Government, local bodies or any other person, for contravening section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, with imprisonment up to one year, or fine, or both.",
+            "negative": "Section 198, by contrast, punishes a public servant who knowingly disobeys any direction of law as to his conduct, intending or knowing it likely to cause injury to any person, with simple imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "What are the essential elements required to convict a person under Section 200 for non-treatment of a victim?",
+            "positive": "The essential elements of Section 200 are: (1) the accused is in charge of a hospital, whether public or private and whether run by the Central Government, State Government, local bodies or any other person; and (2) the accused contravenes the provisions of section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, which mandates treatment of victims.",
+            "negative": "The essential elements of Section 199(c) are: (1) the accused is a public servant; and (2) he fails to record information given to him under section 173(1) of the BNSS relating to a cognizable offence punishable under one of the specified sections (64, 65, 66, 67, 68, 70, 71, 74, 76, 77, 79, 124, 143 or 144)."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "If a hospital is run by a private trust rather than the government, can the person in charge still be prosecuted under Section 200 of the BNS for refusing to treat a victim?",
+            "positive": "Yes. Section 200 expressly covers 'whoever, being in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person' — so private trust-run hospitals fall squarely within its scope if section 397 of the BNSS is contravened.",
+            "negative": "Section 202 by contrast applies only to a public servant who is 'legally bound as such public servant not to engage in trade' and engages in trade — it has no application to private hospital management as such."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "Does the offence under Section 200 require the person to be a 'public servant', unlike most other offences in Chapter XII of the BNS?",
+            "positive": "Yes, Section 200 is unusual within Chapter XII in that it applies to 'whoever, being in charge of a hospital, public or private' — it does not require the accused to be a public servant, unlike Sections 198, 199, 201, 202, and 203 which all begin with 'whoever, being a public servant'.",
+            "negative": "Section 201 requires the accused to be 'a public servant, and being, as such public servant, charged with the preparation or translation of any document or electronic record' who frames, prepares or translates it knowing or believing it to be incorrect, with intent or knowledge of likely injury — punishable with imprisonment up to three years, fine, or both."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "Compare the punishment under Section 200 (non-treatment of victim) with that under Section 198 (public servant disobeying law with intent to injure) in terms of severity.",
+            "positive": "Section 200 prescribes imprisonment for a term which may extend to one year, or fine, or both, for whoever in charge of a hospital contravenes section 397 of the BNSS regarding treatment of victims.",
+            "negative": "Section 198 prescribes simple imprisonment for a term which may extend to one year, or fine, or both, for a public servant who knowingly disobeys any direction of law as to his conduct with intent or knowledge that injury to a person is likely to result — the same maximum duration but specified as 'simple' imprisonment, whereas Section 200 does not specify the description of imprisonment."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "Section 397 BNSS victim treatment hospital duty cross reference BNS 200",
+            "positive": "Section 200 of the BNS, 2023 creates a penal consequence for contravention of section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, which imposes a duty on hospitals to treat victims; whoever, being in charge of such a hospital (public or private), contravenes section 397 is punished with imprisonment up to one year, or fine, or both.",
+            "negative": "Section 199 of the BNS, 2023 cross-references section 173(1) of the BNSS, which deals with recording of information by police regarding cognizable offences, and prescribes rigorous imprisonment of six months to two years and fine for non-compliance in relation to specified offences."
+        },
+        {
+            "target_section_id": "Section 200",
+            "anchor": "treating a victim hospital refused emergency care after accident which BNS section punishment fine imprisonment",
+            "positive": "Whoever, being in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person, contravenes the provisions of section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to one year, or with fine, or with both. (Section 200)",
+            "negative": "Whoever, being a public servant, knowingly disobeys any direction of the law as to the way in which he is to conduct himself as such public servant, intending to cause, or knowing it to be likely that he will by such disobedience cause injury to any person, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both. (Section 198)"
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "A government clerk preparing a land record certificate deliberately mis-states the area of a plot, knowing it is wrong, so that the rightful owner loses part of his land. What offence has the clerk committed under the BNS?",
+            "positive": "Under Section 201, whoever, being a public servant, and being, as such public servant, charged with the preparation or translation of any document or electronic record, frames, prepares or translates that document or electronic record in a manner which he knows or believes to be incorrect, intending thereby to cause or knowing it to be likely that he may thereby cause injury to any person, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+            "negative": "Under Section 198, whoever, being a public servant, knowingly disobeys any direction of the law as to the way he is to conduct himself, intending or knowing it likely to cause injury to any person, shall be punished with simple imprisonment up to one year, or fine, or both — a lesser maximum penalty than that for incorrect document framing."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "BNS Section 201 framing incorrect document electronic record public servant three years imprisonment",
+            "positive": "Section 201, titled 'Public servant framing an incorrect document with intent to cause injury', applies to a public servant charged with preparing or translating a document or electronic record who does so in a manner he knows or believes to be incorrect, intending to cause or knowing it likely to cause injury to any person, and prescribes imprisonment of either description up to three years, or fine, or both.",
+            "negative": "Section 204, titled 'Personating a public servant', applies to whoever pretends to hold a particular public office, or falsely personates another office-holder, and does or attempts an act under colour of such office, and prescribes imprisonment of either description for not less than six months but up to three years, with fine."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "What is the maximum sentence a public servant can receive under Section 201 for knowingly preparing a false electronic record that injures someone?",
+            "positive": "Under Section 201, the maximum sentence is imprisonment of either description for a term which may extend to three years, or fine, or both, where a public servant charged with preparing or translating a document or electronic record frames, prepares or translates it in a manner he knows or believes to be incorrect, intending or knowing it likely to cause injury to any person.",
+            "negative": "Under Section 203, the maximum sentence is simple imprisonment for a term which may extend to two years, or fine, or both, together with confiscation of the property, where a public servant legally bound not to purchase or bid for certain property does so, in his own name, another's name, or jointly or in shares with others."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "Does Section 201 apply to a public servant who prepares a document that turns out to be incorrect due to a typing error he was unaware of?",
+            "positive": "No. Section 201 requires the public servant to frame, prepare or translate the document or electronic record 'in a manner which he knows or believes to be incorrect', and to do so 'intending thereby to cause or knowing it to be likely that he may thereby cause injury to any person'. A document that is incorrect due to an unnoticed typing error, without knowledge or belief of incorrectness and without intent or knowledge of likely injury, would not satisfy these requirements.",
+            "negative": "Section 205 requires that a person not belonging to a certain class of public servants wears any garb or carries any token resembling that used by such class, 'with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class' — again a knowledge/intention-based offence, but concerning impersonation through dress rather than document preparation."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "Is Section 201 limited to physical documents, or does it also cover electronic records prepared by public servants?",
+            "positive": "Section 201 expressly covers both: it applies to a public servant charged with 'the preparation or translation of any document or electronic record' who 'frames, prepares or translates that document or electronic record' in a manner he knows or believes to be incorrect, with the requisite intent or knowledge regarding injury.",
+            "negative": "Section 199(c) refers to a public servant's failure to record information given to him under section 173(1) of the Bharatiya Nagarik Suraksha Sanhita, 2023, in relation to cognizable offences punishable under specified sections — this concerns omission to record information rather than the deliberate framing of an incorrect document or electronic record."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "How does Section 201 (incorrect document by a public servant) differ from Section 204 (personating a public servant) in terms of who can commit the offence?",
+            "positive": "Section 201 can only be committed by a person who actually is 'a public servant' and who, in that capacity, is charged with the preparation or translation of a document or electronic record which he then frames, prepares or translates incorrectly with intent or knowledge of likely injury.",
+            "negative": "Section 204 can be committed by anyone, whether or not a genuine public servant, who 'pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office', and in that assumed character does or attempts to do an act under colour of such office."
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "incorrect translation document public servant intent injury punishment imprisonment three years BNS",
+            "positive": "Whoever, being a public servant, and being, as such public servant, charged with the preparation or translation of any document or electronic record, frames, prepares or translates that document or electronic record in a manner which he knows or believes to be incorrect, intending thereby to cause or knowing it to be likely that he may thereby cause injury to any person, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. (Section 201)",
+            "negative": "Whoever, being a public servant, and being legally bound as such public servant not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service. (Section 202)"
+        },
+        {
+            "target_section_id": "Section 201",
+            "anchor": "Section 201 mens rea standard 'knows or believes to be incorrect' versus negligence in document preparation by government officials",
+            "positive": "Section 201 sets a mens rea standard of 'knows or believes to be incorrect' combined with intent to cause injury or knowledge that injury is likely — this is a deliberate or reckless standard, not mere negligence, and applies specifically to the preparation or translation of documents or electronic records by a public servant so charged.",
+            "negative": "Section 198 sets a comparable mens rea standard of 'knowingly disobeys' a direction of law with intent to cause injury or knowledge that injury is likely — also a deliberate standard, but applied to the public servant's general conduct rather than to document preparation specifically, and carries a lower maximum punishment of one year's simple imprisonment."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "I heard that a sitting government officer is secretly running a side business through a relative's name, even though departmental rules forbid him from engaging in any trade. Is this a criminal offence under the new criminal code?",
+            "positive": "Under Section 202, whoever, being a public servant, and being legally bound as such public servant not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service.",
+            "negative": "Under Section 203, whoever, being a public servant, and being legally bound as such public servant not to purchase or bid for certain property, purchases or bids for that property, either in his own name or in the name of another, or jointly, or in shares with others, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both, and the property, if purchased, shall be confiscated."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "BNS 202 public servant engaging in trade legally bound community service punishment",
+            "positive": "Section 202, titled 'Public servant unlawfully engaging in trade', provides that whoever, being a public servant legally bound as such not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service.",
+            "negative": "Section 200, titled 'Punishment for non-treatment of victim', provides that whoever, being in charge of a hospital, public or private, contravenes section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "What two elements must be established to prove an offence under Section 202 of the BNS against a government employee?",
+            "positive": "To establish an offence under Section 202, it must be shown that: (1) the accused is a public servant who is legally bound, as such public servant, not to engage in trade; and (2) the accused nonetheless engages in trade. No requirement of intent to cause injury appears in this section.",
+            "negative": "To establish an offence under Section 198, it must be shown that: (1) the accused is a public servant; (2) he knowingly disobeyed a direction of law as to his conduct as such public servant; and (3) he intended to cause, or knew it likely that he would cause, injury to any person by such disobedience."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "If a public servant is not actually prohibited by any rule from engaging in trade, can he still be convicted under Section 202 merely for running a business?",
+            "positive": "No. Section 202 applies only to a public servant who is 'legally bound as such public servant not to engage in trade'. If no such legal prohibition exists for that public servant, engaging in trade does not constitute an offence under Section 202.",
+            "negative": "Similarly, Section 203 applies only to a public servant who is 'legally bound as such public servant, not to purchase or bid for certain property'; absent such a legal prohibition specific to that property, purchasing or bidding for it does not constitute an offence under Section 203."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "Does Section 202 of the BNS require proof of intent to cause injury, unlike Sections 198 and 201?",
+            "positive": "No. Section 202 simply requires that the public servant, being legally bound not to engage in trade, engages in trade. There is no requirement of intent or knowledge regarding injury to any person, unlike Sections 198 and 201.",
+            "negative": "Section 198 requires that the public servant, by knowingly disobeying a direction of law as to his conduct, intends to cause, or knows it likely that he will cause, injury to any person — an explicit mens rea element regarding injury that is absent from Section 202."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "Section 202 vs Section 201 BNS — trade restriction offence compared to incorrect document offence by public servant",
+            "positive": "Section 202 addresses a public servant who, being legally bound not to engage in trade, engages in trade — punishable with simple imprisonment up to one year, or fine, or both, or community service. It targets a status-based restriction violated by the public servant's outside economic activity.",
+            "negative": "Section 201 addresses a public servant charged with preparing or translating a document or electronic record who does so in a manner he knows or believes to be incorrect, intending or knowing it likely to cause injury — punishable with imprisonment up to three years, or fine, or both. It targets active falsification in the discharge of official duty, a more serious offence with a higher maximum sentence."
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "unauthorized business by government officer legally prohibited trade punishment BNS community service alternative",
+            "positive": "Whoever, being a public servant, and being legally bound as such public servant not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service. (Section 202)",
+            "negative": "Whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine. (Section 204)"
+        },
+        {
+            "target_section_id": "Section 202",
+            "anchor": "Can a public servant convicted under Section 202 for unlawfully engaging in trade be sentenced to community service instead of imprisonment or fine?",
+            "positive": "Yes. Section 202 expressly lists community service as an alternative punishment: 'shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service.'",
+            "negative": "Section 203 does not list community service as an alternative; it provides only for 'simple imprisonment for a term which may extend to two years, or with fine, or with both; and the property, if purchased, shall be confiscated.'"
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "A senior official, knowing he is barred by service rules from bidding in a government e-auction of seized assets, gets his brother-in-law to bid for and purchase the property on his behalf. Is this an offence under the BNS, and what happens to the property?",
+            "positive": "Under Section 203, whoever, being a public servant, and being legally bound as such public servant, not to purchase or bid for certain property, purchases or bids for that property, either in his own name or in the name of another, or jointly, or in shares with others, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both; and the property, if purchased, shall be confiscated.",
+            "negative": "Under Section 202, whoever, being a public servant, and being legally bound as such public servant not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service — without any provision for confiscation of property."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "BNS 203 public servant purchase bid property legally bound confiscation two years",
+            "positive": "Section 203, titled 'Public servant unlawfully buying or bidding for property', provides that whoever, being a public servant legally bound not to purchase or bid for certain property, purchases or bids for that property in his own name, in another's name, or jointly or in shares with others, shall be punished with simple imprisonment up to two years, or fine, or both, and the property, if purchased, shall be confiscated.",
+            "negative": "Section 201, titled 'Public servant framing an incorrect document with intent to cause injury', provides that a public servant charged with preparing or translating a document or electronic record who does so knowing or believing it to be incorrect, with intent or knowledge of likely injury, shall be punished with imprisonment of either description up to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "What are the different ways in which a public servant can 'purchase or bid for' prohibited property so as to attract liability under Section 203?",
+            "positive": "Section 203 covers purchase or bidding for the prohibited property 'either in his own name or in the name of another, or jointly, or in shares with others' — covering direct purchase, purchase through a benami/nominee, and joint or shared purchase arrangements.",
+            "negative": "Section 199 instead covers a public servant who (a) knowingly disobeys a direction of law prohibiting him from requiring attendance for investigation, (b) to the prejudice of any person disobeys directions regulating an investigation, or (c) fails to record information under section 173(1) of the BNSS for specified cognizable offences."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "If a public servant bids for restricted property jointly with a third party rather than purchasing it outright in his own name, does Section 203 still apply?",
+            "positive": "Yes. Section 203 expressly extends to purchase or bidding for the property 'either in his own name or in the name of another, or jointly, or in shares with others' — so a joint bid with a third party falls within the section.",
+            "negative": "Section 205 instead concerns a person not belonging to a certain class of public servants who 'wears any garb or carries any token resembling any garb or token used by that class of public servants', with intention or knowledge that it is likely to be believed he belongs to that class — an entirely different factual scenario involving impersonation through appearance, not property transactions."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "Under Section 203, is confiscation of the illegally purchased property mandatory, or is it left to the discretion of the court?",
+            "positive": "Section 203 states that the property, 'if purchased, shall be confiscated' — using the mandatory term 'shall', indicating confiscation is a required consequence where the property has in fact been purchased, in addition to the punishment of simple imprisonment up to two years, or fine, or both.",
+            "negative": "Section 202 contains no confiscation provision at all; its only consequences are simple imprisonment up to one year, or fine, or both, or community service, for a public servant legally bound not to engage in trade who nevertheless does so."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "Section 203 vs Section 198 BNS — economic prohibition offence by public servant compared to general disobedience of law causing injury",
+            "positive": "Section 203 is a specific economic-restriction offence: a public servant legally bound not to purchase or bid for certain property who does so anyway, attracting simple imprisonment up to two years, fine, or both, plus mandatory confiscation if the property is purchased.",
+            "negative": "Section 198 is a general conduct offence: a public servant who knowingly disobeys any direction of law as to his conduct, intending or knowing it likely to cause injury to any person, attracting simple imprisonment up to one year, or fine, or both — with no confiscation element since it is not necessarily property-related."
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "government official prohibited from bidding court auction property purchased benami name relative confiscation imprisonment two years",
+            "positive": "Whoever, being a public servant, and being legally bound as such public servant, not to purchase or bid for certain property, purchases or bids for that property, either in his own name or in the name of another, or jointly, or in shares with others, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both; and the property, if purchased, shall be confiscated. (Section 203)",
+            "negative": "Whoever, being a public servant, and being legally bound as such public servant not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service. (Section 202)"
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "A man with no police affiliation puts on a fake inspector ID and stops vehicles on the highway, demanding documents and 'fines' from drivers under the pretence of conducting checks. What offence has he committed under the BNS?",
+            "positive": "Under Section 204, whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine.",
+            "negative": "Under Section 205, whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "BNS 204 personating public servant falsely assumed character act under colour of office imprisonment fine",
+            "positive": "Section 204, titled 'Personating a public servant', provides that whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office, or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine.",
+            "negative": "Section 200, titled 'Punishment for non-treatment of victim', provides that whoever, being in charge of a hospital, public or private, contravenes section 397 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment up to one year, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "What are the two alternative ways in which the 'pretending or personating' element of Section 204 can be satisfied, and what additional conduct must follow?",
+            "positive": "Section 204 can be satisfied either by (1) pretending to hold any particular office as a public servant, knowing that one does not hold such office, or (2) falsely personating any other person holding such office. In either case, the offender must also, in such assumed character, do or attempt to do any act under colour of such office.",
+            "negative": "Section 205 instead requires that a person not belonging to a certain class of public servants wears any garb or carries any token resembling that used by such class, with intention or knowledge that it is likely to be believed he belongs to that class — there is no requirement of any further act being done or attempted under colour of office."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "If a person merely tells someone, falsely, that he is a customs officer, but never does or attempts any act in that capacity, is he guilty under Section 204?",
+            "positive": "No. Section 204 requires that the person, in the assumed character of holding a particular public office, 'does or attempts to do any act under colour of such office'. A bare false claim of holding an office, without any act or attempted act done under colour of that office, would not satisfy Section 204.",
+            "negative": "Such conduct, if it instead involved wearing a garb or carrying a token resembling that used by a class of public servants with intention or knowledge that it is likely to be believed he belongs to that class, could fall under Section 205, which does not require any further act under colour of office, but requires imprisonment up to three months, or fine up to five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "Is the imprisonment under Section 204 'simple' or 'of either description', and how does this compare to the imprisonment prescribed under Section 199?",
+            "positive": "Section 204 prescribes 'imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine' — meaning the court may impose either simple or rigorous imprisonment within that range.",
+            "negative": "Section 199 prescribes 'rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine' — here the imprisonment must specifically be rigorous, not merely 'of either description', and the maximum term is two years rather than three."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "How does personation of a public servant under Section 204 differ from a public servant who frames an incorrect document under Section 201, in terms of who the accused actually is?",
+            "positive": "Under Section 204, the accused is, by definition, someone who is NOT the public servant he claims to be (or is falsely personating another office-holder) — the offence lies in pretence and acting under colour of an office not genuinely held.",
+            "negative": "Under Section 201, the accused must genuinely be 'a public servant' who, in that real capacity, is charged with preparing or translating a document or electronic record, and who does so in a manner he knows or believes to be incorrect, intending or knowing it likely to cause injury — punishable with imprisonment up to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "fake police officer impersonation acting under colour of office mandatory minimum six months three years fine BNS provision",
+            "positive": "Whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine. (Section 204)",
+            "negative": "Whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both. (Section 205)"
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "A man at a wedding wears a forest department uniform he bought online just to look impressive to guests, but he never claims to be an officer or does anything official. Could this still amount to an offence under the BNS?",
+            "positive": "Potentially yes. Under Section 205, whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "Section 204 requires more: whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office, or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for not less than six months but up to three years and with fine."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "BNS 205 wearing garb carrying token resembling public servant fraudulent intent three months five thousand rupees",
+            "positive": "Section 205, titled 'Wearing garb or carrying token used by public servant with fraudulent intent', provides that whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with intention or knowledge that it is likely to be believed that he belongs to that class, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "Section 202, titled 'Public servant unlawfully engaging in trade', provides that whoever, being a public servant legally bound not to engage in trade, engages in trade, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both or with community service."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "What are the essential ingredients of the offence under Section 205 relating to wearing the garb of a public servant?",
+            "positive": "The essential ingredients of Section 205 are: (1) the accused does not belong to a certain class of public servants; (2) the accused wears any garb or carries any token resembling any garb or token used by that class of public servants; and (3) the accused does so with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants.",
+            "negative": "The essential ingredients of Section 204 are: (1) the accused pretends to hold a particular public office knowing he does not hold it, or falsely personates another office-holder; and (2) in such assumed character, the accused does or attempts to do any act under colour of such office."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "Does Section 205 require that someone actually be deceived, or that the garb worn be identical to the genuine uniform?",
+            "positive": "No. Section 205 only requires that the garb or token 'resembl[e]' any garb or token used by the relevant class of public servants, and that it be worn or carried with the intention that it 'may be believed', or with knowledge that it is 'likely to be believed', that the wearer belongs to that class — actual deception of a specific person, or exact identity with the genuine garb, is not required.",
+            "negative": "Section 204, by contrast, requires the offender to actually do or attempt to do an act 'under colour of such office' in the assumed character — a tangible step beyond mere appearance or belief is necessary for Section 204, whereas Section 205 is satisfied by the wearing or carrying alone."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "What is the maximum fine that can be imposed under Section 205 of the BNS, and how does it compare with the fine regime under Section 199?",
+            "positive": "Under Section 205, the maximum fine is five thousand rupees, and the section allows imprisonment of either description up to three months, or fine up to five thousand rupees, or both — fine is not mandatory and may be imposed alone or with imprisonment.",
+            "negative": "Under Section 199, fine is mandatory in addition to imprisonment ('shall also be liable to fine'), and the imprisonment itself must be rigorous imprisonment for a term which shall not be less than six months but which may extend to two years — a substantially more severe regime than Section 205's maximum of three months and five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "Section 205 vs Section 198 BNS — wearing garb of public servant class compared to a genuine public servant disobeying the law",
+            "positive": "Section 205 applies to a person who does NOT belong to a certain class of public servants but wears garb or carries a token resembling that used by such a class, with intention or knowledge that it is likely to be believed he belongs to that class — punishable with imprisonment up to three months, or fine up to five thousand rupees, or both.",
+            "negative": "Section 198 applies to a person who genuinely IS a public servant and who knowingly disobeys any direction of law as to his conduct, intending or knowing it likely to cause injury to any person — punishable with simple imprisonment up to one year, or fine, or both. The two sections thus address opposite categories of accused: the impostor versus the genuine office-holder."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "person wearing uniform resembling forest officer garb token intention believed belongs to that class punishment three months fine",
+            "positive": "Whoever, not belonging to a certain class of public servants, wears any garb or carries any token resembling any garb or token used by that class of public servants, with the intention that it may be believed, or with the knowledge that it is likely to be believed, that he belongs to that class of public servants, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both. (Section 205)",
+            "negative": "Whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to three years and with fine. (Section 204)"
+        },
+        {
+            "target_section_id": "Section 203",
+            "anchor": "Why might the BNS prescribe a higher maximum imprisonment term (two years) for a public servant unlawfully buying or bidding for property under Section 203 compared to the one-year maximum under Section 202 for unlawfully engaging in trade?",
+            "positive": "Section 203 prescribes simple imprisonment for a term which may extend to two years, or fine, or both, with mandatory confiscation of the property if purchased, for a public servant legally bound not to purchase or bid for certain property who does so in his own name, another's name, or jointly or in shares with others.",
+            "negative": "Section 202 prescribes a lower maximum of simple imprisonment up to one year, or fine, or both, or community service, for a public servant legally bound not to engage in trade who engages in trade — without any confiscation consequence, reflecting a comparatively less severe statutory treatment of unauthorized trading versus unauthorized property acquisition."
+        },
+        {
+            "target_section_id": "Section 204",
+            "anchor": "personating public servant fake officer acting under colour of assumed office BNS section number and punishment range",
+            "positive": "Section 204 of the Bharatiya Nyaya Sanhita, 2023 (Personating a public servant) punishes whoever pretends to hold any particular office as a public servant, knowing that he does not hold such office, or falsely personates any other person holding such office, and in such assumed character does or attempts to do any act under colour of such office, with imprisonment of either description for not less than six months but up to three years, and with fine.",
+            "negative": "Section 199 of the Bharatiya Nyaya Sanhita, 2023 (Public servant disobeying direction under law) punishes a genuine public servant for disobeying directions regarding investigation or failing to record information for specified cognizable offences, with rigorous imprisonment of not less than six months but up to two years, and fine."
+        },
+        {
+            "target_section_id": "Section 205",
+            "anchor": "What is the difference between 'wears any garb' and 'carries any token' under Section 205, and must both conditions be satisfied for the offence to apply?",
+            "positive": "Section 205 is satisfied by either conduct: a person 'wears any garb or carries any token resembling any garb or token used by that class of public servants' — the wearing of garb and the carrying of a token are alternative, not cumulative, modes of committing the offence, each requiring the intention or knowledge that it is likely to be believed that the person belongs to that class of public servants.",
+            "negative": "Section 204 by contrast requires both the pretence or false personation element AND a further act done or attempted under colour of the assumed office — these are cumulative requirements, unlike the alternative 'wears...or carries' formulation in Section 205."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 198 – Public servant disobeying law (general injury)",
+            "section_b": "Section 199 – Public servant disobeying specific investigative directions",
+            "text_a": "Knowingly disobeying any direction of law as a public servant with intent to injure — simple imprisonment up to one year or fine or both.",
+            "text_b": "Disobeying specific investigative prohibitions or failing to register FIR for specified cognizable offences — rigorous imprisonment not less than six months up to two years and fine.",
+            "label": "different",
+            "explanation": "Section 199 is a more severe specific provision targeting critical investigative failures (particularly for serious sexual and trafficking offences) with a mandatory minimum, while Section 198 is a general provision with only a maximum penalty."
+        },
+        {
+            "section_a": "Section 204 – Personating a public servant",
+            "section_b": "Section 205 – Wearing garb of a public servant",
+            "text_a": "Pretending to hold any public servant office and doing or attempting any act under colour of that office — not less than six months, up to three years and fine.",
+            "text_b": "Wearing garb/token of a class of public servants with intent it may be believed one belongs to that class — up to three months or fine up to five thousand rupees or both.",
+            "label": "different",
+            "explanation": "Personation (Section 204) requires acting under the assumed office — a higher culpability attracting mandatory minimum six months. Wearing garb (Section 205) requires only intent to be perceived as a public servant, without any further act — a lesser offence attracting only a maximum three-month sentence."
+        },
+        {
+            "section_a": "Section 202 – Public servant engaging in prohibited trade",
+            "section_b": "Section 203 – Public servant bidding for prohibited property",
+            "text_a": "Engaging in trade while legally bound not to — simple imprisonment up to one year or fine or community service.",
+            "text_b": "Purchasing or bidding for property while legally bound not to — simple imprisonment up to two years or fine or both, and confiscation of property if purchased.",
+            "label": "different",
+            "explanation": "Both punish specific categories of prohibited economic activities by public servants; Section 203 (bidding) carries a higher maximum sentence and the additional consequence of confiscation, reflecting the more concrete wrongful gain."
+        },
+        {
+            "section_a": "Section 200 – Non-treatment of victim",
+            "section_b": "Section 199 – Failure to record FIR",
+            "text_a": "Hospital in-charge denying medical treatment to a victim — imprisonment up to one year or fine or both.",
+            "text_b": "Public servant failing to record information relating to specified cognizable offences — rigorous imprisonment not less than six months but up to two years and fine.",
+            "label": "different",
+            "explanation": "Both involve official failures towards victims of serious offences, but Section 199 (FIR failure) carries a mandatory minimum sentence and mandatory fine — reflecting legislative concern about systematic police suppression of serious crime reports."
+        },
+        {
+            "section_a": "Section 201 – Framing incorrect document with intent to injure",
+            "section_b": "Section 198 – Public servant disobeying law with intent to injure",
+            "text_a": "Framing or translating document in a manner known to be incorrect, intending to cause injury — imprisonment up to three years or fine or both.",
+            "text_b": "Knowingly disobeying direction of law intending to cause injury to any person — simple imprisonment up to one year or fine or both.",
+            "label": "different",
+            "explanation": "Both require knowing intent and involve public servant misconduct but Section 201 involves active falsification of official documents (higher maximum, three years) while Section 198 involves mere failure to follow procedural directions (lower maximum, one year)."
+        },
+        {
+            "section_a": "Section 199 – Failure to record FIR",
+            "section_b": "Section 200 – Non-treatment of victim",
+            "text_a": "Failing to register FIR for specified cognizable offences — rigorous imprisonment not less than six months but up to two years and fine.",
+            "text_b": "Hospital in-charge denying treatment to a victim — imprisonment up to one year or fine or both.",
+            "label": "similar",
+            "explanation": "Both sections create new duties for official/institutional actors to assist victims and criminalise non-compliance. Section 199 imposes a mandatory minimum on police; Section 200 imposes an obligation on hospital administration."
+        },
+        {
+            "section_a": "Section 203 – Public servant buying prohibited property",
+            "section_b": "Section 201 – Public servant framing incorrect document",
+            "text_a": "Public servant purchasing prohibited property — up to two years, fine, and confiscation.",
+            "text_b": "Public servant framing incorrect document with intent to injure — up to three years or fine or both.",
+            "label": "different",
+            "explanation": "Section 201 carries a higher penalty (three years) because document falsification can cause greater and more lasting harm to individuals than property purchase. Section 203 has the additional consequence of confiscation."
+        },
+        {
+            "section_a": "Section 204 – Personating a public servant",
+            "section_b": "Section 168 (Chapter VIII) – Wearing military uniform by civilian",
+            "text_a": "Personating a public servant and acting under colour of that office — not less than six months, up to three years and fine.",
+            "text_b": "Civilian wearing military garb to be believed to be a soldier — up to three months or fine up to two thousand rupees or both.",
+            "label": "different",
+            "explanation": "Both involve identity deception related to official roles, but Section 204 requires actual performance of acts under the false identity (much graver) while Section 168 merely requires wearing a uniform without any further act."
+        },
+        {
+            "section_a": "Section 198 – Public servant disobeying law (injury to person)",
+            "section_b": "Section 201 – Public servant framing incorrect document",
+            "text_a": "Disobeying law as a public servant with intent to injure — simple imprisonment up to one year.",
+            "text_b": "Framing incorrect document with intent to injure — imprisonment up to three years.",
+            "label": "similar",
+            "explanation": "Both require the same mental element (knowing disobedience with intent/knowledge of injury) and both target public servant misconduct; the document falsification offence attracts three times the penalty of general procedural disobedience."
+        },
+        {
+            "section_a": "Section 202 – Engaging in prohibited trade",
+            "section_b": "Section 204 – Personating a public servant",
+            "text_a": "Public servant engaging in prohibited trade — simple imprisonment up to one year or fine or community service.",
+            "text_b": "Personating a public servant and acting under colour of office — not less than six months, up to three years and fine.",
+            "label": "different",
+            "explanation": "Both involve officials misusing their status but through opposite mechanisms: Section 202 punishes a real public servant abusing his position to engage in private trade; Section 204 punishes a private person falsely assuming a public servant's identity to commit acts."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What is the mandatory minimum imprisonment for a police officer who fails to register an FIR for a cognizable sexual offence?",
+            "relevant_section": "Section 199",
+            "relevant_text": "Whoever, being a public servant, fails to record information given under Section 173(1) of the BNSS relating to a cognizable offence punishable under the specified sections (including sexual offences) shall be punished with rigorous imprisonment not less than six months but which may extend to two years and fine.",
+            "distractor_section": "Section 198",
+            "distractor_text": "Knowingly disobeying any direction of law as a public servant with intent to injure — simple imprisonment up to one year or fine or both."
+        },
+        {
+            "query": "Does BNS Section 200 apply to private hospitals that refuse to treat victims?",
+            "relevant_section": "Section 200",
+            "relevant_text": "Yes. Section 200 applies to whoever is in charge of a hospital, public or private, whether run by the Central Government, State Government, local bodies or any other person. Private hospitals are expressly included.",
+            "distractor_section": "Section 199",
+            "distractor_text": "Failure to record FIR for specified offences — rigorous imprisonment not less than six months but up to two years and fine."
+        },
+        {
+            "query": "What is the difference between personating a public servant (Section 204) and wearing a public servant's garb (Section 205)?",
+            "relevant_section": "Section 204 and 205",
+            "relevant_text": "Personation (S.204): pretending to hold a public servant office and doing or attempting any act under colour of that office — minimum six months, up to three years and fine. Garb (S.205): merely wearing garb of a public servant class with intent to be believed to belong to that class — up to three months or fine up to five thousand rupees. Acting under colour of office is the key additional element for Section 204.",
+            "distractor_section": "Section 168",
+            "distractor_text": "Civilian wearing military garb to be believed to be a soldier — up to three months or fine up to two thousand rupees."
+        },
+        {
+            "query": "What additional consequence follows if a public servant illegally purchases property he was prohibited from buying?",
+            "relevant_section": "Section 203",
+            "relevant_text": "Under Section 203, in addition to punishment with simple imprisonment up to two years or fine or both, the property if purchased shall be confiscated.",
+            "distractor_section": "Section 202",
+            "distractor_text": "Engaging in prohibited trade — simple imprisonment up to one year or fine or community service. No confiscation."
+        },
+        {
+            "query": "Can a public servant be prosecuted for simply making an honest mistake in translating an official document?",
+            "relevant_section": "Section 201",
+            "relevant_text": "No. Section 201 requires that the public servant frame, prepare or translate the document in a manner which he knows or believes to be incorrect, intending to cause or knowing it to be likely that he may cause injury. An honest mistake does not satisfy the required mental element.",
+            "distractor_section": "Section 198",
+            "distractor_text": "Knowingly disobeying any direction of law with intent to cause injury — simple imprisonment up to one year."
+        }
+    ]
+}

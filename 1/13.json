@@ -1,0 +1,702 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter XIII: Of Contempts of the Lawful Authority of Public Servants (Sections 206-226)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 206",
+            "anchor": "A person flees town to avoid being served with a court summons. What offence is committed?",
+            "positive": "Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent to issue it shall be punished: (a) simple imprisonment up to one month or fine up to five thousand rupees or both; (b) if the summons is to attend in person or produce documents in a Court: simple imprisonment up to six months or fine up to ten thousand rupees or both.",
+            "negative": "Whoever intentionally omits to attend at the place or time required by a summons or lawful order from a public servant shall be punished with simple imprisonment up to one month or fine or both."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "My brother-in-law left the village and switched off his phone the moment he heard the police wanted to hand him a notice in a property dispute. Can he be booked for this even though no case has been filed against him yet?",
+            "positive": "Section 206 (Absconding to avoid service of summons or other proceeding) punishes a person who absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent to issue it. The offence is complete by the act of absconding for that purpose, regardless of whether any substantive proceeding has yet been initiated against the absconder, and is punishable with simple imprisonment up to one month or fine up to five thousand rupees or both, rising to six months or ten thousand rupees if the summons was to attend or produce a document in a Court.",
+            "negative": "Section 210 (Omission to produce document or electronic record to public servant by person legally bound to produce it) punishes a person who, being legally bound to produce or deliver up any document or electronic record to any public servant, intentionally omits to do so, with simple imprisonment up to one month or fine up to five thousand rupees or both, or up to six months/ten thousand rupees if the document was required before a Court."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "draft note on essential ingredients of the offence under Section 206 BNS for trial preparation",
+            "positive": "The essential ingredients of Section 206 are: (i) a summons, notice or order has proceeded from a public servant who is legally competent, as such public servant, to issue it; (ii) the accused absconds, i.e., conceals himself or leaves the usual place to evade being found; and (iii) the abscondment is done specifically in order to avoid being served with that summons, notice or order. The enhanced punishment under clause (b) applies only where the summons, notice or order required attendance in person or by agent, or production of a document or electronic record, in a Court.",
+            "negative": "The essential ingredients of Section 207 (Preventing service of summons or other proceeding, or preventing publication thereof) are that the accused intentionally prevents the serving of a summons, notice or order on himself or any other person, or prevents its lawful affixing, or removes it from a place where it is lawfully affixed, or prevents the lawful making of a proclamation under the authority of a competent public servant."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "If a person genuinely did not know that a summons was being issued and simply moved house for an unrelated job, would leaving the area still attract Section 206?",
+            "positive": "Section 206 requires that the person absconds 'in order to avoid being served' with the summons, notice or order — that is, the abscondment must be done with the specific purpose of evading service. A person who relocates for genuinely unconnected reasons, without intent to avoid service of any summons, notice or order from a competent public servant, would not satisfy this requirement, since the section penalises a deliberate evasive act, not mere absence or relocation.",
+            "negative": "Section 208 (Non-attendance in obedience to an order from public servant) applies where a person is legally bound to attend in person or by an agent at a certain place and time in obedience to a summons, notice, order or proclamation that has already been validly issued, and that person intentionally omits to attend or departs early — it presupposes the process has reached the person, unlike Section 206 which concerns avoiding service altogether."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "Does Section 206 apply only to summons issued by a Court, or also to notices and orders issued by other public servants such as a Tahsildar or police officer?",
+            "positive": "Section 206 applies broadly to 'any summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order' — it is not confined to Courts. However, the enhanced punishment under clause (b) (simple imprisonment up to six months or fine up to ten thousand rupees) applies only where the summons, notice or order is to attend in person or by agent, or to produce a document or electronic record, in a Court; all other cases fall under clause (a) with the lower punishment of up to one month or fine up to five thousand rupees.",
+            "negative": "Section 211 (Omission to give notice or information to public servant by person legally bound to give it) similarly distinguishes punishment based on the nature of the information: ordinary omissions attract up to one month or fine up to five thousand rupees, but where the information concerns the commission of an offence, prevention of an offence, or apprehension of an offender, the punishment rises to up to six months or fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "Distinguish absconding to avoid service of summons under Section 206 from non-attendance in obedience to an order under Section 208.",
+            "positive": "Section 206 punishes the act of absconding before service is effected — the person makes himself scarce specifically to prevent the summons, notice or order from reaching him. Section 208, by contrast, presupposes that the person is already legally bound to attend at a certain place and time in obedience to a summons, notice, order or proclamation that has been validly issued, and punishes his intentional failure to attend (or premature departure). Both carry the same punishment structure (one month/five thousand rupees generally, six months/ten thousand rupees if Court-related), but Section 206 concerns evasion of service while Section 208 concerns disobedience after the process has taken effect.",
+            "negative": "Section 207 (Preventing service of summons or other proceeding, or preventing publication thereof) punishes intentionally preventing the serving of a summons on oneself or another, preventing its lawful affixing, removing an affixed summons, or preventing a lawful proclamation, with the same punishment structure as Section 206."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "A trader hides at a relative's house for two weeks specifically so that the bailiff cannot deliver a court notice for a cheque bounce case. Has any offence under this chapter been made out, and what is the maximum punishment?",
+            "positive": "Yes. By hiding specifically to avoid being served with a notice proceeding from a public servant (such as a court official delivering a notice in a cheque-bounce case), the trader commits the offence under Section 206 (Absconding to avoid service of summons or other proceeding). Since the notice is one to attend in a Court, clause (b) applies and the punishment is simple imprisonment up to six months, or fine up to ten thousand rupees, or both.",
+            "negative": "Section 221 (Obstructing public servant in discharge of public functions) punishes whoever voluntarily obstructs any public servant in the discharge of his public functions, with imprisonment up to three months or fine up to two thousand and five hundred rupees or both — a lesser punishment applicable to active interference rather than evasive absence."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "Section 206 BNS bare act text simple imprisonment fine ten thousand rupees Court summons",
+            "positive": "**206. Absconding to avoid service of summons or other proceeding.** Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order, — (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where such summons or notice or order is to attend in person or by agent, or to produce a document or an electronic record in a Court shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
+            "negative": "**213. Refusing oath or affirmation when duly required by public servant to make it.** Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "What is the maximum fine that can be imposed under Section 206 when the summons was merely to attend before a revenue officer (not a Court)?",
+            "positive": "Where the summons, notice or order from which the accused absconded was not one to attend in person or by agent, or to produce a document or electronic record, in a Court, clause (a) of Section 206 applies, and the maximum fine is five thousand rupees (along with, or in lieu of, simple imprisonment up to one month).",
+            "negative": "Under Section 212 (Furnishing false information), where the false information furnished does not relate to the commission of an offence, prevention of an offence, or apprehension of an offender, clause (a) applies and the punishment is simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 206",
+            "anchor": "absconder summons evasion vs furnishing false information to a police constable which offence applies",
+            "positive": "Where a person hides himself specifically to avoid being handed a summons, notice or order from a competent public servant, the applicable offence is Section 206 (Absconding to avoid service of summons or other proceeding), punishable with simple imprisonment up to one month or fine up to five thousand rupees or both, enhanced to six months or ten thousand rupees if the process was to attend or produce documents in a Court.",
+            "negative": "Where a person, being legally bound to furnish information to a public servant, instead furnishes information he knows or has reason to believe to be false, the applicable offence is Section 212 (Furnishing false information), punishable with simple imprisonment up to six months or fine up to five thousand rupees or both, enhanced to imprisonment up to two years or fine or both where the false information concerns the commission or prevention of an offence or the apprehension of an offender."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "A person tears down a court notice affixed to the wall of his shop. What offence has been committed?",
+            "positive": "Whoever intentionally prevents the serving on himself or any other person of any summons, notice or order from a public servant, or intentionally prevents the lawful affixing or removes any such summons, notice or order from a place where it has been lawfully affixed, shall be punished: (a) up to one month or fine up to five thousand rupees; (b) if court-related: up to six months or fine up to ten thousand rupees.",
+            "negative": "Whoever absconds to avoid being served with a summons or notice proceeding from any public servant shall be punished with simple imprisonment up to one month or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "The process server tried to hand a notice to my neighbour, but his son snatched it from his hand and ran inside, refusing to let it be delivered to anyone in the house. Is this an offence?",
+            "positive": "Yes. Section 207 (Preventing service of summons or other proceeding, or preventing publication thereof) punishes whoever in any manner intentionally prevents the serving on himself, or on any other person, of any summons, notice or order proceeding from a public servant legally competent to issue it. The son's act of snatching the notice and preventing its service on his father falls within this section, punishable with simple imprisonment up to one month or fine up to five thousand rupees or both, rising to six months or ten thousand rupees if the process was to attend or produce a document in a Court.",
+            "negative": "Section 221 (Obstructing public servant in discharge of public functions) punishes whoever voluntarily obstructs any public servant in the discharge of his public functions, with imprisonment up to three months or fine up to two thousand and five hundred rupees or both."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "ingredients required to establish offence of preventing service or removal of affixed proclamation under Section 207 BNS",
+            "positive": "Section 207 covers four distinct modes of conduct, each requiring intention: (i) intentionally preventing the serving on himself, or on any other person, of any summons, notice or order from a competent public servant; (ii) intentionally preventing the lawful affixing of such summons, notice or order to any place; (iii) intentionally removing any such summons, notice or order from a place to which it is lawfully affixed; or (iv) intentionally preventing the lawful making of any proclamation under the authority of a competent public servant. Any one of these, done intentionally, attracts punishment of simple imprisonment up to one month or fine up to five thousand rupees or both, enhanced to six months or ten thousand rupees where the process concerned attendance or production of documents in a Court.",
+            "negative": "Section 206 (Absconding to avoid service of summons or other proceeding) requires that the accused himself absconds — conceals or makes himself unavailable — specifically in order to avoid being served with a summons, notice or order from a competent public servant, and carries the identical punishment structure."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "If a person tears down a public notice merely out of mischief, without knowing it was a proclamation issued under the authority of a public servant, can they still be convicted under Section 207?",
+            "positive": "No. Section 207 requires that the act of preventing service, preventing affixing, removing an affixed notice, or preventing publication of a proclamation be done 'intentionally', and the proclamation or notice must in fact proceed from, or be made under the authority of, a public servant legally competent to issue or direct it. If the person had no knowledge that the notice was an official summons, notice, order or proclamation and acted out of mere mischief without the requisite intention regarding that official process, the essential mental element for the offence would be absent.",
+            "negative": "Section 223 (Disobedience to order duly promulgated by public servant) requires that the offender 'know' of the order he is disobeying — its Explanation clarifies it is not necessary that he intend to produce harm, but he must know of the order and his disobedience must produce or be likely to produce harm."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "Does Section 207 require that the summons or proclamation actually be one issued for a Court proceeding for the offence to be made out at all?",
+            "positive": "No. Section 207 applies to any summons, notice or order proceeding from a public servant legally competent to issue it, and to any proclamation made under the authority of a competent public servant — it is not limited to Court proceedings. The basic offence under clause (a) (up to one month or fine up to five thousand rupees) applies regardless. The Court-related limb under clause (b), carrying the enhanced punishment of up to six months or fine up to ten thousand rupees, applies only where the summons, notice, order or proclamation was to attend in person or by agent, or to produce a document or electronic record, in a Court.",
+            "negative": "Section 210 (Omission to produce document or electronic record to public servant by person legally bound to produce it) likewise distinguishes based on the recipient: ordinary omission attracts up to one month or fine up to five thousand rupees, while omission to produce or deliver up the document or electronic record to a Court attracts up to six months or fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "Compare Section 207 (preventing service of summons) with Section 206 (absconding to avoid service) in terms of who the act is directed against.",
+            "positive": "Section 206 is a self-regarding offence — the accused absconds (hides or makes himself scarce) in order to avoid being served himself. Section 207, by contrast, is an interference-based offence that can be directed at the service of process on anyone: it punishes a person who intentionally prevents the serving of a summons, notice or order on himself OR on any other person, prevents its lawful affixing, removes it once affixed, or prevents a lawful proclamation. Despite this difference in the nature of the act, both sections carry an identical punishment structure of up to one month/five thousand rupees generally, and up to six months/ten thousand rupees where Court-related process is involved.",
+            "negative": "Section 222 (Omission to assist public servant when bound by law to give assistance) punishes a person bound by law to render assistance to a public servant in the execution of his public duty who intentionally omits to give such assistance, with up to one month or fine up to two thousand five hundred rupees generally, rising to six months or fine up to five thousand rupees where the assistance was demanded for executing a Court process, preventing an offence, suppressing a riot or affray, or apprehending an offender or escapee."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "A villager rips off an official proclamation that a Sub-Divisional Magistrate had pasted on the village notice board, announcing a curfew order. What is the maximum punishment if it can be shown the proclamation related only to a local administrative matter and not to a Court appearance?",
+            "positive": "Removing a lawfully affixed proclamation issued under the authority of a competent public servant falls within Section 207 (Preventing service of summons or other proceeding, or preventing publication thereof). Since the proclamation related to a local administrative matter (a curfew order) and not to attendance or production of documents in a Court, clause (a) applies, and the maximum punishment is simple imprisonment up to one month, or fine up to five thousand rupees, or both.",
+            "negative": "Section 219 (Obstructing sale of property offered for sale by authority of public servant) punishes whoever intentionally obstructs any sale of property offered for sale by the lawful authority of a public servant, with imprisonment up to one month or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "Section 207 BNS bare provision text intentionally prevents affixing removes lawfully affixed proclamation",
+            "positive": "**207. Preventing service of summons or other proceeding, or preventing publication thereof.** Whoever in any manner intentionally prevents the serving on himself, or on any other person, of any summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order, or intentionally prevents the lawful affixing to any place of any such summons, notice or order or intentionally removes any such summons, notice or order from any place to which it is lawfully affixed, or intentionally prevents the lawful making of any proclamation, under the authority of any public servant legally competent, as such public servant, to direct such proclamation to be made, — (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent, or to produce a document or electronic record in a Court, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
+            "negative": "**214. Refusing to answer public servant authorised to question.** Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "punishment for preventing publication of proclamation related to a Court matter under Section 207",
+            "positive": "Where the proclamation whose publication is intentionally prevented under Section 207 relates to attendance in person or by agent, or production of a document or electronic record, in a Court, clause (b) applies and the punishment is simple imprisonment for a term which may extend to six months, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Under Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person), the punishment for giving false information knowing it likely to cause a public servant to act to the injury or annoyance of another is imprisonment of either description up to one year, or fine up to ten thousand rupees, or both — regardless of whether a Court is involved."
+        },
+        {
+            "target_section_id": "Section 207",
+            "anchor": "removing an affixed court notice vs furnishing false information that is legally required which carries higher punishment",
+            "positive": "Intentionally removing a summons, notice or order lawfully affixed by authority of a public servant falls under Section 207, punishable with simple imprisonment up to one month or fine up to five thousand rupees or both, rising to six months or ten thousand rupees if the notice related to a Court proceeding.",
+            "negative": "Section 212 (Furnishing false information) carries a higher base punishment of simple imprisonment up to six months or fine up to five thousand rupees or both, and where the false information relates to the commission or prevention of an offence or apprehension of an offender, the punishment rises to imprisonment up to two years or fine or both — substantially higher than the maximum under Section 207."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "A witness who was legally bound to appear before a District Court intentionally stays away. What is the punishment?",
+            "positive": "Whoever, being legally bound to attend in person or by an agent at a certain place and time in obedience to a summons or order from any public servant, intentionally omits to attend at that place or time, shall be punished: (a) up to one month or fine up to five thousand rupees; (b) if the summons is to attend in a Court: up to six months or fine up to ten thousand rupees.",
+            "negative": "Whoever absconds to avoid being served with a summons from a public servant shall be punished with simple imprisonment up to one month or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "I was summoned to appear before a High Court on a fixed date but I left the city for an emergency before that date arrived, without informing the Court. Will I be punished for not attending?",
+            "positive": "Section 208 (Non-attendance in obedience to an order from public servant) applies where a person, being legally bound to attend in person or by an agent at a certain place and time in obedience to a summons, notice, order or proclamation from a competent public servant, intentionally omits to attend at that place or time, or departs from the place where he is bound to attend before the time at which it is lawful for him to depart. Illustration (a) to this section specifically covers a person legally bound to appear before a High Court in obedience to a subpoena who intentionally omits to appear, making him liable for simple imprisonment up to six months or fine up to ten thousand rupees or both, since the obligation was to a Court.",
+            "negative": "Section 206 (Absconding to avoid service of summons or other proceeding) instead punishes a person who absconds before any summons is served on him, in order to avoid being served at all — it does not apply once the person has already been validly summoned and is merely failing to appear."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "essential ingredients and illustrations of Section 208 non-attendance offence BNS",
+            "positive": "The essential ingredients of Section 208 are: (i) the accused is legally bound to attend, in person or by an agent, at a certain place and time, in obedience to a summons, notice, order or proclamation proceeding from a public servant legally competent to issue it; and (ii) the accused either intentionally omits to attend at that place and time, or departs from the place of attendance before the lawful time to depart. Two illustrations are given: (a) a person legally bound to appear before a High Court in obedience to a subpoena who intentionally omits to appear; and (b) a person legally bound to appear before a District Judge as a witness in obedience to a summons who intentionally omits to appear — both are held to have committed the offence.",
+            "negative": "The essential ingredients of Section 222 (Omission to assist public servant when bound by law to give assistance) are that the accused is bound by law to render or furnish assistance to a public servant in the execution of his public duty, and intentionally omits to give such assistance, with enhanced punishment where the assistance was demanded for executing a Court process, preventing an offence, suppressing a riot or affray, or apprehending an offender or escapee."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "If a witness leaves the witness box and the courtroom premises ten minutes before the judge formally permits witnesses to leave for the day, does that amount to an offence under Section 208 even though the witness did attend initially?",
+            "positive": "Yes, potentially. Section 208 punishes not only intentional non-attendance but also a person who 'departs from the place where he is bound to attend before the time at which it is lawful for him to depart.' A witness who is legally bound to remain in attendance and intentionally leaves before being lawfully permitted to depart could therefore fall within the scope of this section, attracting simple imprisonment up to six months or fine up to ten thousand rupees or both, since the obligation in this scenario relates to attendance before a Court.",
+            "negative": "Section 215 (Refusing to sign statement) addresses a different stage of proceedings — it punishes a person who, having made a statement, refuses to sign it when required to do so by a public servant legally competent to require that signature, with simple imprisonment up to three months or fine up to three thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "Does Section 208 apply to proclamations as well as summons, notices, and orders, or only to formal court summons?",
+            "positive": "Section 208 applies to a person legally bound to attend in person or by an agent at a certain place and time 'in obedience to a summons, notice, order, or proclamation proceeding from any public servant legally competent, as such public servant, to issue the same' — it therefore covers all four categories of process: summons, notice, order, and proclamation, not only formal court summons.",
+            "negative": "Section 209 (Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023) deals specifically with failure to appear pursuant to such a proclamation, and is punishable with imprisonment up to three years or fine or both or community service, rising to seven years and fine where the person has additionally been declared a proclaimed offender."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "Distinguish the offence of intentional non-attendance under Section 208 from intentional non-furnishing of required information under Section 211.",
+            "positive": "Section 208 punishes a failure to physically attend (or premature departure from) a place at which the accused was legally bound to be present in obedience to a summons, notice, order or proclamation, with up to one month/five thousand rupees generally and up to six months/ten thousand rupees if Court-related. Section 211, by contrast, punishes a person legally bound to give a notice or furnish information on any subject to a public servant who intentionally omits to give such notice or information in the manner and time required — a failure of disclosure rather than a failure of physical presence — with the same base punishment of up to one month/five thousand rupees, but escalating to up to six months/ten thousand rupees where the information concerns an offence, and to imprisonment up to six months or fine up to one thousand rupees where required by an order under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "negative": "Section 211 (Omission to give notice or information to public servant by person legally bound to give it) punishes a person legally bound to give notice or furnish information on any subject to a public servant who intentionally omits to do so in the manner and time required by law, with punishment ranging from one month/five thousand rupees to six months/ten thousand rupees depending on whether the information concerns an offence, and a special provision of up to six months or fine up to one thousand rupees where required by an order under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "A man was summoned by a District Judge to testify as a witness in a civil suit but stayed home deliberately because he did not want to get involved. What offence and punishment apply, citing the relevant illustration?",
+            "positive": "This scenario is directly covered by Illustration (b) to Section 208 (Non-attendance in obedience to an order from public servant): 'A, being legally bound to appear before a District Judge, as a witness, in obedience to a summons issued by that District Judge intentionally omits to appear. A has committed the offence defined in this section.' Since the summons was to attend before a Court, the punishment under clause (b) applies: simple imprisonment up to six months, or fine up to ten thousand rupees, or both.",
+            "negative": "Section 213 (Refusing oath or affirmation when duly required by public servant to make it) punishes a person who, having appeared, refuses to bind himself by an oath or affirmation to state the truth when required by a public servant legally competent to require it, with simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "Section 208 BNS bare act text intentionally omits to attend departs before lawful time illustrations High Court District Judge",
+            "positive": "**208. Non-attendance in obedience to an order from public servant.** Whoever, being legally bound to attend in person or by an agent at a certain place and time in obedience to a summons, notice, order, or proclamation proceeding from any public servant legally competent, as such public servant, to issue the same, intentionally omits to attend at that place or time or departs from the place where he is bound to attend before the time at which it is lawful for him to depart, — (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent in a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both. Illustrations: (a) A, being legally bound to appear before a High Court, in obedience to a subpoena issuing from that Court, intentionally omits to appear. A has committed the offence defined in this section. (b) A, being legally bound to appear before a District Judge, as a witness, in obedience to a summons issued by that District Judge intentionally omits to appear. A has committed the offence defined in this section.",
+            "negative": "**221. Obstructing public servant in discharge of public functions.** Whoever voluntarily obstructs any public servant in the discharge of his public functions, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand and five hundred rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 208",
+            "anchor": "what is the punishment range under section 208 when the obligation to attend was not before a court",
+            "positive": "Where the summons, notice, order or proclamation under which the accused was legally bound to attend was not one to attend in person or by agent in a Court, clause (a) of Section 208 applies, and the punishment is simple imprisonment for a term which may extend to one month, or fine which may extend to five thousand rupees, or both.",
+            "negative": "Under Section 207 (Preventing service of summons or other proceeding, or preventing publication thereof), where the summons, notice, order or proclamation concerned is not one to attend or produce documents in a Court, clause (a) similarly applies with the same punishment of up to one month or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "A person is legally bound to produce a document before a Magistrate but deliberately withholds it. What offence is this?",
+            "positive": "Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, intentionally omits so to produce or deliver up the same: (a) simple imprisonment up to one month or fine up to five thousand rupees; (b) if required before a Court: simple imprisonment up to six months or fine up to ten thousand rupees.",
+            "negative": "Whoever, being legally bound to give any notice or information to any public servant, intentionally omits to give such notice or information, shall be punished with simple imprisonment up to one month or fine up to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "An income-tax officer asked a businessman to submit certain ledger books that he was legally required to produce, but the businessman simply did not bring them and gave no explanation. Is there a criminal offence here, and what punishment can follow?",
+            "positive": "Yes. Section 210 (Omission to produce document or electronic record to public servant by person legally bound to produce it) punishes a person who, being legally bound to produce or deliver up any document or electronic record to any public servant, intentionally omits to do so. Since the ledger books were demanded by an income-tax officer (a public servant) and not a Court, clause (a) applies: simple imprisonment up to one month, or fine up to five thousand rupees, or both.",
+            "negative": "Section 212 (Furnishing false information) applies where a person, instead of omitting to produce something, actively furnishes information he knows or has reason to believe to be false as true, when legally bound to furnish information — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both, rising to imprisonment up to two years where the false information concerns an offence."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "essential ingredients of Section 210 omission to produce document or electronic record, with illustration",
+            "positive": "The essential ingredients of Section 210 are: (i) the accused is legally bound to produce or deliver up a document or electronic record to a public servant, as such; and (ii) the accused intentionally omits so to produce or deliver up the same. The Illustration provides: 'A, being legally bound to produce a document before a District Court, intentionally omits to produce the same. A has committed the offence defined in this section.' Where the document or electronic record was to be produced before a Court, the enhanced punishment under clause (b) applies — simple imprisonment up to six months or fine up to ten thousand rupees or both — whereas in other cases clause (a) applies, with simple imprisonment up to one month or fine up to five thousand rupees or both.",
+            "negative": "The essential ingredients of Section 211 (Omission to give notice or information to public servant by person legally bound to give it) are that the accused is legally bound to give a notice or furnish information on any subject to a public servant, and intentionally omits to give such notice or information in the manner and at the time required by law."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "If the document was never demanded by name but the person simply knew he was generally required by a statute to keep and produce certain records on inspection, and failed to bring them when an inspector visited, would Section 210 still apply?",
+            "positive": "Section 210 turns on whether the accused was 'legally bound to produce or deliver up' the document or electronic record to the public servant, as such. If a statute or lawful requirement obliges a person to produce specified records to an inspecting public servant, and the person intentionally omits to produce or deliver them up when required, the offence under Section 210 would be made out regardless of whether the demand specified the document by name, so long as the legal obligation to produce existed and the omission was intentional.",
+            "negative": "Section 222 (Omission to assist public servant when bound by law to give assistance) requires that the accused be 'bound by law to render or furnish assistance' to a public servant in the execution of his public duty and intentionally omit to give such assistance — this concerns a general duty of assistance rather than the specific duty to produce a document or electronic record."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "What is the punishment under Section 210 if the document was to be produced before an executive magistrate rather than a Court?",
+            "positive": "Where the document or electronic record that the accused was legally bound to produce or deliver up was required by a public servant other than a Court — for instance, an executive magistrate acting in an administrative capacity rather than a Court — clause (a) of Section 210 applies, and the punishment is simple imprisonment for a term which may extend to one month, or fine which may extend to five thousand rupees, or both.",
+            "negative": "Under Section 206 (Absconding to avoid service of summons or other proceeding), where the summons or order from which the accused absconded was not one to attend or produce a document in a Court, clause (a) similarly applies, with punishment of simple imprisonment up to one month or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "Distinguish Section 210 (omission to produce a document) from Section 215 (refusal to sign a statement) in terms of what conduct each targets.",
+            "positive": "Section 210 targets the failure to produce or deliver up a document or electronic record that the accused is legally bound to produce to a public servant — it concerns withholding physical or digital records. Section 215, by contrast, targets a person who has already made a statement orally or otherwise and refuses to sign that statement when required to do so by a competent public servant. Section 210 carries a higher maximum punishment (up to six months/ten thousand rupees if Court-related, or one month/five thousand rupees otherwise) than Section 215 (up to three months or fine up to three thousand rupees), reflecting the greater evidentiary importance attached to withheld documents or records.",
+            "negative": "Section 215 (Refusing to sign statement) punishes whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, with simple imprisonment up to three months or fine up to three thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "A company director was ordered by a District Court to produce certain electronic records (emails) relevant to a fraud case but deliberately did not hand them over on the scheduled date. What is the applicable section and maximum punishment?",
+            "positive": "This falls under Section 210 (Omission to produce document or electronic record to public servant by person legally bound to produce it), which expressly covers electronic records as well as documents. Since the production was required before a District Court, clause (b) applies, and the maximum punishment is simple imprisonment for a term which may extend to six months, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) applies where a person gives a public servant information he knows or believes to be false, intending or knowing it likely to cause that public servant to act to the injury or annoyance of another, and is punishable with imprisonment up to one year or fine up to ten thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "Section 210 BNS bare provision text legally bound to produce or deliver up document electronic record District Court illustration",
+            "positive": "**210. Omission to produce document or electronic record to public servant by person legally bound to produce it.** Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, as such, intentionally omits so to produce or deliver up the same, — (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) and where the document or electronic record is to be produced or delivered up to a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both. Illustration: A, being legally bound to produce a document before a District Court, intentionally omits to produce the same. A has committed the offence defined in this section.",
+            "negative": "**211. Omission to give notice or information to public servant by person legally bound to give it.** Whoever, being legally bound to give any notice or to furnish information on any subject to any public servant, as such, intentionally omits to give such notice or to furnish such information in the manner and at the time required by law, shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both, with enhanced punishment where the information respects an offence."
+        },
+        {
+            "target_section_id": "Section 210",
+            "anchor": "omission to produce document before a court vs failure to give early information about an impending dacoity which has a harsher penalty",
+            "positive": "Omission to produce a document or electronic record to a Court when legally bound to do so falls under clause (b) of Section 210, punishable with simple imprisonment up to six months or fine up to ten thousand rupees or both.",
+            "negative": "Failure to give early and punctual information about an impending offence (such as a planned dacoity) when legally bound to do so falls under clause (b) of Section 211 (Omission to give notice or information to public servant by person legally bound to give it), punishable with simple imprisonment up to six months or fine up to ten thousand rupees or both — the same maximum as Section 210(b), reflecting the comparable seriousness the law attaches to withholding documents from a Court and withholding crime-related information from the police."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "A village watchman legally bound to report criminal activity fails to inform police about an impending dacoity. What is the punishment?",
+            "positive": "Whoever, being legally bound to give any notice or information on any subject to any public servant, intentionally omits to give such notice or information: (a) up to one month or fine up to five thousand rupees; (b) where the information relates to an offence or is needed to prevent an offence or apprehend an offender: up to six months or fine up to ten thousand rupees.",
+            "negative": "Whoever, being legally bound to furnish information to a public servant, furnishes false information — simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "I run a pharmacy and the law requires me to report certain controlled-drug sales to the local authority within a fixed period, but I simply never sent the report for one month's sales. What offence have I committed and what is the worst-case punishment?",
+            "positive": "This falls under Section 211 (Omission to give notice or information to public servant by person legally bound to give it), which punishes a person legally bound to give any notice or furnish information on any subject to a public servant who intentionally omits to do so in the manner and at the time required by law. If the information does not relate to the commission of an offence, prevention of an offence, or apprehension of an offender, and is not required by an order under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023, clause (a) applies: simple imprisonment up to one month, or fine up to five thousand rupees, or both.",
+            "negative": "Section 212 (Furnishing false information) applies instead where the pharmacist, rather than simply omitting to report, actively submits a report containing information he knows or has reason to believe to be false as if it were true — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "essential ingredients of Section 211 omission to give notice or information, including the three punishment clauses",
+            "positive": "The essential ingredients of Section 211 are: (i) the accused is legally bound to give a notice or furnish information on any subject to a public servant, as such; and (ii) the accused intentionally omits to give such notice or furnish such information in the manner and at the time required by law. Three punishment clauses apply: (a) the general case — simple imprisonment up to one month or fine up to five thousand rupees or both; (b) where the notice or information respects the commission of an offence, or is required for preventing the commission of an offence, or for apprehending an offender — simple imprisonment up to six months or fine up to ten thousand rupees or both; (c) where the notice or information is required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023 — imprisonment of either description up to six months, or fine up to one thousand rupees, or both.",
+            "negative": "The essential ingredients of Section 210 (Omission to produce document or electronic record to public servant by person legally bound to produce it) are that the accused is legally bound to produce or deliver up a document or electronic record to a public servant, and intentionally omits to do so, with enhanced punishment of up to six months or fine up to ten thousand rupees where the document was to be produced before a Court."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "If a person is bound to give information about an offence but they genuinely forgot to report it due to a medical emergency, with no deliberate decision to withhold it, can clause (b) of Section 211 still apply?",
+            "positive": "No. Section 211 requires that the omission to give the required notice or information be 'intentional'. If a person, due to a genuine medical emergency, was incapable of forming the intention to withhold the information and there was no deliberate decision to omit reporting, the mental element required for the offence — including the enhanced punishment under clause (b) for offence-related information — would not be satisfied, since an unintentional lapse does not amount to the offence defined in this section.",
+            "negative": "Section 212 (Furnishing false information) likewise requires that the person furnish, as true, information 'which he knows or has reason to believe to be false' — a person who genuinely and reasonably believed the information to be true at the time of furnishing it would not satisfy this requirement even if the information later turns out to be incorrect."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "Section 394 of the Bharatiya Nagarik Suraksha Sanhita and its connection to the punishment under Section 211(c) BNS",
+            "positive": "Clause (c) of Section 211 provides a special punishment — imprisonment of either description for a term which may extend to six months, or fine which may extend to one thousand rupees, or both — applicable where the notice or information that the accused was legally bound to give, and intentionally omitted to give, was required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023. This is distinct from the general omission under clause (a) (up to one month or fine up to five thousand rupees) and the offence-related omission under clause (b) (up to six months or fine up to ten thousand rupees).",
+            "negative": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) carries its own standalone punishment of imprisonment up to one year or fine up to ten thousand rupees or both, and does not cross-refer to any provision of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "Compare the offence of omitting to give crime-related information under Section 211(b) with the offence of furnishing false crime-related information under Section 212(b).",
+            "positive": "Both Section 211(b) and Section 212(b) deal with information 'respecting the commission of an offence, or required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender' — the Explanation common to both sections defines 'offence' and 'offender' for this purpose by reference to a specified list of sections including 103, 105, 307, and others. However, Section 211(b) punishes mere intentional omission to give such information with simple imprisonment up to six months or fine up to ten thousand rupees or both, whereas Section 212(b) punishes the more culpable act of furnishing such information as true while knowing or believing it to be false, with the higher punishment of imprisonment of either description up to two years, or fine, or both — reflecting that active deception about crime-related matters is treated more severely than passive non-disclosure.",
+            "negative": "Section 212 (Furnishing false information) clause (b) provides: where the information which the accused is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, the punishment is imprisonment of either description for a term which may extend to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "A bank employee is legally required under an anti-money-laundering regulation to report suspicious transactions to a designated authority within a specified time but deliberately delays the report past the statutory deadline, knowing the delay could allow the suspect to flee. What offence and what is the maximum punishment?",
+            "positive": "This falls under Section 211 (Omission to give notice or information to public servant by person legally bound to give it). Since the deliberately delayed/omitted report related to information required for the purpose of preventing the commission of an offence or apprehending an offender, clause (b) applies, attracting simple imprisonment for a term which may extend to six months, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Section 222 (Omission to assist public servant when bound by law to give assistance), clause (b), applies where assistance demanded by a competent public servant for the purpose of preventing the commission of an offence, suppressing a riot or affray, or apprehending an offender or escapee, is intentionally withheld — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "Section 211 BNS bare provision text legally bound to give notice furnish information manner time required by law section 394 Bharatiya Nagarik Suraksha Sanhita",
+            "positive": "**211. Omission to give notice or information to public servant by person legally bound to give it.** Whoever, being legally bound to give any notice or to furnish information on any subject to any public servant, as such, intentionally omits to give such notice or to furnish such information in the manner and at the time required by law, — (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the notice or information required to be given respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both; (c) where the notice or information required to be given is required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023 with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
+            "negative": "**213. Refusing oath or affirmation when duly required by public servant to make it.** Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 211",
+            "anchor": "what counts as 'offence' and 'offender' for purposes of section 211 and 212 explanation cross-referenced sections",
+            "positive": "The common Explanation to sections 211 and 212 provides that the word 'offence' includes any act committed at any place out of India which, if committed in India, would be punishable under sections 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, and clauses (a) and (b) of section 332; and the word 'offender' includes any person alleged to be guilty of any such act. This Explanation governs the enhanced punishment under clause (b) of both Section 211 and Section 212.",
+            "negative": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) does not contain or rely on this Explanation; it applies generally to any false information given to a public servant with the requisite intention or knowledge to cause injury or annoyance to any person, regardless of whether the information concerns the specific list of offences in sections 211/212."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "A person legally required to give information to a public servant tells them a known falsehood. What is the punishment?",
+            "positive": "Whoever, being legally bound to furnish information on any subject to any public servant, furnishes as true information which he knows or has reason to believe to be false: (a) simple imprisonment up to six months or fine up to five thousand rupees; (b) where information concerns commission of an offence or apprehension of an offender: imprisonment up to two years or fine or both.",
+            "negative": "Whoever, being legally bound to give any notice or information to a public servant, intentionally omits to give such notice — simple imprisonment up to one month or fine up to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "A landowner whose tenant died suddenly told the local Magistrate that the death was due to a snakebite, when the landowner actually knew the tenant had been murdered, because he was legally obliged to report deaths on his estate. What offence does this amount to?",
+            "positive": "This is precisely the scenario in Illustration (a) to Section 212 (Furnishing false information): 'A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section.' Since the false information concerns the commission of an offence (murder), clause (b) applies, attracting imprisonment of either description for a term which may extend to two years, or fine, or both.",
+            "negative": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) applies where a person gives a public servant information he knows or believes to be false, intending or knowing it likely to cause the public servant to act to the injury or annoyance of another person — punishable with imprisonment up to one year or fine up to ten thousand rupees or both — but it does not require that the accused be legally bound to furnish the information in the first place."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "essential ingredients and both illustrations to Section 212 furnishing false information BNS",
+            "positive": "The essential ingredients of Section 212 are: (i) the accused is legally bound to furnish information on any subject to a public servant, as such; and (ii) the accused furnishes, as true, information on that subject which he knows or has reason to believe to be false. Two illustrations are provided: (a) a landholder who, knowing of a murder on his estate, wilfully misinforms the Magistrate that the death was due to a snakebite; and (b) a village watchman who, knowing that a body of strangers passed through his village to commit a dacoity at Z's house, and being legally bound to give early information to the nearest police station, wilfully misinforms the police that the strangers passed through with a view to commit dacoity in a different, distant place. Both illustrations concern offence-related false information and attract the enhanced punishment under clause (b): imprisonment of either description up to two years, or fine, or both.",
+            "negative": "The essential ingredients of Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) are that the accused gives a public servant information he knows or believes to be false, intending thereby to cause, or knowing it likely to cause, that public servant either to do or omit something he ought not to do or omit if the true facts were known, or to use his lawful power to the injury or annoyance of any person."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "If a person legally bound to furnish information gives information that turns out to be false, but they had reasonable grounds at the time to believe it was true, can they still be convicted under Section 212?",
+            "positive": "No. Section 212 requires that the person furnish, as true, information 'which he knows or has reason to believe to be false'. If at the time of furnishing the information the person had no actual knowledge of its falsity and had no reason to believe it was false — i.e., they reasonably and honestly believed it to be true — the mental element required for the offence is absent, even if the information later turns out to be incorrect.",
+            "negative": "Section 211 (Omission to give notice or information to public servant by person legally bound to give it) requires only that the omission to give the required notice or information be 'intentional' — it does not concern the truth or falsity of any information actually given, but the failure to give it at all in the manner and time required by law."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "Does the enhanced punishment under Section 212(b) require that the false information actually result in an arrest, search, or other action, or is it enough that the information itself concerns an offence?",
+            "positive": "Clause (b) of Section 212 applies 'where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender' — the enhancement turns on the subject-matter of the information (that it respects an offence or is needed for prevention/apprehension), not on whether any particular consequence (such as an actual arrest or search) followed from the false information being furnished.",
+            "negative": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person), by contrast, is framed around the consequence — the accused must intend, or know it likely, that the false information will cause the public servant to act (or omit to act) in a way that injures or annoys another person; Illustration (c) to Section 217 confirms that it suffices if the information is likely to cause police enquiries and searches causing annoyance to villagers, even without naming any specific assailant."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "Distinguish furnishing false information under Section 212 from making a false statement on oath under Section 216.",
+            "positive": "Section 212 applies where a person who is legally bound to furnish information on any subject to a public servant furnishes, as true, information he knows or has reason to believe to be false — punishable with up to six months (or up to two years if offence-related). Section 216 applies where a person legally bound by an oath or affirmation to state the truth on any subject to a public servant or other person authorised to administer such oath makes a statement which is false and which he knows or believes to be false, or does not believe to be true — punishable with imprisonment of either description up to three years and shall also be liable to fine. Section 216 thus requires the additional element of an oath or affirmation and carries a substantially higher maximum punishment than Section 212.",
+            "negative": "Section 213 (Refusing oath or affirmation when duly required by public servant to make it) punishes the refusal to bind oneself by an oath or affirmation at all, when required by a competent public servant, with simple imprisonment up to six months or fine up to five thousand rupees or both — a distinct offence from making a false statement after having taken an oath."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "A village watchman, bound to report a group of suspicious strangers passing through his village toward Z's house with intent to commit dacoity, instead falsely tells the police they were headed somewhere else entirely. What is the maximum punishment he faces?",
+            "positive": "This is Illustration (b) to Section 212 (Furnishing false information): a village watchman, knowing that a considerable body of strangers passed through his village to commit dacoity at Z's house, and being legally bound to give early and punctual information to the nearest police station, wilfully misinforms the police that the strangers passed through with a view to commit dacoity at a different, distant place. Since this false information concerns the commission of an offence, clause (b) applies, and the maximum punishment is imprisonment of either description for a term which may extend to two years, or fine, or both.",
+            "negative": "Section 211(b) (Omission to give notice or information to public servant by person legally bound to give it) would instead apply if the watchman had simply said nothing at all about the strangers passing through — intentional omission of crime-related information attracts simple imprisonment up to six months or fine up to ten thousand rupees or both, a lower maximum than the two years available under Section 212(b) for active falsification."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "Section 212 BNS bare provision text furnishes as true information knows or has reason to believe false illustrations landholder watchman dacoity explanation",
+            "positive": "**212. Furnishing false information.** Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false, — (a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both; (b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Illustrations: (a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section. (b) A, a village watchman, knowing that a considerable body of strangers has passed through his village in order to commit a dacoity in the house of Z... wilfully misinforms the police officer that a body of suspicious characters passed through the village with a view to commit dacoity in a certain distant place in a different direction. Here A is guilty of the offence defined in this section.",
+            "negative": "**214. Refusing to answer public servant authorised to question.** Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 212",
+            "anchor": "punishment comparison furnishing false non-crime-related information vs refusing to answer a lawful question",
+            "positive": "Where the false information furnished under Section 212 does not respect the commission or prevention of an offence or apprehension of an offender, clause (a) applies and the punishment is simple imprisonment for a term which may extend to six months, or fine which may extend to five thousand rupees, or both.",
+            "negative": "Section 214 (Refusing to answer public servant authorised to question) carries an identical punishment of simple imprisonment up to six months or fine up to five thousand rupees or both for refusing to answer a question on a subject the accused is legally bound to state the truth about, when demanded by a public servant exercising his legal powers — the same maximum as the base offence under Section 212(a), though the underlying conduct (silence versus active falsehood) differs."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "A person refuses to take an oath when required by a public servant before giving a statement. What offence is committed?",
+            "positive": "Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require it, shall be punished with simple imprisonment up to six months or fine up to five thousand rupees or both.",
+            "negative": "Whoever, being legally bound by an oath to state the truth, makes any statement which he knows or believes to be false shall be punished with imprisonment up to three years and fine."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "During a departmental inquiry, the presiding officer asked the witness to swear an oath before recording his statement, but the witness flatly refused saying he doesn't believe in oaths. Is this punishable, and is an affirmation an acceptable alternative?",
+            "positive": "Section 213 (Refusing oath or affirmation when duly required by public servant to make it) punishes whoever refuses to bind himself by an oath OR affirmation to state the truth, when required to do so by a public servant legally competent to require it. The provision expressly allows for affirmation as an alternative to a religious oath, so a witness who refuses both an oath and an affirmation when lawfully required to bind himself to state the truth commits this offence, punishable with simple imprisonment up to six months, or fine up to five thousand rupees, or both.",
+            "negative": "Section 214 (Refusing to answer public servant authorised to question) applies at a later stage — after a person has bound himself (or was already legally bound) to state the truth, if he then refuses to answer a specific question touching the subject demanded of him by the public servant in exercise of his legal powers, with the same punishment of up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "essential ingredients of the offence of refusing an oath or affirmation under Section 213 BNS",
+            "positive": "The essential ingredients of Section 213 are: (i) a public servant legally competent to require the person to bind himself by an oath or affirmation to state the truth makes such a requirement; and (ii) the person refuses to so bind himself. Upon proof of these elements, the offence is punishable with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both. The section does not require that any actual statement be made — the refusal to take the oath or affirmation itself, when lawfully demanded, completes the offence.",
+            "negative": "The essential ingredients of Section 216 (False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation) are that the accused is legally bound by an oath or affirmation to state the truth on a subject to a public servant or other authorised person, and makes a statement on that subject which is false and which he knows or believes to be false, or does not believe to be true — punishable with imprisonment of either description up to three years and fine, a substantially higher punishment than mere refusal under Section 213."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "If the public servant who demanded the oath did not actually have the legal competence to require it, can the person who refused still be convicted under Section 213?",
+            "positive": "No. Section 213 requires that the requirement to bind oneself by an oath or affirmation be made 'by a public servant legally competent to require that he shall so bind himself.' If the public servant lacked the legal competence to demand the oath or affirmation in the first place, a refusal to comply with that demand would not constitute the offence under Section 213, since the foundational requirement of a lawful demand by a competent authority is absent.",
+            "negative": "Similarly, Section 214 (Refusing to answer public servant authorised to question) requires that the question be 'demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant' — a question posed outside the scope of the public servant's legal powers would not ground a conviction for refusal to answer it."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "Is there a separate, lesser punishment under Section 213 if the refusal occurs in a minor administrative inquiry rather than before a Court?",
+            "positive": "No. Unlike several other sections in this Chapter (such as Sections 206, 207, 208 and 210, which provide a lower punishment for non-Court matters and a higher one where a Court is involved), Section 213 provides only a single, undifferentiated punishment regardless of the forum: simple imprisonment for a term which may extend to six months, or fine which may extend to five thousand rupees, or both, applies uniformly whenever a person refuses to bind himself by an oath or affirmation when lawfully required to do so by a competent public servant.",
+            "negative": "Section 206 (Absconding to avoid service of summons or other proceeding), by contrast, distinguishes punishment based on forum: clause (a) provides up to one month or fine up to five thousand rupees generally, while clause (b) provides up to six months or fine up to ten thousand rupees where the summons, notice or order was to attend or produce documents in a Court."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "Compare refusing to take an oath under Section 213 with refusing to sign a statement under Section 215 in terms of sequence and punishment.",
+            "positive": "Section 213 and Section 215 represent two different stages of the same examination process before a public servant. Section 213 occurs at the outset: a person refuses to bind himself by an oath or affirmation to state the truth when lawfully required to do so, punishable with simple imprisonment up to six months or fine up to five thousand rupees or both. Section 215 occurs at the conclusion: after a statement has been made, the person refuses to sign that statement when required to do so by a competent public servant, punishable with the lesser sentence of simple imprisonment up to three months or fine up to three thousand rupees or both. The earlier-stage refusal (oath) thus carries double the maximum imprisonment and a higher maximum fine compared to the later-stage refusal (signature).",
+            "negative": "Section 215 (Refusing to sign statement) punishes whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "A witness appearing before an Inquiry Commission set up under statute is asked by the presiding officer, who has statutory power to administer oaths, to affirm that he will state the truth. The witness simply remains silent and does not affirm. What offence and maximum punishment apply?",
+            "positive": "By refusing to bind himself by the affirmation to state the truth when required to do so by the presiding officer — a public servant legally competent under the statute to require it — the witness commits the offence under Section 213 (Refusing oath or affirmation when duly required by public servant to make it), punishable with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "If the witness had instead affirmed but then refused to answer a specific question put to him by the presiding officer touching the subject of the inquiry, the applicable offence would be Section 214 (Refusing to answer public servant authorised to question), carrying the identical punishment of simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "Section 213 BNS bare provision text refuses to bind himself by an oath or affirmation legally competent public servant",
+            "positive": "**213. Refusing oath or affirmation when duly required by public servant to make it.** Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "**215. Refusing to sign statement.** Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, shall be punished with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 213",
+            "anchor": "refusing to swear an oath vs absconding to avoid a court summons which carries the harsher punishment",
+            "positive": "Refusing to bind oneself by an oath or affirmation to state the truth, when lawfully required by a competent public servant, under Section 213 is punishable with simple imprisonment up to six months or fine up to five thousand rupees or both.",
+            "negative": "Absconding to avoid being served with a summons, notice or order to attend or produce a document in a Court, under clause (b) of Section 206 (Absconding to avoid service of summons or other proceeding), is punishable with simple imprisonment up to six months or fine up to ten thousand rupees or both — the same maximum imprisonment as Section 213 but a higher maximum fine."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "A suspect legally bound to answer a public servant's questions refuses to respond. What is the punishment?",
+            "positive": "Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of his legal powers, shall be punished with simple imprisonment up to six months or fine up to five thousand rupees or both.",
+            "negative": "Whoever refuses to bind himself by an oath or affirmation when required by a public servant shall be punished with simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "During questioning by a customs officer, I answered most questions but flatly refused to answer one question about where I obtained certain goods, even though I was legally bound to state the truth on that subject. What offence have I committed?",
+            "positive": "By refusing to answer a question touching a subject on which the accused is legally bound to state the truth, when that question is demanded by a public servant (such as a customs officer) in the exercise of his legal powers, the offence under Section 214 (Refusing to answer public servant authorised to question) is made out, punishable with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both — regardless of how many other questions were answered.",
+            "negative": "Section 212 (Furnishing false information) would instead apply if, rather than refusing to answer, the person had answered the question but furnished as true an answer he knew or had reason to believe to be false — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both, rising to imprisonment up to two years where the false information concerns an offence."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "essential ingredients of the offence of refusing to answer a public servant under Section 214 BNS",
+            "positive": "The essential ingredients of Section 214 are: (i) the accused is legally bound to state the truth on a particular subject to a public servant; (ii) a question touching that subject is demanded of the accused by such public servant; (iii) the public servant is acting in the exercise of his legal powers in demanding that answer; and (iv) the accused refuses to answer that question. On proof of these elements, the punishment is simple imprisonment for a term which may extend to six months, or fine which may extend to five thousand rupees, or both.",
+            "negative": "The essential ingredients of Section 213 (Refusing oath or affirmation when duly required by public servant to make it) are that a public servant legally competent to require it demands that the accused bind himself by an oath or affirmation to state the truth, and the accused refuses to so bind himself — an antecedent step to being questioned at all."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "If a person was never legally bound to state the truth on the particular subject in question — for example, the question strayed into an unrelated personal matter outside the scope of the inquiry — can a refusal to answer attract Section 214?",
+            "positive": "No. Section 214 requires that the accused be 'legally bound to state the truth on any subject' and that the question demanded 'touch that subject'. If the question posed by the public servant falls outside any subject on which the person is legally bound to state the truth, or is unconnected to the exercise of the public servant's legal powers, a refusal to answer such a question would not satisfy the elements of the offence, since the legal obligation underpinning Section 214 would not extend to that question.",
+            "negative": "Section 211 (Omission to give notice or information to public servant by person legally bound to give it) similarly hinges on the existence of a legal obligation — it requires that the accused be 'legally bound to give any notice or to furnish information on any subject' before an intentional omission to do so can attract punishment."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "Is there an enhanced punishment under Section 214 if the question refused related to the commission of a serious offence, similar to the offence-related enhancements in Sections 211 and 212?",
+            "positive": "No. Unlike Sections 211 and 212, which provide enhanced punishment where the relevant notice, information or false statement respects the commission of an offence or the apprehension of an offender, Section 214 provides only a single punishment regardless of the subject-matter of the question refused: simple imprisonment for a term which may extend to six months, or fine which may extend to five thousand rupees, or both.",
+            "negative": "Section 212 (Furnishing false information) provides an enhanced punishment of imprisonment of either description up to two years, or fine, or both, where the false information which the accused was legally bound to furnish respects the commission of an offence, or is required for preventing an offence or apprehending an offender — a graded structure absent from Section 214."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "Compare refusing to answer a lawful question under Section 214 with giving a knowingly false answer to that same question under Section 216.",
+            "positive": "Section 214 punishes the refusal to answer at all — silence in the face of a lawful demand from a public servant to state the truth on a subject the accused is legally bound to address — with simple imprisonment up to six months or fine up to five thousand rupees or both. Section 216 (False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation), by contrast, punishes a person who does answer but makes a statement which is false and which he knows or believes to be false, or does not believe to be true, while legally bound by oath or affirmation to state the truth — with the considerably more severe punishment of imprisonment of either description up to three years, and shall also be liable to fine. The law thus treats active falsehood under oath as far more serious than mere refusal to speak.",
+            "negative": "Section 216 (False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation) punishes a person legally bound by an oath or affirmation to state the truth on any subject to a public servant or other authorised person, who makes a statement on that subject which is false and which he either knows or believes to be false or does not believe to be true, with imprisonment of either description up to three years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "A witness who had already taken the oath before a Tehsildar conducting a statutory inquiry was asked a direct question about a land boundary dispute, which he was legally bound to truthfully address, but he simply said 'I will not answer that.' What offence and maximum punishment apply?",
+            "positive": "Having already taken the oath, the witness's outright refusal to answer a question touching a subject on which he is legally bound to state the truth, when demanded by the Tehsildar (a public servant) in the exercise of his legal powers in the inquiry, constitutes the offence under Section 214 (Refusing to answer public servant authorised to question), punishable with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "Had the witness instead refused to take the oath at the very start of the inquiry when the Tehsildar required him to do so, the applicable offence would have been Section 213 (Refusing oath or affirmation when duly required by public servant to make it), carrying the identical punishment of simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "Section 214 BNS bare provision text legally bound to state the truth refuses to answer any question demanded touching that subject exercise of legal powers",
+            "positive": "**214. Refusing to answer public servant authorised to question.** Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+            "negative": "**210. Omission to produce document or electronic record to public servant by person legally bound to produce it.** Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, as such, intentionally omits so to produce or deliver up the same, shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both, rising to six months/ten thousand rupees if the document is to be produced before a Court."
+        },
+        {
+            "target_section_id": "Section 214",
+            "anchor": "refusal to answer a lawful question vs voluntarily obstructing a public servant during an inquiry which carries the higher imprisonment term",
+            "positive": "Refusing to answer a question demanded by a public servant in exercise of his legal powers, on a subject on which the accused is legally bound to state the truth, is punishable under Section 214 with simple imprisonment up to six months or fine up to five thousand rupees or both.",
+            "negative": "Section 221 (Obstructing public servant in discharge of public functions) punishes whoever voluntarily obstructs any public servant in the discharge of his public functions with imprisonment of either description up to three months or fine up to two thousand and five hundred rupees or both — a shorter maximum imprisonment term than the six months available under Section 214, though both are offences of non-cooperation with a public servant."
+        },
+        {
+            "target_section_id": "Section 224",
+            "anchor": "A person threatens a police officer that he will harm the officer's family if the officer registers a complaint against him. What offence is committed?",
+            "positive": "Whoever holds out any threat of injury to any public servant, or to any person in whom he believes that public servant to be interested, for the purpose of inducing that public servant to do any act or forbear or delay to do any act connected with the exercise of his public functions, shall be punished with imprisonment up to two years or fine or both.",
+            "negative": "Whoever voluntarily obstructs any public servant in the discharge of his public functions shall be punished with imprisonment up to three months or fine up to two thousand and five hundred rupees or both."
+        },
+        {
+            "target_section_id": "Section 226",
+            "anchor": "A person threatens to commit suicide unless the police withdraw a case against his son. What offence is committed?",
+            "positive": "Whoever attempts to commit suicide with the intent to compel or restrain any public servant from discharging his official duty shall be punished with simple imprisonment up to one year or fine or both or with community service.",
+            "negative": "Whoever holds out any threat of injury to any public servant for the purpose of inducing that public servant to do or forbear any act connected with his public functions shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "A person gives the police false information that his neighbour has contraband, knowing it to be false. What offence is this?",
+            "positive": "Whoever gives to any public servant information which he knows or believes to be false, intending thereby to cause the public servant to use his lawful power to the injury or annoyance of any person, shall be punished with imprisonment up to one year or fine up to ten thousand rupees or both.",
+            "negative": "Whoever, being legally bound to furnish information to a public servant, furnishes false information — simple imprisonment up to six months or fine up to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "Someone falsely told a Magistrate that a police constable had been guilty of misconduct, knowing this to be false and knowing it would likely cause the Magistrate to dismiss the constable. What offence is this and what is the maximum sentence?",
+            "positive": "This matches Illustration (a) to Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person): 'A informs a Magistrate that Z, a police officer, subordinate to such Magistrate, has been guilty of neglect of duty or misconduct, knowing such information to be false, and knowing it to be likely that the information will cause the Magistrate to dismiss Z. A has committed the offence defined in this section.' The maximum punishment under Section 217 is imprisonment of either description for a term which may extend to one year, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Section 212 (Furnishing false information), Illustration (a), instead covers a landholder who, knowing of a murder on his estate, wilfully misinforms the Magistrate that the death was due to a snakebite — but that offence requires the accused to be legally bound to furnish the information, which is not a requirement under Section 217."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "essential ingredients of Section 217 false information intended to cause injury, with all three illustrations",
+            "positive": "The essential ingredients of Section 217 are: (i) the accused gives information to a public servant which he knows or believes to be false; and (ii) the accused does so intending thereby to cause, or knowing it likely that he will thereby cause, that public servant either (a) to do or omit anything which the public servant ought not to do or omit if the true facts were known to him, or (b) to use his lawful power to the injury or annoyance of any person. Three illustrations are given: (a) falsely informing a Magistrate that a subordinate police officer is guilty of misconduct, intending his dismissal; (b) falsely informing a public servant that a named person has contraband salt in a secret place, knowing it is likely to cause an annoying search of that person's premises; and (c) falsely informing a policeman of an assault and robbery without naming any assailant, but knowing it likely to cause annoying police enquiries and searches in a village. The punishment is imprisonment of either description up to one year, or fine up to ten thousand rupees, or both.",
+            "negative": "The essential ingredients of Section 212 (Furnishing false information) are that the accused is legally bound to furnish information on a subject to a public servant, and furnishes, as true, information he knows or has reason to believe to be false — punishable with up to six months (or up to two years if the information is offence-related)."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "Under Section 217, is it necessary that the person against whom the false information is directed be specifically named, or that actual injury results?",
+            "positive": "No to both. Illustration (c) to Section 217 makes clear that the offence is committed even where 'he does not mention the name of any person as one of his assailants', so long as the accused knows it likely that the false information will cause police enquiries and searches 'to the annoyance of the villagers or some of them' — i.e., a class of unnamed persons suffices. Likewise, the section is framed in terms of intending or knowing it likely to cause the public servant to act to the injury or annoyance of 'any person' — actual realised injury is not made a separate element; what matters is the accused's knowledge that the false information is likely to cause the public servant to act in a way that injures or annoys someone.",
+            "negative": "Section 225 (Threat of injury to induce person to refrain from applying for protection to public servant) requires that the threat of injury be 'to any person' for the purpose of inducing 'that person' to refrain from making a legal application for protection — here the threatened person, though not necessarily named in the charge, must be a specific individual being induced to abstain from seeking protection."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "Distinguish Section 217 (false information intended to cause a public servant to misuse power against someone) from Section 212 (false information furnished when legally bound to do so).",
+            "positive": "Section 212 applies only where the accused was already 'legally bound to furnish information on any subject to any public servant' and, in discharging (or purporting to discharge) that duty, furnishes information as true which he knows or has reason to believe to be false — punishable with up to six months, or up to two years if offence-related. Section 217 has no such precondition of a pre-existing legal duty to inform; it applies whenever a person volunteers or otherwise gives false information to a public servant, knowing or believing it false, with the intent or knowledge that it is likely to cause that public servant to act (or omit to act) to the injury or annoyance of another person — punishable with imprisonment up to one year or fine up to ten thousand rupees or both. Thus Section 217 is broader in who can commit it (anyone, not just those under a legal duty to inform) but narrower in requiring a specific injurious intent or knowledge directed at another person.",
+            "negative": "Section 212 (Furnishing false information) applies where, being legally bound to furnish information on any subject to any public servant, the accused furnishes, as true, information on the subject which he knows or has reason to believe to be false — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both, or up to two years where the information is offence-related."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "A man falsely tells a police officer that he was assaulted and robbed near a particular village, without naming any suspect, but he knows the police are likely to conduct searches in that village causing annoyance to its residents. What offence and maximum punishment apply, with reference to the relevant illustration?",
+            "positive": "This is Illustration (c) to Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person): 'A falsely informs a policeman that he has been assaulted and robbed in the neighbourhood of a particular village. He does not mention the name of any person as one of his assailants, but knows it to be likely that in consequence of this information the police will make enquiries and institute searches in the village to the annoyance of the villagers or some of them. A has committed an offence under this section.' The maximum punishment is imprisonment of either description for a term which may extend to one year, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Section 221 (Obstructing public servant in discharge of public functions) punishes whoever voluntarily obstructs any public servant in the discharge of his public functions with imprisonment up to three months or fine up to two thousand and five hundred rupees or both — a much lower maximum than the one-year imprisonment under Section 217."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "Section 217 BNS bare provision text gives to any public servant information knows or believes to be false intending lawful power injury annoyance illustrations contraband salt",
+            "positive": "**217. False information, with intent to cause public servant to use his lawful power to injury of another person.** Whoever gives to any public servant any information which he knows or believes to be false, intending thereby to cause, or knowing it to be likely that he will thereby cause, such public servant— (a) to do or omit anything which such public servant ought not to do or omit if the true state of facts respecting which such information is given were known by him; or (b) to use the lawful power of such public servant to the injury or annoyance of any person, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both. Illustration (b): A falsely informs a public servant that Z has contraband salt in a secret place, knowing such information to be false, and knowing that it is likely that the consequence of the information will be a search of Z's premises, attended with annoyance to Z. A has committed the offence defined in this section.",
+            "negative": "**218. Resistance to taking of property by lawful authority of a public servant.** Whoever offers any resistance to the taking of any property by the lawful authority of any public servant, knowing or having reason to believe that he is such public servant, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 217",
+            "anchor": "maximum imprisonment for giving false information to cause a public servant to misuse power vs maximum imprisonment for disobeying a lawful order causing danger to life",
+            "positive": "Section 217 (False information, with intent to cause public servant to use his lawful power to injury of another person) carries a maximum punishment of imprisonment of either description for a term which may extend to one year, or fine which may extend to ten thousand rupees, or both.",
+            "negative": "Section 223 (Disobedience to order duly promulgated by public servant), clause (b), carries the same maximum imprisonment term of one year (or fine up to five thousand rupees, or both) where the disobedience causes or tends to cause danger to human life, health or safety, or causes or tends to cause a riot or affray — though its maximum fine (five thousand rupees) is lower than that under Section 217 (ten thousand rupees)."
+        },
+        {
+            "target_section_id": "Section 223",
+            "anchor": "A person knowingly disobeys an order by a Magistrate directing that a religious procession not take place, causing danger of riot. What offence is committed?",
+            "positive": "Whoever, knowing that by an order promulgated by a public servant lawfully empowered to do so he is directed to abstain from a certain act, disobeys such direction, and where such disobedience causes or tends to cause danger to human life, health or safety, or causes or tends to cause a riot or affray, shall be punished with imprisonment up to one year or fine up to five thousand rupees or both.",
+            "negative": "Whoever voluntarily obstructs any public servant in the discharge of his public functions shall be punished with imprisonment up to three months or fine up to two thousand and five hundred rupees or both."
+        },
+        {
+            "target_section_id": "Section 221",
+            "anchor": "What is the punishment for obstructing a public servant in the performance of his public duties?",
+            "positive": "Whoever voluntarily obstructs any public servant in the discharge of his public functions shall be punished with imprisonment up to three months or fine up to two thousand and five hundred rupees or both.",
+            "negative": "Whoever threatens a public servant with injury for the purpose of inducing him to do or forbear any act connected with his public functions shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 225",
+            "anchor": "A landlord threatens a tenant that he will get them killed if they go to the police for protection. What offence is committed?",
+            "positive": "Whoever holds out any threat of injury to any person for the purpose of inducing that person to refrain or desist from making a legal application for protection against any injury to any public servant legally empowered to give such protection, shall be punished with imprisonment up to one year or fine or both.",
+            "negative": "Whoever holds out any threat of injury to any public servant for the purpose of inducing that public servant to do any act connected with his public functions shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "A person refuses to sign a statement he made before a public servant who has authority to require the signature. What offence is committed?",
+            "positive": "Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require it, shall be punished with simple imprisonment up to three months or fine up to three thousand rupees or both.",
+            "negative": "Whoever refuses to answer any question demanded of him by a public servant when legally bound to state the truth shall be punished with simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "After giving my statement to the police investigating officer, I was asked to sign it, but I refused because I felt some of my words had been recorded incorrectly. Have I committed an offence, and what is the punishment?",
+            "positive": "Yes, potentially. Section 215 (Refusing to sign statement) punishes whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both. The section as framed does not carve out an exception merely because the person disputes the accuracy of the recorded statement; the refusal to sign when lawfully required is itself the offence.",
+            "negative": "Section 214 (Refusing to answer public servant authorised to question) instead applies at the earlier stage of the interview — if the person, while being questioned (rather than after a statement was recorded), refuses to answer a question on a subject he is legally bound to address, he is punishable with the higher penalty of simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "essential ingredients of the offence of refusing to sign a statement under Section 215 BNS",
+            "positive": "The essential ingredients of Section 215 are: (i) the accused has made a statement; (ii) a public servant legally competent to require that the accused sign that statement makes such a requirement; and (iii) the accused refuses to sign the statement. Upon proof of these elements, the offence is punishable with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both. This is the lowest maximum punishment among the refusal-based offences in this Chapter (Sections 213, 214 and 215).",
+            "negative": "The essential ingredients of Section 213 (Refusing oath or affirmation when duly required by public servant to make it) are that a public servant legally competent to require it demands that the accused bind himself by an oath or affirmation to state the truth, and the accused refuses — punishable with simple imprisonment up to six months or fine up to five thousand rupees or both, double the maximum imprisonment under Section 215."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "If the public servant requiring the signature was not legally competent to require it — for instance, an officer acting outside his statutory authority — does refusal to sign still attract Section 215?",
+            "positive": "No. Section 215 requires that the demand to sign the statement be made 'by a public servant legally competent to require that he shall sign that statement.' If the public servant making the demand lacked the legal competence to require the signature, a refusal to sign in response to that demand would not constitute the offence under Section 215, as the lawful-competence requirement is an essential ingredient of the section.",
+            "negative": "Similarly, under Section 213 (Refusing oath or affirmation when duly required by public servant to make it), the requirement to bind oneself by oath or affirmation must be made by 'a public servant legally competent to require that he shall so bind himself' for a refusal to attract liability."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "Does Section 215 provide any enhanced punishment if the statement that the person refused to sign was to be used in Court proceedings?",
+            "positive": "No. Section 215 prescribes a single, undifferentiated punishment — simple imprisonment for a term which may extend to three months, or fine which may extend to three thousand rupees, or both — irrespective of whether the statement in question was destined for use in Court or in some other proceeding. Unlike Sections 206, 207, 208 and 210, which contain a separate, higher punishment clause for Court-related matters, Section 215 contains no such bifurcation.",
+            "negative": "Section 208 (Non-attendance in obedience to an order from public servant), by contrast, expressly distinguishes punishment based on forum: clause (a) provides up to one month or fine up to five thousand rupees generally, while clause (b) provides up to six months or fine up to ten thousand rupees where the summons, notice, order or proclamation was to attend in person or by agent in a Court."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "Compare the offence of refusing to sign a recorded statement under Section 215 with the offence of making a false statement on oath under Section 216, in terms of which is more serious and why.",
+            "positive": "Section 215 (Refusing to sign statement) is the least serious of the cooperation-based offences in this Chapter, carrying a maximum of simple imprisonment for three months or fine up to three thousand rupees, because it involves a person's refusal to formally adopt a statement already made — a procedural lapse. Section 216 (False statement on oath or affirmation), by contrast, involves a person who is legally bound by an oath or affirmation actively making a statement that is false and which he knows or believes to be false, or does not believe to be true — a substantive falsehood under solemn obligation — and is punished far more severely, with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. The disparity reflects that active perjury-like conduct is treated as significantly graver than a refusal to formally endorse a recorded statement.",
+            "negative": "Section 216 (False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation) punishes whoever, being legally bound by an oath or affirmation to state the truth on any subject to any public servant or other person authorised by law to administer such oath or affirmation, makes any statement which is false, and which he either knows or believes to be false or does not believe to be true, with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "A shopkeeper gave a statement to a Food Safety Officer about the source of certain adulterated goods, and the officer, who was legally competent to require it, asked the shopkeeper to sign the recorded statement. The shopkeeper refused outright without giving any reason. What is the maximum punishment?",
+            "positive": "By refusing to sign the statement he had made, when required to do so by the Food Safety Officer — a public servant legally competent to require that he sign that statement — the shopkeeper commits the offence under Section 215 (Refusing to sign statement), for which the maximum punishment is simple imprisonment for a term which may extend to three months, or fine which may extend to three thousand rupees, or both.",
+            "negative": "Had the shopkeeper instead refused to answer the Food Safety Officer's questions about the source of the goods in the first place — questions on a subject he was legally bound to state the truth about — the applicable offence would have been Section 214 (Refusing to answer public servant authorised to question), carrying the higher maximum of simple imprisonment up to six months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "Section 215 BNS bare provision text refuses to sign any statement made by him legally competent to require that he shall sign",
+            "positive": "**215. Refusing to sign statement.** Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, shall be punished with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both.",
+            "negative": "**213. Refusing oath or affirmation when duly required by public servant to make it.** Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 215",
+            "anchor": "lowest maximum fine among the oath, question, and signature refusal offences in chapter XIII",
+            "positive": "Among the three refusal-based offences in this Chapter, Section 215 (Refusing to sign statement) carries the lowest maximum punishment: simple imprisonment for a term which may extend to three months, or fine which may extend to three thousand rupees, or both.",
+            "negative": "Section 213 (Refusing oath or affirmation when duly required by public servant to make it) and Section 214 (Refusing to answer public servant authorised to question) both carry the higher maximum punishment of simple imprisonment for a term which may extend to six months, or fine which may extend to five thousand rupees, or both."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 206 – Absconding to avoid service of summons",
+            "section_b": "Section 208 – Non-attendance in obedience to summons",
+            "text_a": "Absconding to avoid being served with a summons — up to one month or fine up to five thousand rupees; if court-related: up to six months or fine up to ten thousand rupees.",
+            "text_b": "Intentionally omitting to attend at the time/place required by a summons — up to one month or fine; if court-related: up to six months or fine up to ten thousand rupees.",
+            "label": "similar",
+            "explanation": "Both offences carry identical penalties and relate to avoiding compliance with process, but Section 206 targets the act of fleeing before service while Section 208 targets the failure to appear after service."
+        },
+        {
+            "section_a": "Section 211 – Omission to give information legally required",
+            "section_b": "Section 212 – Furnishing false information legally required",
+            "text_a": "Intentionally omitting to give notice or information legally required to be given to a public servant — up to one month; if offence-related: up to six months or fine up to ten thousand rupees.",
+            "text_b": "Furnishing false information (as true) to a public servant when legally bound to furnish it — up to six months; if offence-related: up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Both involve failures of the same legal duty to inform, but furnishing false information (active deception) attracts a higher base penalty than mere omission (passive non-disclosure)."
+        },
+        {
+            "section_a": "Section 213 – Refusing oath",
+            "section_b": "Section 214 – Refusing to answer public servant's question",
+            "text_a": "Refusing to take an oath or affirmation when required by a public servant — simple imprisonment up to six months or fine up to five thousand rupees.",
+            "text_b": "Refusing to answer any question demanded by a public servant when legally bound to state the truth — simple imprisonment up to six months or fine up to five thousand rupees.",
+            "label": "similar",
+            "explanation": "Both carry identical penalties and represent different stages of the same refusal to cooperate with official questioning: Section 213 occurs at the beginning (refusing to be sworn); Section 214 occurs during the interview (refusing to answer)."
+        },
+        {
+            "section_a": "Section 221 – Obstructing public servant in public functions",
+            "section_b": "Section 224 – Threatening public servant",
+            "text_a": "Voluntarily obstructing a public servant in discharge of his public functions — up to three months or fine up to two thousand and five hundred rupees.",
+            "text_b": "Threatening a public servant or someone he cares about to induce him to do/omit any act connected with his public functions — up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Both interfere with a public servant's duties; obstruction (Section 221) is a lesser offence (three months) covering any hindering act, while threats (Section 224) are more serious (two years) because they use fear to corrupt official decision-making."
+        },
+        {
+            "section_a": "Section 224 – Threat to public servant",
+            "section_b": "Section 225 – Threat to prevent someone from seeking official protection",
+            "text_a": "Threatening a public servant to induce him to do or omit any act connected with his public functions — imprisonment up to two years or fine or both.",
+            "text_b": "Threatening a person to prevent them from making a legal application for protection to a public servant — imprisonment up to one year or fine or both.",
+            "label": "different",
+            "explanation": "Section 224 targets the public servant directly (higher penalty: two years); Section 225 targets the citizen seeking protection — more indirect coercion, attracting half the penalty (one year)."
+        },
+        {
+            "section_a": "Section 223 – Disobedience to order of public servant",
+            "section_b": "Section 221 – Obstructing public servant",
+            "text_a": "Disobeying a lawfully promulgated order: if causing annoyance: up to six months; if causing danger or riot: up to one year.",
+            "text_b": "Voluntarily obstructing a public servant in the discharge of his public functions — up to three months or fine up to two thousand and five hundred rupees.",
+            "label": "different",
+            "explanation": "Section 223 punishes non-compliance with an existing lawful order (up to one year if dangerous); Section 221 punishes active interference with a public servant while carrying out duties (only three months). Defiance of orders is treated as more serious than simple obstruction."
+        },
+        {
+            "section_a": "Section 217 – False information to public servant to injure another",
+            "section_b": "Section 212 – Furnishing false information (legally bound)",
+            "text_a": "Giving false information to a public servant knowing it to be false, intending to cause the public servant to use lawful power to injure another — imprisonment up to one year or fine up to ten thousand rupees.",
+            "text_b": "Furnishing false information as true when legally bound to furnish it — up to six months; if offence-related: up to two years or fine or both.",
+            "label": "similar",
+            "explanation": "Both criminalise providing false information to public servants but Section 217 targets deliberate false information to weaponise official power against a specific victim; Section 212 applies only where there is an existing legal duty to furnish information."
+        },
+        {
+            "section_a": "Section 226 – Attempt to commit suicide to compel public servant",
+            "section_b": "Section 224 – Threat to public servant",
+            "text_a": "Attempting suicide with intent to compel or restrain a public servant from discharging official duty — simple imprisonment up to one year or fine or community service.",
+            "text_b": "Threatening a public servant with injury to induce him to do or omit acts connected with public functions — imprisonment up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Both are coercive acts directed at public servants, but Section 224 (threatening with external injury) carries a higher maximum (two years) than attempted self-harm under Section 226 (one year), which also offers the alternative of community service."
+        },
+        {
+            "section_a": "Section 206 – Absconding to avoid summons",
+            "section_b": "Section 207 – Preventing service of summons",
+            "text_a": "Absconding to avoid being served — up to one month; if court-related: up to six months.",
+            "text_b": "Intentionally preventing service on self or others, removing affixed notice — up to one month; if court-related: up to six months.",
+            "label": "similar",
+            "explanation": "Both relate to obstructing the execution of legal process with identical penalties; the distinction is method: Section 206 covers evasive flight; Section 207 covers affirmative interference with the service process itself."
+        },
+        {
+            "section_a": "Section 215 – Refusing to sign statement",
+            "section_b": "Section 213 – Refusing to take oath",
+            "text_a": "Refusing to sign a statement made before a public servant — simple imprisonment up to three months or fine up to three thousand rupees.",
+            "text_b": "Refusing to take an oath or affirmation when required by a public servant — simple imprisonment up to six months or fine up to five thousand rupees.",
+            "label": "different",
+            "explanation": "Both are refusal-to-cooperate offences occurring in the same investigation context, but refusing an oath (Section 213) attracts double the imprisonment maximum compared to refusing to sign (Section 215), because taking an oath is a foundational prerequisite to any lawful examination."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What is the difference between absconding to avoid a summons (Section 206) and failing to attend after being served (Section 208)?",
+            "relevant_section": "Section 206 and 208",
+            "relevant_text": "Absconding (S.206): fleeing before the summons is served, to prevent service — up to one month or fine (court-related: up to six months). Non-attendance (S.208): the summons has been served but the person intentionally fails to appear — up to one month or fine (court-related: up to six months). Both attract identical penalties; the acts differ in when the defiance occurs.",
+            "distractor_section": "Section 207",
+            "distractor_text": "Intentionally preventing service of or removing affixed summons/notice — up to one month or fine; court-related: up to six months."
+        },
+        {
+            "query": "Is the punishment higher for actively giving false information or for simply omitting to give required information to a public servant?",
+            "relevant_section": "Section 211 and 212",
+            "relevant_text": "Omitting to give required information (S.211): up to one month in general; up to six months if crime-related. Furnishing false information as true (S.212): up to six months in general; up to two years if crime-related. Active deception attracts higher penalties than passive non-disclosure.",
+            "distractor_section": "Section 217",
+            "distractor_text": "Giving false information to a public servant to weaponise official power against a victim — imprisonment up to one year or fine up to ten thousand rupees."
+        },
+        {
+            "query": "What is the punishment for attempting suicide to stop a police officer from performing his duty?",
+            "relevant_section": "Section 226",
+            "relevant_text": "Whoever attempts to commit suicide with intent to compel or restrain any public servant from discharging his official duty shall be punished with simple imprisonment up to one year or fine or both, or with community service.",
+            "distractor_section": "Section 224",
+            "distractor_text": "Threatening a public servant with injury to induce him to do or omit acts connected with his public functions — imprisonment up to two years or fine or both."
+        },
+        {
+            "query": "What is the difference between threatening a public servant (Section 224) and threatening a victim to stop them from seeking police protection (Section 225)?",
+            "relevant_section": "Section 224 and 225",
+            "relevant_text": "Section 224 (threat to public servant): threatening the officer himself or those he cares about to compel or deter official action — imprisonment up to two years. Section 225 (threat to prevent seeking protection): threatening a citizen to stop them from approaching a public servant for protection — imprisonment up to one year. Section 225 penalises indirect coercion; Section 224 penalises direct coercion of the official.",
+            "distractor_section": "Section 221",
+            "distractor_text": "Voluntarily obstructing a public servant in the discharge of his public functions — imprisonment up to three months or fine."
+        },
+        {
+            "query": "Can a person be punished for disobeying a Magistrate's order even if they did not intend to cause harm?",
+            "relevant_section": "Section 223",
+            "relevant_text": "Yes. Section 223's Explanation provides that it is not necessary that the offender should intend to produce harm or contemplate his disobedience as likely to produce harm. It is sufficient that he knows of the order which he disobeys and that his disobedience produces or is likely to produce harm.",
+            "distractor_section": "Section 221",
+            "distractor_text": "Voluntarily obstructing a public servant in the discharge of his public functions — up to three months or fine."
+        }
+    ]
+}

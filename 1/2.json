@@ -1,0 +1,765 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter II: Of Punishments (Sections 4-13)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 4",
+            "anchor": "What are the punishments that a court can award under the Bharatiya Nyaya Sanhita?",
+            "positive": "The punishments to which offenders are liable under the provisions of this Sanhita are: death; imprisonment for life; imprisonment which is of two descriptions, namely rigorous and simple; forfeiture of property; fine; community service.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute a sentence of imprisonment for life, for imprisonment of either description for a term not exceeding fourteen years."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "Under the BNS, is community service a recognised form of punishment?",
+            "positive": "The punishments to which offenders are liable include community service — a new addition introduced by the Bharatiya Nyaya Sanhita, 2023 for petty offences.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute a sentence of death, for any other punishment provided by this Sanhita."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "List the two descriptions of imprisonment available under the BNS punishment framework.",
+            "positive": "Imprisonment under the BNS is of two descriptions: rigorous imprisonment (with hard labour) and simple imprisonment (without hard labour).",
+            "negative": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the Court may sentence the offender to rigorous imprisonment."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "Is forfeiture of property a possible punishment for offenders under BNS?",
+            "positive": "Yes. Forfeiture of property is one of the punishments to which offenders are liable under the provisions of the Bharatiya Nyaya Sanhita.",
+            "negative": "Whoever is convicted of an offence punishable with fine shall be liable to suffer imprisonment of a certain description for a period proportionate to the amount of fine unpaid."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "A law student wants to know: does the BNS allow a sentence of death as punishment?",
+            "positive": "Yes. Death is the first listed punishment to which offenders are liable under the provisions of the Bharatiya Nyaya Sanhita, 2023.",
+            "negative": "Imprisonment for life under this Sanhita shall be rigorous imprisonment for the remainder of that person's natural life, unless the appropriate Government remits the same."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "What does 'imprisonment for life' mean under the BNS — is it the same as a fixed-term sentence?",
+            "positive": "In every case in which an offence is punishable with imprisonment for life, the Court may sentence the offender to rigorous imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, or to imprisonment of either description for a term not exceeding fourteen years.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute a sentence of imprisonment for life for imprisonment of either description for a term not exceeding fourteen years."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "Can a court, instead of imprisonment for life, award a fixed-term sentence of up to 14 years?",
+            "positive": "Yes. In every case in which an offence is punishable with imprisonment for life, the Court may sentence the offender to imprisonment of either description for a term not exceeding fourteen years.",
+            "negative": "Whoever is convicted of an offence punishable with both imprisonment and fine, and the Court sentences him to fine only, the Court shall record its reasons for the same."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "When a court sentences someone to rigorous imprisonment for life, how long must they serve?",
+            "positive": "Rigorous imprisonment for life shall mean imprisonment for the remainder of that person's natural life.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute a sentence of death for any other punishment provided by this Sanhita."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "Explain the sentencing discretion available to a court when an offence carries imprisonment for life.",
+            "positive": "The Court may sentence to either rigorous imprisonment for life (remainder of natural life) or to imprisonment of either description (rigorous or simple) for a term not exceeding fourteen years.",
+            "negative": "The punishments to which offenders are liable include death; imprisonment for life; imprisonment of two descriptions; forfeiture of property; fine; community service."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "A convict sentenced to 'imprisonment for life' — must they always spend the rest of their natural life in prison?",
+            "positive": "Not necessarily. The Court may sentence to imprisonment for life which means the remainder of natural life, or it may instead impose a fixed term not exceeding fourteen years. Additionally, the appropriate Government may commute the sentence.",
+            "negative": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the Court may impose rigorous imprisonment."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "When a court is empowered to imprison an offender but does not specify whether it is rigorous or simple, what type applies?",
+            "positive": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the Court may sentence the offender to rigorous imprisonment. In other cases, the imprisonment shall be simple.",
+            "negative": "Whoever is convicted of an offence punishable with fine, if fine not paid, the Court may sentence to imprisonment for a term proportionate to the amount of fine."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "Under what circumstances may a court impose rigorous imprisonment under the BNS?",
+            "positive": "A court may impose rigorous imprisonment where an offence is punishable with imprisonment which may extend to three years or upwards. The court has discretion to impose either rigorous or simple imprisonment for such offences.",
+            "negative": "The punishments to which offenders are liable include death; imprisonment for life; imprisonment (rigorous and simple); forfeiture of property; fine; and community service."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "For minor offences carrying imprisonment of less than three years, what type of imprisonment applies by default?",
+            "positive": "For offences punishable with imprisonment of less than three years, imprisonment shall be simple unless the court specifically imposes rigorous imprisonment, which it may do where the law allows it.",
+            "negative": "Imprisonment for life shall mean imprisonment for the remainder of that person's natural life unless the appropriate Government commutes the same."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "A person is convicted but the court wants to impose only a fine. In which cases is this discretion allowed?",
+            "positive": "In every case in which an offence is punishable with both imprisonment and fine, or with both imprisonment and fine or community service, it is competent to the Court to restrict the punishment to a fine or community service.",
+            "negative": "Whoever is convicted of an offence for which a fine may be imposed and has paid the fine, shall not be further imprisoned for the same unless the fine has been remitted."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "Can a court award community service as the sole punishment where both imprisonment and fine are prescribed?",
+            "positive": "Yes. In every case in which an offence is punishable with both imprisonment and fine, it is competent to the Court to restrict the punishment to fine or community service.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute a sentence of death for any other punishment provided by this Sanhita."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "If a convicted person fails to pay the court-imposed fine, what happens?",
+            "positive": "Whoever is convicted of an offence punishable with both imprisonment and fine may be punished with imprisonment in excess of the maximum fixed for the offence if the fine remains unpaid, subject to the proviso that such excess imprisonment shall not exceed one-fourth of the maximum imprisonment provided.",
+            "negative": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the court may impose rigorous imprisonment."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "What is the maximum extra imprisonment a court can award for non-payment of fine?",
+            "positive": "The imprisonment for non-payment of fine shall not exceed one-fourth of the maximum fixed term of imprisonment provided for the offence, and such imprisonment shall be in addition to the substantive sentence.",
+            "negative": "In every case in which an offence is punishable with fine, the offender shall be liable to suffer imprisonment for a term proportionate to the fine unpaid, subject to a prescribed scale."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "How is a court to treat fines when an offence is punishable only with fine (not imprisonment)?",
+            "positive": "Whoever is convicted of an offence punishable with fine only, shall be liable to suffer imprisonment of a certain description for a term which is not in excess of two months when the maximum fine does not exceed fifty rupees, four months when the maximum does not exceed one hundred rupees, and one year in any other case.",
+            "negative": "In every case in which an offence is punishable with both imprisonment and fine, the court may restrict punishment to fine or community service."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "For a fine-only offence where the fine cap is fifty rupees, what is the maximum default imprisonment for non-payment?",
+            "positive": "For a fine-only offence with a maximum fine not exceeding fifty rupees, the maximum imprisonment for non-payment is two months.",
+            "negative": "For non-payment of fine in offences punishable with both imprisonment and fine, the excess imprisonment shall not exceed one-fourth of the maximum fixed term."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "How are fines collected and applied under the BNS?",
+            "positive": "Fines and any default imprisonment are governed by the provisions of this Sanhita, and all property of an offender may be levied to satisfy the fine. The fine shall be applied as directed by the court in cases involving compensation or injury.",
+            "negative": "Whoever is convicted of an offence punishable with both imprisonment and fine may be punished with excess imprisonment for non-payment, not exceeding one-fourth of the maximum term."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "When a court imposes a fine, can it also direct that a portion be paid to the person injured by the offence?",
+            "positive": "Yes. When any fine is imposed under this Sanhita, the whole or any part of it may be applied in or towards the payment to any person of any compensation for any loss or injury caused by the offence.",
+            "negative": "Whoever is convicted of an offence punishable with fine only shall be liable to imprisonment for non-payment subject to the duration scale prescribed."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "A victim suffers injury due to an offence. Can the court direct the fine collected from the convict to go to that victim?",
+            "positive": "Yes. Section 11 empowers the court to apply the whole or any part of the fine towards payment of compensation for any loss or injury caused to the victim by the offence.",
+            "negative": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the court may impose rigorous imprisonment."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "What happens when an offender is sentenced to multiple offences — are the sentences concurrent or consecutive?",
+            "positive": "When a person is convicted at one trial of two or more offences, the Court may sentence him to imprisonment for such offences, to commence the one after the expiration of the other in such order as the Court may direct, unless the Court directs that the sentences shall run concurrently.",
+            "negative": "When any fine is imposed under this Sanhita, the whole or any part of it may be applied towards compensation to any person for loss or injury caused by the offence."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "A judge convicts a person for three offences in one trial. Can the sentences run concurrently?",
+            "positive": "Yes. The Court may direct that the sentences shall run concurrently. However, the aggregate of consecutive sentences must not exceed fourteen years or twice the highest punishment for any single offence, whichever is less.",
+            "negative": "Whoever is convicted of an offence punishable with both imprisonment and fine, the court may restrict punishment to fine only or community service."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "What does 'solitary confinement' mean under the BNS and how long can it last?",
+            "positive": "When any person is convicted of an offence for which imprisonment may be awarded, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole.",
+            "negative": "In every case in which an offence is punishable with imprisonment for life, the Court may sentence to rigorous imprisonment for life or to a fixed term not exceeding fourteen years."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "What is the maximum aggregate period of solitary confinement that a court can award for a long sentence?",
+            "positive": "The solitary confinement must not exceed one month if the term of imprisonment does not exceed six months; two months if it does not exceed one year; and three months in any other case. In no case shall it exceed three months in total.",
+            "negative": "When a person is convicted at one trial of two or more offences, the court may order the sentences to be consecutive or concurrent."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "My neighbour says the new criminal code dropped jail terms for small offences and only allows community work now — is that true?",
+            "positive": "No, that is incorrect. Section 4 of the BNS lists six types of punishment to which offenders are liable: death; imprisonment for life; imprisonment (rigorous or simple); forfeiture of property; fine; and community service. Community service is an additional option, not a replacement for imprisonment.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "Section 4 BNS bare act text - punishments to which offenders are liable",
+            "positive": "Section 4 (Punishments) provides: The punishments to which offenders are liable under the provisions of this Sanhita are— (a) Death; (b) Imprisonment for life; (c) Imprisonment, which is of two descriptions, namely:— (1) Rigorous, that is, with hard labour; (2) Simple; (d) Forfeiture of property; (e) Fine; (f) Community Service.",
+            "negative": "When executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "What are the essential ingredients or components that make up the punishment framework set out in Section 4 of the BNS?",
+            "positive": "Section 4 establishes the exhaustive list of punishments available under the Sanhita, comprising six categories: (a) death, (b) imprisonment for life, (c) imprisonment of two descriptions (rigorous, i.e. with hard labour, and simple), (d) forfeiture of property, (e) fine, and (f) community service.",
+            "negative": "Whoever, having been convicted by a Court in India of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "How does Section 4's list of punishments relate to Section 5's power of the appropriate Government to commute a sentence?",
+            "positive": "Section 4 sets out the punishments to which offenders are liable — death, imprisonment for life, rigorous or simple imprisonment, forfeiture of property, fine, and community service. Section 5 separately empowers the appropriate Government, without the offender's consent, to commute any of these punishments to any other punishment under section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute any punishment under this Sanhita to any other punishment in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+        },
+        {
+            "target_section_id": "Section 4",
+            "anchor": "If a fine-only offence is committed, which clause of Section 4 covers the fine as a punishment, and how does it interact with default-of-payment provisions elsewhere in this Chapter?",
+            "positive": "Clause (e) of Section 4 lists 'Fine' as one of the punishments to which offenders are liable under the Sanhita. Where the amount is not expressed, Section 8(1) provides that the fine to which the offender is liable is unlimited, but shall not be excessive, and Section 8 further governs imprisonment in default of payment of such fine.",
+            "negative": "Where no sum is expressed to which a fine may extend, the amount of fine to which the offender is liable is unlimited, but shall not be excessive."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "The government wants to reduce a convict's death sentence to life imprisonment without asking the convict — is this allowed under the BNS?",
+            "positive": "Yes. Section 5 (Commutation of sentence) provides that the appropriate Government may, without the consent of the offender, commute any punishment under this Sanhita to any other punishment in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "Section 5 BNS commutation of sentence bare text and explanation of 'appropriate Government'",
+            "positive": "Section 5 (Commutation of sentence) states the appropriate Government may, without the consent of the offender, commute any punishment under this Sanhita to any other punishment in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023. The Explanation defines 'appropriate Government' as: (a) the Central Government, where the sentence is a sentence of death or is for an offence against any law relating to a matter to which the executive power of the Union extends; and (b) the Government of the State within which the offender is sentenced, where the sentence (whether of death or not) is for an offence against any law relating to a matter to which the executive power of the State extends.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "What are the essential ingredients of the power of commutation under Section 5 of the BNS?",
+            "positive": "The essential ingredients of Section 5 are: (i) the power to commute vests in the 'appropriate Government'; (ii) commutation may be made without the consent of the offender; (iii) any punishment under the Sanhita may be commuted to any other punishment; and (iv) the commutation must be made in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+            "negative": "The punishments to which offenders are liable under the provisions of this Sanhita are death; imprisonment for life; imprisonment, which is of two descriptions, namely rigorous and simple; forfeiture of property; fine; and community service."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "If a State law's executive power covers an offence, who is the 'appropriate Government' for commuting that sentence — Centre or State?",
+            "positive": "Under the Explanation to Section 5, where the sentence (whether of death or not) is for an offence against any law relating to a matter to which the executive power of the State extends, the 'appropriate Government' is the Government of the State within which the offender is sentenced.",
+            "negative": "In every case in which an offender is punishable with imprisonment which may be of either description, it shall be competent to the Court which sentences such offender to direct in the sentence that such imprisonment shall be wholly rigorous, or that such imprisonment shall be wholly simple, or that any part of such imprisonment shall be rigorous and the rest simple."
+        },
+        {
+            "target_section_id": "Section 5",
+            "anchor": "How does the commutation power under Section 5 differ from the enhanced sentencing power under Section 13 for repeat offenders?",
+            "positive": "Section 5 confers a power of mercy/leniency — the appropriate Government may, without the offender's consent, commute any punishment to a lesser or different punishment under section 474 of the BNSS. Section 13, by contrast, increases exposure for repeat offenders, subjecting a person previously convicted of certain serious offences under Chapter X or XVII to imprisonment for life or up to ten years for a like subsequent offence.",
+            "negative": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "If someone is sentenced to imprisonment for life and a statute requires calculating two-thirds of the sentence served, how many years is that based on?",
+            "positive": "Under Section 6, for the purpose of calculating fractions of terms of punishment, imprisonment for life is reckoned as equivalent to imprisonment for twenty years (unless otherwise provided). So two-thirds of imprisonment for life would be calculated as two-thirds of twenty years.",
+            "negative": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "Section 6 BNS bare act text on fractions of terms of punishment",
+            "positive": "Section 6 (Fractions of terms of punishment) provides: In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute any punishment under this Sanhita to any other punishment in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "What is the essential rule laid down by Section 6 for treating imprisonment for life when a fraction of the sentence must be computed?",
+            "positive": "The essential rule under Section 6 is a deeming fiction: wherever fractions of terms of punishment must be calculated, imprisonment for life is to be treated as equivalent to a term of twenty years' imprisonment, unless some other provision specifically provides otherwise.",
+            "negative": "( _1_ ) Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "Does Section 6's twenty-year equivalence for imprisonment for life override a specific provision elsewhere in the Sanhita that fixes a different equivalence?",
+            "positive": "No. Section 6 itself states the twenty-year equivalence applies 'unless otherwise provided', meaning any other provision of the Sanhita that specifically prescribes a different basis for calculating fractions of a life sentence would prevail over the general twenty-year rule in Section 6.",
+            "negative": "In every case in which an offender is punishable with imprisonment which may be of either description, it shall be competent to the Court which sentences such offender to direct in the sentence that such imprisonment shall be wholly rigorous, or that such imprisonment shall be wholly simple, or that any part of such imprisonment shall be rigorous and the rest simple."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "Distinguish Section 6's twenty-year fiction for imprisonment for life from Section 9's rule on punishing offences made up of several offences.",
+            "positive": "Section 6 deals purely with computation: it deems imprisonment for life equal to twenty years for purposes of calculating fractions of a sentence. Section 9, on the other hand, deals with multiplicity of offences arising from a single act or set of acts, and limits the punishment so that an offender is not punished more than once, or more severely than for the gravest single offence, when one act constitutes several offences.",
+            "negative": "Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "A sentencing order requires the calculation of one-fourth of a life sentence for the purpose of parole eligibility. How should this fraction be computed under the BNS?",
+            "positive": "Per Section 6, imprisonment for life is reckoned as equivalent to imprisonment for twenty years for the purpose of calculating fractions of terms of punishment, unless otherwise provided. Therefore, one-fourth of a life sentence would be computed as one-fourth of twenty years, i.e., five years, absent a contrary specific provision.",
+            "negative": "The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed one-fourth of the term of imprisonment which is the maximum fixed for the offence, if the offence be punishable with imprisonment as well as fine."
+        },
+        {
+            "target_section_id": "Section 6",
+            "anchor": "Why does the BNS need a deeming provision like Section 6 at all, given that 'imprisonment for life' has no fixed numerical term?",
+            "positive": "Because imprisonment for life has no fixed term in years, any statutory or procedural provision that requires a fractional calculation (such as a fraction of the sentence already undergone) cannot operate on it directly. Section 6 resolves this by deeming imprisonment for life to be equivalent to twenty years' imprisonment for the purpose of such fractional calculations, unless otherwise provided.",
+            "negative": "( _4_ ) The imprisonment which the Court imposes in default of payment of a fine or in default of community service may be of any description to which the offender might have been sentenced for the offence."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "I was told my prison sentence is partly hard labour and partly without — can a court actually split a sentence like that?",
+            "positive": "Yes. Under Section 7 (Sentence may be wholly or partly rigorous or simple), in every case in which an offender is punishable with imprisonment which may be of either description, the Court may direct in the sentence that such imprisonment shall be wholly rigorous, or wholly simple, or that any part of such imprisonment shall be rigorous and the rest simple.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "Section 7 BNS bare act text - sentence wholly or partly rigorous or simple",
+            "positive": "Section 7 provides: In every case in which an offender is punishable with imprisonment which may be of either description, it shall be competent to the Court which sentences such offender to direct in the sentence that such imprisonment shall be wholly rigorous, or that such imprisonment shall be wholly simple, or that any part of such imprisonment shall be rigorous and the rest simple.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "What is the essential precondition for a court to exercise the power under Section 7 to split a sentence into rigorous and simple parts?",
+            "positive": "The essential precondition under Section 7 is that the offence must be punishable with 'imprisonment which may be of either description' — that is, the law prescribing the punishment must allow for either rigorous or simple imprisonment. Only then may the Court direct that the sentence be wholly rigorous, wholly simple, or part rigorous and part simple.",
+            "negative": "In every case in which an offence is punishable with both imprisonment and fine, or with both imprisonment and fine or community service, it is competent to the Court to restrict the punishment to a fine or community service."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "If an offence's punishment clause prescribes only simple imprisonment (with no option of rigorous imprisonment), can the court under Section 7 still direct part of the term to be rigorous?",
+            "positive": "No. Section 7 applies only where the offender 'is punishable with imprisonment which may be of either description', i.e. where the law allows a choice between rigorous and simple imprisonment. If the punishment prescribed is simple imprisonment only, the court has no power under Section 7 to direct any part of it to be rigorous.",
+            "negative": "( _5_ ) If the offence is punishable with fine or community service, the imprisonment which the Court imposes in default of payment of the fine or in default of community service shall be simple."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "Compare the discretion given to courts under Section 7 (rigorous/simple split) with the discretion under Section 9 to award solitary confinement.",
+            "positive": "Section 7 gives the Court discretion, at the time of sentencing, to direct whether imprisonment (where the law permits either description) shall be wholly rigorous, wholly simple, or partly each. By contrast, the power to order solitary confinement for portions of a rigorous-imprisonment sentence, subject to a three-month overall cap and a graduated scale, is dealt with separately in the provision on solitary confinement, not in Section 7.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole, according to the following scale."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "A person is sentenced to 5 years' imprisonment under a provision allowing either rigorous or simple imprisonment. Can the court order 3 years rigorous and 2 years simple?",
+            "positive": "Yes. Section 7 expressly permits the Court, where the offence is punishable with imprisonment which may be of either description, to direct that any part of such imprisonment shall be rigorous and the rest simple — so a split such as 3 years rigorous followed by 2 years simple is within the Court's competence.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "How does Section 7's power to mix rigorous and simple imprisonment interact with Section 4's classification of imprisonment into two descriptions?",
+            "positive": "Section 4(c) classifies imprisonment under the Sanhita into two descriptions — rigorous (with hard labour) and simple. Section 7 operationalises this classification at the sentencing stage by permitting the Court, where the law allows either description, to direct that the imprisonment be wholly rigorous, wholly simple, or partly rigorous and partly simple.",
+            "negative": "Imprisonment, which is of two descriptions, namely:— (1) Rigorous, that is, with hard labour; (2) Simple."
+        },
+        {
+            "target_section_id": "Section 7",
+            "anchor": "For sentencing-calculation purposes, if a court directs that a 6-year term of imprisonment under Section 7 be split with one-third rigorous and the remainder simple, how many years would be rigorous?",
+            "positive": "Section 7 permits the Court to direct that any part of the imprisonment be rigorous and the rest simple, without prescribing a fixed ratio — the apportionment is left to the Court's discretion. For a 6-year term, a direction of one-third rigorous would mean 2 years rigorous and the remaining 4 years simple, all within the Court's competence under Section 7.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "A person was sentenced to a fine of Rs 1000 with 4 months' imprisonment in default. They paid Rs 750 after one month. Are they released immediately?",
+            "positive": "Yes. Section 8(6)(b) and its Illustration provide that if, before the expiration of the term of imprisonment fixed in default, such proportion of the fine is paid that the term of imprisonment already suffered is not less than proportional to the part of the fine still unpaid, the imprisonment shall terminate. On the Illustration's own facts, paying Rs 750 of a Rs 1000 fine before the first month expires (or at its expiry) results in A's discharge as soon as the first month is completed.",
+            "negative": "( _3_ ) The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed one-fourth of the term of imprisonment which is the maximum fixed for the offence, if the offence be punishable with imprisonment as well as fine."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "Section 8 BNS bare act text on amount of fine and liability in default of payment",
+            "positive": "Section 8(1) provides: Where no sum is expressed to which a fine may extend, the amount of fine to which the offender is liable is unlimited, but shall not be excessive. Section 8(2) allows the Court, in cases of offences punishable with imprisonment and fine (or fine only), to direct that in default of payment of the fine the offender shall suffer imprisonment for a certain term, in excess of any other imprisonment imposed.",
+            "negative": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "What are the essential limits Section 8 places on imprisonment awarded in default of payment of a fine, both where imprisonment is also prescribed and where the offence is fine-only?",
+            "positive": "Section 8(3) caps default imprisonment, for offences punishable with imprisonment as well as fine, at not exceeding one-fourth of the maximum term of imprisonment fixed for the offence. For offences punishable with fine or community service (and where the default imprisonment must be simple under sub-section (5)), the term must not exceed two months where the fine does not exceed five thousand rupees, four months where it does not exceed ten thousand rupees, and one year in any other case.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "If a fine remains unpaid five years after sentencing, but the offender was also liable to seven years' imprisonment, can the fine still be levied?",
+            "positive": "Yes. Under Section 8(7), the fine, or any part of it which remains unpaid, may be levied at any time within six years after the passing of the sentence; and if, under the sentence, the offender is liable to imprisonment for a longer period than six years, the fine may be levied at any time previous to the expiration of that period. Since seven years exceeds six years, the fine could be levied at any time before the seven-year period expires.",
+            "negative": "( _2_ ) Where — ( a ) anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished... the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "Compare the one-fourth cap on default imprisonment under Section 8(3) (for offences punishable with imprisonment and fine) with the fixed scale under Section 8(5) (for fine-only or community-service offences).",
+            "positive": "Section 8(3) applies where the offence is punishable with imprisonment as well as fine: the default-of-payment imprisonment must not exceed one-fourth of the maximum imprisonment term fixed for the offence. Section 8(5) applies where the offence is punishable with fine or community service (not imprisonment): there, the default imprisonment (which must be simple) is capped on a fixed scale — two months if the fine does not exceed five thousand rupees, four months if it does not exceed ten thousand rupees, and one year in any other case — rather than as a fraction of an imprisonment term.",
+            "negative": "( _1_ ) Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "What happens to the imprisonment imposed in default of payment of a fine once the fine is fully paid or levied by process of law?",
+            "positive": "Under Section 8(6)(a), the imprisonment imposed in default of payment of a fine shall terminate whenever that fine is either paid or levied by process of law.",
+            "negative": "In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "Can the imprisonment a court imposes in default of payment of a fine be of a different description (rigorous vs simple) than the substantive sentence for the offence?",
+            "positive": "Under Section 8(4), the imprisonment which the Court imposes in default of payment of a fine, or in default of community service, may be of any description to which the offender might have been sentenced for the offence — though under sub-section (5), where the offence is punishable with fine or community service only, such default imprisonment must be simple.",
+            "negative": "Imprisonment, which is of two descriptions, namely:— (1) Rigorous, that is, with hard labour; (2) Simple."
+        },
+        {
+            "target_section_id": "Section 8",
+            "anchor": "An offender is convicted of an offence punishable with imprisonment up to 8 years and fine, and is sentenced to 6 years plus a fine. What is the maximum default imprisonment the court can add for non-payment of the fine?",
+            "positive": "Under Section 8(3), the term of imprisonment the Court directs in default of payment of the fine must not exceed one-fourth of the maximum term of imprisonment fixed for the offence — here, one-fourth of 8 years, i.e. 2 years — irrespective of the 6-year substantive sentence actually imposed.",
+            "negative": "( _b_ ) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "A man beat someone fifty times with a stick in one continuous assault. Can he be charged and punished separately for each of the fifty blows?",
+            "positive": "No. Section 9 and its Illustration (a) make clear that although the offender may technically have committed the offence of voluntarily causing hurt both by the whole beating and by each individual blow, he is liable only to one punishment for the whole beating, not fifty separate punishments.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "Section 9 BNS bare act text - limit of punishment of offence made up of several offences",
+            "positive": "Section 9(1) provides: Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided. Section 9(2) further provides that where an act falls within two or more separate definitions of offences, or where several acts which would individually constitute offences combine to constitute a different offence, the offender shall not be punished with a more severe punishment than the Court could award for any one of such offences.",
+            "negative": "In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "What are the two limbs of Section 9(2) that determine when an offender's punishment is capped at the maximum for a single offence?",
+            "positive": "Section 9(2) caps punishment in two situations: (a) where anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished; or (b) where several acts, each of which would by itself constitute an offence, combine when taken together to constitute a different offence. In either case, the offender shall not be punished with a more severe punishment than the Court could award for any one of such offences.",
+            "negative": "When a person is convicted at one trial of two or more offences, the Court may sentence him to imprisonment for such offences, to commence the one after the expiration of the other in such order as the Court may direct, unless the Court directs that the sentences shall run concurrently."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "While A is beating Z, Y intervenes and A deliberately strikes Y too. Does Section 9 limit A's punishment to only one offence in this scenario?",
+            "positive": "No. Illustration (b) to Section 9 clarifies that since the blow given to Y is no part of the act whereby A voluntarily causes hurt to Z, A is liable to one punishment for voluntarily causing hurt to Z, and to another, separate punishment for the blow given to Y. The Section 9(1) limitation applies only to parts of a single offence, not to a distinct act against a different victim.",
+            "negative": "A is sentenced to a fine of one thousand rupees and to four months' imprisonment in default of payment. Here, if seven hundred and fifty rupees of the fine be paid or levied before the expiration of one month of the imprisonment, A will be discharged as soon as the first month has expired."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "Distinguish Section 9's rule on punishing offences made up of several offences from Section 10's rule on doubtful offences.",
+            "positive": "Section 9 addresses the situation where a single act or set of acts actually constitutes multiple offences (or an offence made up of smaller offences), and restricts punishment to that for one offence only. Section 10, by contrast, addresses the situation where the court is certain the accused is guilty of one of several specified offences but is doubtful which one — and directs that, in such a case, the offender be punished for the offence carrying the lowest punishment if the punishments differ.",
+            "negative": "In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "If a single act falls under two separate offence definitions each carrying different maximum sentences, what is the ceiling on the punishment that can be imposed under Section 9?",
+            "positive": "Under Section 9(2), where an act is an offence falling within two or more separate definitions of any law defining or punishing offences, the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences — i.e., the ceiling is the maximum punishment available for whichever single offence the court chooses to sentence under, not the sum or higher of the two.",
+            "negative": "( _3_ ) The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed one-fourth of the term of imprisonment which is the maximum fixed for the offence, if the offence be punishable with imprisonment as well as fine."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "When several individually-criminal acts combine to form one composite offence, does Section 9 allow the court to punish each constituent act separately in addition to the composite offence?",
+            "positive": "No. Section 9(2)(b) provides that where several acts, of which one or more would by itself or themselves constitute an offence, constitute, when combined, a different offence, the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences — meaning the constituent acts cannot each be separately punished on top of the composite offence beyond that ceiling.",
+            "negative": "( _a_ ) a time not exceeding one month if the term of imprisonment shall not exceed six months."
+        },
+        {
+            "target_section_id": "Section 9",
+            "anchor": "If A causes hurt to Z by a single continuous beating consisting of fifty blows, and the offence of voluntarily causing hurt carries a maximum of one year per offence, what is the maximum sentence A faces under Section 9 for this beating, treating each blow as a potential separate offence?",
+            "positive": "Section 9(1), illustrated by the fifty-strokes example, makes clear that although each of the fifty blows might individually amount to the offence of voluntarily causing hurt, A is liable only to one punishment for the whole beating — i.e., the maximum sentence is capped at the punishment for a single offence of voluntarily causing hurt (one year in this hypothetical), not fifty times that amount.",
+            "negative": "In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "The trial court found the accused guilty of either theft or receiving stolen property but couldn't decide which — and the two offences carry different maximum punishments. How should sentencing proceed?",
+            "positive": "Section 10 governs exactly this situation: in all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided, if the same punishment is not provided for all of the offences in question.",
+            "negative": "Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "Section 10 BNS bare act text - punishment of person guilty of one of several offences where it is doubtful of which",
+            "positive": "Section 10 provides: In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all.",
+            "negative": "In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods; and when the imprisonment awarded shall exceed three months, the solitary confinement shall not exceed seven days in any one month of the whole imprisonment awarded."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "What is the essential precondition under Section 10 before the 'lowest punishment' rule applies, and when does that rule not need to be invoked?",
+            "positive": "The essential precondition is that the judgment must find the accused guilty of one of several specified offences, but it must be doubtful which one. The 'lowest punishment' rule under Section 10 applies only if the offences in question do not all carry the same punishment; if the same punishment is provided for all of the alternative offences, there is no need to apply the lowest-punishment rule since the sentence would be identical regardless of which offence is the true one.",
+            "negative": "( _2_ ) Where — ( a ) anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished; or ( b ) several acts, of which one or more than one would by itself or themselves constitute an offence, constitute, when combined, a different offence, the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "If a judgment specifies that the accused is guilty of either offence X (punishable with up to 7 years) or offence Y (punishable with up to 3 years), but the court cannot determine which, what is the maximum sentence permissible under Section 10?",
+            "positive": "Section 10 requires that, where it is doubtful which of the specified offences the accused is guilty of and the offences do not carry the same punishment, the offender be punished for the offence for which the lowest punishment is provided. Here, offence Y carries the lower maximum (3 years), so the sentence must be fixed by reference to offence Y's punishment, not offence X's higher maximum.",
+            "negative": "When a person is convicted at one trial of two or more offences, the Court may sentence him to imprisonment for such offences, to commence the one after the expiration of the other in such order as the Court may direct, unless the Court directs that the sentences shall run concurrently."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "Distinguish Section 10 (doubtful which of several offences) from Section 9 (offence made up of several offences) — both seem to limit punishment, but on what different bases?",
+            "positive": "Section 9 limits punishment where a single act or composite offence is technically made up of, or overlaps with, multiple offence definitions — the offender is punished for only one of them, capped at the severest single-offence maximum. Section 10 instead addresses evidentiary uncertainty: the court is satisfied the accused committed one of several distinctly specified offences but cannot determine which, and in that case the lowest-punishment offence governs sentencing (if punishments differ).",
+            "negative": "( _1_ ) Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "A practitioner is researching the BNS equivalent of the old IPC provision dealing with a judgment that is uncertain as to which of several offences the accused committed. Which section should they look at, and what does it say about sentencing?",
+            "positive": "Section 10 of the BNS, titled 'Punishment of person guilty of one of several offences, judgment stating that it is doubtful of which', provides that in such cases the offender shall be punished for the offence for which the lowest punishment is provided, if the same punishment is not provided for all the offences specified in the judgment.",
+            "negative": "( _c_ ) a time not exceeding three months if the term of imprisonment shall exceed one year."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "Does Section 10's 'lowest punishment' rule apply if all the alternative offences specified in the judgment carry an identical punishment?",
+            "positive": "The text of Section 10 ties the lowest-punishment rule to the condition 'if the same punishment is not provided for all'. Where all the specified alternative offences carry the same punishment, that condition is not triggered in the same way, since there would be no differential to resolve — the offender would simply receive the punishment common to all of them.",
+            "negative": "( _2_ ) Where — ( a ) anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished... the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "How does the BNS's Section 10 rule for doubtful offences interact with Section 6's twenty-year equivalence for imprisonment for life, if one of the doubtful offences carries a life sentence and the other a fixed term?",
+            "positive": "If, under Section 10, the offence carrying the lowest punishment is the one with the fixed term (and that is lower than the equivalent of imprisonment for life), the offender would be sentenced under that lower fixed-term offence. Section 6 would only become relevant if a fractional calculation of a life sentence were separately required — for instance, if the life-sentence offence were the one selected and a fraction of that term needed to be computed, in which case Section 6 deems imprisonment for life to be twenty years for that calculation.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 10",
+            "anchor": "A judgment finds the accused guilty of either offence P (maximum 2 years' imprisonment) or offence Q (maximum 2 years' imprisonment and a fine), but it is doubtful which. Does Section 10's lowest-punishment rule require the court to pick the lesser of these two punishments?",
+            "positive": "Section 10's lowest-punishment rule applies 'if the same punishment is not provided for all' the specified offences. Here, offences P and Q both carry a maximum of 2 years' imprisonment, though Q additionally carries a fine — so they are not identical punishments. In sentencing under Section 10, the court would be guided towards the offence (P) for which the lower overall punishment (without the additional fine) is provided, since the punishments for P and Q are not the same.",
+            "negative": "( _2_ ) Where — ( a ) anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished; or ( b ) several acts, of which one or more than one would by itself or themselves constitute an offence, constitute, when combined, a different offence, the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "Can a convict serving a 5-year rigorous imprisonment sentence also be placed in solitary confinement, and if so for how long?",
+            "positive": "Yes. Section 11 (Solitary confinement) provides that whenever any person is convicted of an offence for which the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender be kept in solitary confinement for any portion or portions of the imprisonment, not exceeding three months in the whole. Since the term here (5 years) exceeds one year, clause (c) of the scale applies, allowing up to three months of solitary confinement.",
+            "negative": "In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods; and when the imprisonment awarded shall exceed three months, the solitary confinement shall not exceed seven days in any one month of the whole imprisonment awarded."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "Section 11 BNS bare act text and scale for solitary confinement",
+            "positive": "Section 11 (Solitary confinement) provides that whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole, according to the following scale: (a) a time not exceeding one month if the term of imprisonment shall not exceed six months; (b) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year; (c) a time not exceeding three months if the term of imprisonment shall exceed one year.",
+            "negative": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "What is the essential precondition for a court to order solitary confinement under Section 11, and what is the absolute outer limit regardless of sentence length?",
+            "positive": "The essential precondition under Section 11 is that the person must be convicted of an offence for which the Court has the power to sentence him to rigorous imprisonment. Regardless of how long the rigorous imprisonment term is, the solitary confinement portion ordered by the Court must not exceed three months in the whole — this is the absolute outer limit set by Section 11, further graduated by the scale based on the length of the imprisonment term.",
+            "negative": "( _3_ ) The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed one-fourth of the term of imprisonment which is the maximum fixed for the offence, if the offence be punishable with imprisonment as well as fine."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "For a term of imprisonment of exactly nine months, which clause of Section 11's scale governs the maximum solitary confinement, and what is that maximum?",
+            "positive": "A term of nine months exceeds six months but does not exceed one year, so clause (b) of the Section 11 scale applies: a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year. Hence the maximum solitary confinement permissible is two months.",
+            "negative": "( _a_ ) a time not exceeding one month if the term of imprisonment shall not exceed six months."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "Distinguish the role of Section 11 (which authorises solitary confinement and sets its overall cap based on sentence length) from Section 12 (which governs how that confinement is actually executed).",
+            "positive": "Section 11 grants the Court the power, at sentencing, to order solitary confinement for a convict liable to rigorous imprisonment, and fixes the maximum aggregate duration (up to three months, graduated by a scale depending on the length of the imprisonment term). Section 12 (Limit of solitary confinement), by contrast, governs how that ordered confinement is carried out in practice — providing that it shall not exceed fourteen days at a time, with intervals of equal duration, and where the total imprisonment exceeds three months, the solitary confinement shall not exceed seven days in any one month of the imprisonment, again with intervals.",
+            "negative": "In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods; and when the imprisonment awarded shall exceed three months, the solitary confinement shall not exceed seven days in any one month of the whole imprisonment awarded, with intervals between the periods of solitary confinement of not less duration than such periods."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "A person is sentenced to six months' rigorous imprisonment exactly. Under Section 11's scale, what is the maximum solitary confinement that may be ordered?",
+            "positive": "Under clause (a) of the Section 11 scale, where the term of imprisonment shall not exceed six months, the Court may order solitary confinement for a time not exceeding one month. Since the sentence here is exactly six months (not exceeding six months), the maximum permissible solitary confinement is one month.",
+            "negative": "( _b_ ) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "Can solitary confinement under Section 11 be ordered for an offender sentenced only to simple imprisonment, with no element of rigorous imprisonment?",
+            "positive": "No. Section 11 applies 'whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment'. If the offence does not carry the possibility of rigorous imprisonment — i.e., only simple imprisonment is available — the precondition for invoking Section 11's solitary confinement power is not met.",
+            "negative": "Imprisonment, which is of two descriptions, namely:— (1) Rigorous, that is, with hard labour; (2) Simple."
+        },
+        {
+            "target_section_id": "Section 11",
+            "anchor": "A person is sentenced to fourteen months' rigorous imprisonment. Calculate the maximum solitary confinement permissible under Section 11's scale, and identify which clause applies.",
+            "positive": "Since fourteen months exceeds one year, clause (c) of the Section 11 scale applies: a time not exceeding three months if the term of imprisonment shall exceed one year. The maximum solitary confinement permissible is therefore three months — the overall outer limit fixed by Section 11.",
+            "negative": "( _b_ ) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "A judge ordered three months of solitary confinement to be served continuously in one stretch — is that lawful?",
+            "positive": "No. Section 12 (Limit of solitary confinement) provides that in executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between periods of solitary confinement of not less duration than such periods. A continuous three-month stretch would violate this fourteen-day-at-a-time limit and the requirement of intervening breaks.",
+            "negative": "( _c_ ) a time not exceeding three months if the term of imprisonment shall exceed one year."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "Section 12 BNS bare act text - limit of solitary confinement in execution",
+            "positive": "Section 12 (Limit of solitary confinement) provides: In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods; and when the imprisonment awarded shall exceed three months, the solitary confinement shall not exceed seven days in any one month of the whole imprisonment awarded, with intervals between the periods of solitary confinement of not less duration than such periods.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole, according to the following scale."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "What are the two distinct numerical caps imposed by Section 12 on the execution of solitary confinement, and when does the second cap apply?",
+            "positive": "Section 12 imposes: (i) a cap of fourteen days at a time for any single spell of solitary confinement, with intervals between spells of not less duration than the spells themselves; and (ii) where the total imprisonment awarded exceeds three months, an additional cap that solitary confinement shall not exceed seven days in any one month of the whole imprisonment, again with intervening intervals of not less duration. The seven-days-per-month cap applies only when the total imprisonment sentence exceeds three months.",
+            "negative": "( _b_ ) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "If an offender's total imprisonment term is two months (i.e., does not exceed three months), does the 'seven days per month' cap under Section 12 apply to any solitary confinement ordered?",
+            "positive": "No, not as a separate cap. Section 12's seven-days-per-month limitation applies specifically 'when the imprisonment awarded shall exceed three months'. For a two-month sentence, that condition is not met, so only the general fourteen-days-at-a-time limit (with appropriate intervals) governs the execution of any solitary confinement ordered under Section 11.",
+            "negative": "( _a_ ) a time not exceeding one month if the term of imprisonment shall not exceed six months."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "How do the 'intervals' requirements under Section 12 work — must the gap between two spells of solitary confinement be of a specific minimum length?",
+            "positive": "Yes. Section 12 requires that between periods of solitary confinement there must be intervals 'of not less duration than such periods' — meaning the gap between two spells of solitary confinement must be at least as long as the preceding spell itself. This requirement applies both to the fourteen-days-at-a-time limit and to the seven-days-per-month limit for sentences exceeding three months.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "An offender is serving a four-month rigorous imprisonment sentence with solitary confinement ordered under Section 11. How much solitary confinement can be executed in any single month, per Section 12?",
+            "positive": "Since the imprisonment awarded (four months) exceeds three months, Section 12 caps the solitary confinement at not exceeding seven days in any one month of the whole imprisonment awarded, in addition to the general requirement that no single spell of solitary confinement exceed fourteen days at a time, with intervals of not less duration than such periods between spells.",
+            "negative": "( _c_ ) a time not exceeding three months if the term of imprisonment shall exceed one year."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "Distinguish the overall three-month cap on solitary confinement (set when the sentence is awarded) from the execution-stage limits in Section 12.",
+            "positive": "The overall three-month aggregate cap on solitary confinement, graduated by a scale depending on the length of the rigorous imprisonment term, is fixed at the sentencing stage under Section 11. Section 12 separately governs how that ordered confinement (up to the Section 11 cap) is actually carried out — limiting any single spell to fourteen days with equal intervening intervals, and, for sentences exceeding three months, additionally capping solitary confinement to seven days per month of the total imprisonment, again with intervals.",
+            "negative": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole, according to the following scale: (a) a time not exceeding one month if the term of imprisonment shall not exceed six months; (b) a time not exceeding two months if the term of imprisonment shall exceed six months and shall not exceed one year; (c) a time not exceeding three months if the term of imprisonment shall exceed one year."
+        },
+        {
+            "target_section_id": "Section 12",
+            "anchor": "A court orders the maximum three months of solitary confinement (under Section 11's clause (c) scale) for a person serving a two-year rigorous imprisonment sentence. How should this be scheduled under Section 12's execution limits?",
+            "positive": "Under Section 12, since the total imprisonment (two years) exceeds three months, the solitary confinement must be executed in spells not exceeding seven days in any one month of the whole imprisonment, with each spell not exceeding fourteen days at a time and separated by intervals of not less duration than the preceding spell. The full three-month allotment ordered under Section 11 would thus be spread across multiple months in compliance with these execution limits, rather than served as a single continuous block.",
+            "negative": "( _c_ ) a time not exceeding three months if the term of imprisonment shall exceed one year."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "A man previously convicted of an offence under Chapter XVII (offences against property) with a 5-year sentence is now convicted again of a similar offence under Chapter XVII carrying a similar term. What enhanced punishment can be imposed?",
+            "positive": "Section 13 (Enhanced punishment for certain offences after previous conviction) provides that whoever, having been convicted by a Court in India of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years. Since the prior conviction carried a 5-year (i.e., three years or upwards) sentence under Chapter XVII and the new offence is similarly punishable, the enhanced punishment of life imprisonment or up to ten years' imprisonment applies.",
+            "negative": "Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "Section 13 BNS bare act text - enhanced punishment for certain offences after previous conviction",
+            "positive": "Section 13 (Enhanced punishment for certain offences after previous conviction) provides: Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years.",
+            "negative": "The appropriate Government may, without the consent of the offender, commute any punishment under this Sanhita to any other punishment in accordance with section 474 of the Bharatiya Nagarik Suraksha Sanhita, 2023."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "What are the essential ingredients that must be satisfied for the enhanced punishment under Section 13 to apply to a repeat offender?",
+            "positive": "The essential ingredients of Section 13 are: (i) the person must have been previously convicted by a Court in India; (ii) the prior conviction must be for an offence punishable under Chapter X or Chapter XVII of the Sanhita; (iii) that prior offence must have been punishable with imprisonment of either description for a term of three years or upwards; and (iv) the person must subsequently be found guilty of an offence punishable under either of those same Chapters with 'like imprisonment for the like term' (i.e., a similarly serious offence under Chapter X or XVII). If all these conditions are met, the subsequent offence attracts imprisonment for life, or imprisonment of either description for a term which may extend to ten years.",
+            "negative": "( _3_ ) The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed one-fourth of the term of imprisonment which is the maximum fixed for the offence, if the offence be punishable with imprisonment as well as fine."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "If a person's first conviction under Chapter XVII carried only a 2-year sentence, can a subsequent similar offence still attract the enhanced punishment under Section 13?",
+            "positive": "No. Section 13 requires that the prior conviction be for an offence punishable under Chapter X or Chapter XVII 'with imprisonment of either description for a term of three years or upwards'. A prior offence carrying only a 2-year term does not meet this threshold, so the enhanced punishment (imprisonment for life or up to ten years) under Section 13 would not be triggered merely by a subsequent similar offence.",
+            "negative": "( _a_ ) a time not exceeding one month if the term of imprisonment shall not exceed six months."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "Compare the punishment ceiling under Section 13 for repeat offenders (imprisonment for life or up to ten years) with the maximum term contemplated by Section 6's twenty-year equivalence for imprisonment for life.",
+            "positive": "Section 13 prescribes that a qualifying repeat offender 'shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years' — giving the court a choice between life imprisonment and a fixed term capped at ten years. Section 6, separately, provides that for the purpose of calculating fractions of terms of punishment, imprisonment for life is reckoned as equivalent to imprisonment for twenty years unless otherwise provided — a computational rule that would apply if any fraction of the life-imprisonment alternative under Section 13 needed to be calculated.",
+            "negative": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "Does Section 13's enhanced punishment apply if the prior conviction was under Chapter X or XVII but the subsequent offence is under a completely different Chapter of the BNS?",
+            "positive": "No. Section 13 requires that the subsequent offence also be 'punishable under either of those Chapters' — i.e., Chapter X or Chapter XVII — 'with like imprisonment for the like term' as the prior offence. If the subsequent offence falls outside Chapters X and XVII, the enhanced punishment under Section 13 does not apply, regardless of the nature of the prior conviction.",
+            "negative": "( _2_ ) Where — ( a ) anything is an offence falling within two or more separate definitions of any law in force for the time being by which offences are defined or punished; or ( b ) several acts, of which one or more than one would by itself or themselves constitute an offence, constitute, when combined, a different offence, the offender shall not be punished with a more severe punishment than the Court which tries him could award for any one of such offences."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "A repeat offender qualifies for enhanced punishment under Section 13. If the court chooses the fixed-term option rather than life imprisonment, what is the maximum sentencing range it can impose?",
+            "positive": "Under Section 13, where the court opts for the fixed-term alternative rather than imprisonment for life, it may impose 'imprisonment of either description' — i.e., rigorous or simple — 'for a term which may extend to ten years'. Ten years is therefore the statutory ceiling for the fixed-term option under Section 13.",
+            "negative": "Yes. In every case in which an offence is punishable with both imprisonment and fine, it is competent to the Court to restrict the punishment to fine or community service."
+        },
+        {
+            "target_section_id": "Section 13",
+            "anchor": "A practitioner is researching the BNS provision corresponding to the old 'habitual offender' enhanced sentencing rule for property and economic offences. Which section applies and what is its scope?",
+            "positive": "Section 13, titled 'Enhanced punishment for certain offences after previous conviction', applies where a person, having been convicted by a Court in India of an offence punishable under Chapter X (Of Offences Against Public Tranquillity) or Chapter XVII (Of Offences Against Property) of the Sanhita with imprisonment of either description for a term of three years or upwards, is subsequently found guilty of an offence punishable under either of those Chapters with like imprisonment for the like term. The subsequent offence then attracts imprisonment for life, or imprisonment of either description for a term which may extend to ten years.",
+            "negative": "In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 4 – Punishments",
+            "section_b": "Section 5 – Sentence of imprisonment for life",
+            "text_a": "The punishments to which offenders are liable under the provisions of this Sanhita are death; imprisonment for life; rigorous imprisonment; simple imprisonment; forfeiture of property; fine; and community service.",
+            "text_b": "In every case in which an offence is punishable with imprisonment for life, the Court may sentence the offender to rigorous imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, or to imprisonment of either description for a term not exceeding fourteen years.",
+            "label": "different",
+            "explanation": "Section 4 lists all available punishments while Section 5 specifically defines the scope and sentencing options when 'imprisonment for life' is the prescribed punishment."
+        },
+        {
+            "section_a": "Section 6 – Rigorous vs Simple",
+            "section_b": "Section 5 – Imprisonment for life",
+            "text_a": "In every case in which an offence is punishable with imprisonment which may extend to three years or upwards, the Court may sentence the offender to rigorous imprisonment; and in other cases the imprisonment shall be simple.",
+            "text_b": "Rigorous imprisonment for life shall mean imprisonment for the remainder of that person's natural life.",
+            "label": "different",
+            "explanation": "Section 6 governs choice between rigorous and simple imprisonment for fixed-term sentences; Section 5 defines the nature and duration of imprisonment for life."
+        },
+        {
+            "section_a": "Section 8 – Fine default imprisonment (both imprisonment and fine offences)",
+            "section_b": "Section 9 – Fine default imprisonment (fine-only offences)",
+            "text_a": "When convicted of an offence punishable with imprisonment and fine, if the fine is unpaid, the offender may be sentenced to additional imprisonment not exceeding one-fourth of the maximum term provided for the offence.",
+            "text_b": "When convicted of an offence punishable with fine only, imprisonment for non-payment shall not exceed two months (fine cap ≤ ₹50), four months (fine cap ≤ ₹100), or one year in any other case.",
+            "label": "different",
+            "explanation": "Both sections deal with default imprisonment for non-payment of fines but Section 8 applies where both imprisonment and fine are prescribed, while Section 9 applies where only a fine is prescribed."
+        },
+        {
+            "section_a": "Section 11 – Compensation from fine",
+            "section_b": "Section 10 – Levy of fine",
+            "text_a": "When any fine is imposed under this Sanhita, the whole or any part of it may be applied towards payment of compensation for any loss or injury caused by the offence.",
+            "text_b": "Fines under this Sanhita shall be levied from the offender's property, and a warrant for levy may be issued accordingly.",
+            "label": "different",
+            "explanation": "Section 10 concerns the mechanism for collecting fines; Section 11 concerns how collected fines may be applied for victim compensation."
+        },
+        {
+            "section_a": "Section 12 – Sentence in cases of conviction of several offences",
+            "section_b": "Section 13 – Solitary confinement",
+            "text_a": "When a person is convicted at one trial of two or more offences, the Court may direct that the sentences run consecutively or concurrently, subject to the aggregate not exceeding fourteen years.",
+            "text_b": "Where an offender is sentenced to imprisonment, the court may in addition order solitary confinement not exceeding three months in total.",
+            "label": "different",
+            "explanation": "Section 12 addresses how multiple sentences from one trial are structured; Section 13 deals with the special condition of solitary confinement added to a sentence."
+        },
+        {
+            "section_a": "Section 7 – Limit of punishment where one offence is punishable with fine and imprisonment",
+            "section_b": "Section 4 – Punishments (listing)",
+            "text_a": "In every case in which an offence is punishable with both imprisonment and fine, the Court may restrict the punishment to fine or community service.",
+            "text_b": "The punishments to which offenders are liable are: death; imprisonment for life; rigorous and simple imprisonment; forfeiture of property; fine; community service.",
+            "label": "different",
+            "explanation": "Section 4 enumerates all punishment types; Section 7 grants courts discretion to restrict punishment to only fine or community service when both imprisonment and fine are prescribed."
+        },
+        {
+            "section_a": "Section 5 – Sentence of imprisonment for life",
+            "section_b": "Section 12 – Sentence in cases of conviction of several offences",
+            "text_a": "Rigorous imprisonment for life means imprisonment for the remainder of that person's natural life; the court may also impose a fixed term not exceeding fourteen years.",
+            "text_b": "When a person is convicted at one trial of two or more offences, aggregate consecutive sentences shall not exceed fourteen years or twice the highest single-offence maximum, whichever is less.",
+            "label": "different",
+            "explanation": "Both sections involve the figure of fourteen years but in different contexts: Section 5 limits discretion in life-imprisonment cases while Section 12 caps aggregate consecutive sentences."
+        },
+        {
+            "section_a": "Section 13 – Solitary confinement",
+            "section_b": "Section 6 – Sentence of rigorous imprisonment",
+            "text_a": "When a person is sentenced to rigorous imprisonment, the Court may order solitary confinement for any portion thereof, not exceeding three months in total.",
+            "text_b": "In cases where an offence is punishable with imprisonment extending to three years or more, the court may impose rigorous imprisonment; otherwise the imprisonment is simple.",
+            "label": "different",
+            "explanation": "Section 6 determines the type of imprisonment (rigorous vs. simple); Section 13 provides for an additional condition — solitary confinement — within a sentence already determined to be rigorous."
+        },
+        {
+            "section_a": "Section 9 – Scale of imprisonment for fine-only offences",
+            "section_b": "Section 11 – Compensation from fine",
+            "text_a": "For an offence punishable with fine only, imprisonment for default shall not exceed two months (fine ≤ ₹50), four months (fine ≤ ₹100), or one year in any other case.",
+            "text_b": "The Court may direct that the whole or part of any fine imposed be paid to any person as compensation for loss or injury caused by the offence.",
+            "label": "different",
+            "explanation": "Section 9 deals with converting unpaid fines into imprisonment; Section 11 deals with directing collected fines as compensation to victims."
+        },
+        {
+            "section_a": "Section 4 – Punishments (community service)",
+            "section_b": "Section 7 – Court's power to restrict to community service",
+            "text_a": "Community service is one of the recognised punishments to which offenders are liable under the Bharatiya Nyaya Sanhita, 2023.",
+            "text_b": "In every case in which an offence is punishable with both imprisonment and fine, the Court may restrict the punishment to fine or community service.",
+            "label": "similar",
+            "explanation": "Both are closely related: Section 4 introduces community service as a punishment type while Section 7 operationalises how a court may exercise discretion to award it."
+        },
+        {
+            "section_a": "Section 10 – Punishment of person guilty of one of several offences, doubtful which",
+            "section_b": "Section 9 – Limit of punishment of offence made up of several offences",
+            "text_a": "In all cases in which judgment is given that a person is guilty of one of several offences specified in the judgment, but that it is doubtful of which of these offences he is guilty, the offender shall be punished for the offence for which the lowest punishment is provided if the same punishment is not provided for all.",
+            "text_b": "Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided.",
+            "label": "different",
+            "explanation": "Section 9 limits punishment where a single act amounts to multiple offences or offence-definitions, capping the sentence at the maximum for one offence. Section 10 instead addresses evidentiary doubt about which of several specified offences was committed, directing that the offence carrying the lowest punishment governs sentencing if the punishments differ."
+        },
+        {
+            "section_a": "Section 13 – Enhanced punishment for certain offences after previous conviction",
+            "section_b": "Section 4 – Punishments (listing)",
+            "text_a": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years.",
+            "text_b": "The punishments to which offenders are liable under the provisions of this Sanhita are death; imprisonment for life; imprisonment, which is of two descriptions, namely rigorous and simple; forfeiture of property; fine; community service.",
+            "label": "different",
+            "explanation": "Section 4 is the general enumeration of punishment types available under the Sanhita; Section 13 is a specific enhancement provision that increases the punishment exposure (to life imprisonment or up to ten years) for repeat offenders under Chapter X or XVII."
+        },
+        {
+            "section_a": "Section 11 – Solitary confinement (scale at sentencing)",
+            "section_b": "Section 12 – Limit of solitary confinement (execution)",
+            "text_a": "Whenever any person is convicted of an offence for which under this Sanhita the Court has power to sentence him to rigorous imprisonment, the Court may, by its sentence, order that the offender shall be kept in solitary confinement for any portion or portions of the imprisonment to which he is sentenced, not exceeding three months in the whole, according to a scale based on the length of the imprisonment term.",
+            "text_b": "In executing a sentence of solitary confinement, such confinement shall in no case exceed fourteen days at a time, with intervals between the periods of solitary confinement of not less duration than such periods; and when the imprisonment awarded shall exceed three months, the solitary confinement shall not exceed seven days in any one month of the whole imprisonment awarded.",
+            "label": "similar",
+            "explanation": "Both sections govern solitary confinement and are frequently confused: Section 11 fixes the overall cap (up to three months) that a court may impose at sentencing based on a graduated scale, while Section 12 governs how that confinement must actually be executed (fourteen days at a time with intervals, and a seven-day-per-month sub-cap for longer sentences)."
+        },
+        {
+            "section_a": "Section 6 – Fractions of terms of punishment",
+            "section_b": "Section 13 – Enhanced punishment after previous conviction",
+            "text_a": "In calculating fractions of terms of punishment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years unless otherwise provided.",
+            "text_b": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years.",
+            "label": "different",
+            "explanation": "Section 6 is a general computational rule for converting imprisonment for life into a numerical equivalent (twenty years) when fractions of a sentence must be calculated. Section 13 is a substantive sentencing-enhancement provision for repeat offenders under Chapters X and XVII, offering imprisonment for life or up to ten years as alternatives, unrelated to fraction calculations."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What are all the types of punishment available under the BNS?",
+            "relevant_section": "Section 4",
+            "relevant_text": "The punishments to which offenders are liable under this Sanhita are death; imprisonment for life; rigorous and simple imprisonment; forfeiture of property; fine; community service.",
+            "distractor_section": "Section 5",
+            "distractor_text": "In every case in which an offence is punishable with imprisonment for life, the Court may sentence the offender to rigorous imprisonment for life (remainder of natural life) or to a fixed term not exceeding fourteen years."
+        },
+        {
+            "query": "Can a court reduce a life sentence to fourteen years imprisonment?",
+            "relevant_section": "Section 5",
+            "relevant_text": "In every case in which an offence is punishable with imprisonment for life, the Court may sentence to rigorous imprisonment for life, which means imprisonment for the remainder of natural life, or to imprisonment of either description for a term not exceeding fourteen years.",
+            "distractor_section": "Section 12",
+            "distractor_text": "When a person is convicted at one trial of two or more offences, aggregate consecutive sentences shall not exceed fourteen years or twice the highest single-offence maximum."
+        },
+        {
+            "query": "When is rigorous imprisonment mandatory versus simple?",
+            "relevant_section": "Section 6",
+            "relevant_text": "Where an offence is punishable with imprisonment extending to three years or upwards, the court may impose rigorous imprisonment. In other cases the imprisonment shall be simple.",
+            "distractor_section": "Section 5",
+            "distractor_text": "In every case punishable with imprisonment for life the Court may sentence to rigorous imprisonment for life meaning remainder of natural life."
+        },
+        {
+            "query": "What is the extra imprisonment for not paying a fine where both prison and fine were awarded?",
+            "relevant_section": "Section 8",
+            "relevant_text": "Where an offence is punishable with both imprisonment and fine, and fine is unpaid, additional imprisonment shall not exceed one-fourth of the maximum fixed term.",
+            "distractor_section": "Section 9",
+            "distractor_text": "For fine-only offences the default imprisonment is two months (fine cap ≤ ₹50), four months (fine cap ≤ ₹100), or one year in any other case."
+        },
+        {
+            "query": "Can a court direct fine money to compensate the victim?",
+            "relevant_section": "Section 11",
+            "relevant_text": "When any fine is imposed, the whole or any part of it may be applied towards payment of compensation to any person for any loss or injury caused by the offence.",
+            "distractor_section": "Section 10",
+            "distractor_text": "Fines shall be levied from the property of the offender and a warrant for levy may be issued."
+        },
+        {
+            "query": "If someone previously convicted of a serious property offence with a three-year-plus sentence commits a similar offence again, what enhanced punishment can they face?",
+            "relevant_section": "Section 13",
+            "relevant_text": "Whoever, having been convicted by a Court in India, of an offence punishable under Chapter X or Chapter XVII of this Sanhita with imprisonment of either description for a term of three years or upwards, shall be guilty of any offence punishable under either of those Chapters with like imprisonment for the like term, shall be subject for every such subsequent offence to imprisonment for life, or to imprisonment of either description for a term which may extend to ten years.",
+            "distractor_section": "Section 9",
+            "distractor_text": "Where anything which is an offence is made up of parts, any of which parts is itself an offence, the offender shall not be punished with the punishment of more than one of such his offences, unless it be so expressly provided."
+        }
+    ]
+}

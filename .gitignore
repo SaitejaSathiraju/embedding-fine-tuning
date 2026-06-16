@@ -1,0 +1,21 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Model weights — too large for git (use HuggingFace Hub / releases instead)
+nomic-embed-text-v1.5-base/
+fine_tuned_model/
+fine_tuned_model_fixed/
+checkpoints/
+*.safetensors
+*.gguf
+*.bin
+
+# Editor / tooling
+.vscode/
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store

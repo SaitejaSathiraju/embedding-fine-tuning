@@ -1,0 +1,630 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter VII: Of Offences Against the State (Sections 147-158)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 147",
+            "anchor": "What is the punishment for waging war against the Government of India?",
+            "positive": "Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine.",
+            "negative": "Whoever within or without India conspires to commit offences punishable by Section 147, or conspires to overawe the Central Government or any State Government by criminal force, shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "Two people agree to use criminal force to overawe the Central Government. Is an overt act needed to make this a criminal conspiracy?",
+            "positive": "No. Whoever conspires to commit offences punishable by Section 147, or conspires to overawe the Central Government or any State Government by means of criminal force or the show of criminal force shall be punished under Section 148. To constitute such a conspiracy it is not necessary that any act or illegal omission shall take place in pursuance thereof.",
+            "negative": "Whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of waging war against the Government of India shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "A person secretly stockpiles weapons intending to wage war against the Indian Government. What offence is committed?",
+            "positive": "Collecting men, arms or ammunition or otherwise preparing to wage war with the intention of either waging or being prepared to wage war against the Government of India — punishable with imprisonment for life or up to ten years and fine.",
+            "negative": "Whoever by any act or illegal omission conceals the existence of a design to wage war against the Government of India, intending to facilitate such war, shall be punished with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "A person discovers a plan to overthrow the government and hides this knowledge to help the conspirators. What offence is committed?",
+            "positive": "Concealing with intent to facilitate a design to wage war. Whoever by any act or illegal omission conceals the existence of a design to wage war against the Government of India intending by such concealment to facilitate, or knowing it is likely to facilitate, the waging of such war shall be punished with imprisonment up to ten years and fine.",
+            "negative": "Whoever collects men, arms or ammunition with the intention of waging war against the Government of India shall be punished with imprisonment for life or up to ten years."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "A group threatens the President of India to prevent him from exercising his lawful powers. What offence is committed?",
+            "positive": "Whoever with the intention of inducing or compelling the President of India or Governor of any State to exercise or refrain from exercising any of the lawful powers of such President or Governor, assaults or wrongfully restrains or overawes by criminal force or the show of criminal force such President or Governor, shall be punished with imprisonment up to seven years and fine.",
+            "negative": "Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death or imprisonment for life and fine."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "What acts constitute the offence of endangering sovereignty, unity and integrity of India under BNS?",
+            "positive": "Whoever purposely or knowingly by words (spoken or written), signs, visible representation, electronic communication or financial means, excites or attempts to excite secession, armed rebellion or subversive activities, or encourages separatist activities or endangers sovereignty, unity and integrity of India, shall be punished with imprisonment for life or up to seven years and fine.",
+            "negative": "Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death or imprisonment for life and fine."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "An Indian citizen wages war against a foreign country at peace with India. What is the offence and punishment?",
+            "positive": "Whoever wages war against the Government of any foreign State at peace with the Government of India, or attempts or abets such war, shall be punished with imprisonment for life (to which fine may be added), or with imprisonment up to seven years (to which fine may be added), or with fine.",
+            "negative": "Whoever commits depredation or makes preparations to commit depredation on the territories of any foreign State at peace with India shall be punished with imprisonment up to seven years, fine and forfeiture of property used."
+        },
+        {
+            "target_section_id": "Section 156",
+            "anchor": "A jail warden voluntarily releases a State prisoner from custody. What offence has he committed?",
+            "positive": "Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, voluntarily allows such prisoner to escape from any place in which such prisoner is confined, shall be punished with imprisonment for life, or imprisonment up to ten years, and fine.",
+            "negative": "Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, negligently suffers such prisoner to escape shall be punished with simple imprisonment up to three years and fine."
+        },
+        {
+            "target_section_id": "Section 157",
+            "anchor": "A guard negligently fails to secure a prisoner of war who then escapes. What is the punishment?",
+            "positive": "Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, negligently suffers such prisoner to escape from any place of confinement shall be punished with simple imprisonment up to three years and fine.",
+            "negative": "Whoever, being a public servant and having custody of any State prisoner, voluntarily allows such prisoner to escape shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 158",
+            "anchor": "A private citizen helps a State prisoner escape from lawful custody. What is the punishment?",
+            "positive": "Whoever knowingly aids or assists any State prisoner or prisoner of war in escaping from lawful custody, or rescues or attempts to rescue any such prisoner, or harbours or conceals any such prisoner who has escaped, or offers resistance to the recapture of such prisoner, shall be punished with imprisonment for life or imprisonment up to ten years and fine.",
+            "negative": "Whoever, being a public servant with custody of a State prisoner, voluntarily allows the prisoner to escape shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "What is the minimum punishment for waging war against the Government of India?",
+            "positive": "There is no minimum lesser sentence — the punishment is death or imprisonment for life. The alternatives are both maximum sanctions, reflecting the gravity of the offence.",
+            "negative": "Whoever conspires to wage war against the Government of India may be punished with imprisonment for life or imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "Persons raid and loot the territory of a country friendly to India. What offence under BNS applies?",
+            "positive": "Whoever commits depredation or makes preparations to commit depredation on the territories of any foreign State at peace with the Government of India shall be punished with imprisonment up to seven years and fine, and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation.",
+            "negative": "Whoever wages war against the Government of any foreign State at peace with the Government of India shall be punished with imprisonment for life or up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 155",
+            "anchor": "A person knowingly buys goods looted by Indian nationals from a friendly foreign country. What offence is committed?",
+            "positive": "Whoever receives any property knowing the same to have been taken in the commission of depredation on territories of a foreign State at peace with India (offences under Sections 153 and 154) shall be punished with imprisonment up to seven years, fine and forfeiture of the property so received.",
+            "negative": "Whoever commits depredation or makes preparations to commit depredation on the territories of any foreign State at peace with India shall be punished with imprisonment up to seven years, fine and forfeiture."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "Can a conspiracy to wage war against the Government of India be committed from outside India?",
+            "positive": "Yes. Whoever within or without and beyond India conspires to commit any of the offences punishable by Section 147 shall be punished with imprisonment for life or with imprisonment up to ten years and fine. The conspiracy need not be based in India.",
+            "negative": "Whoever, in India, abets the commission of any act outside India which would constitute an offence if committed in India, is guilty of abetment."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "Does a lawful criticism of government policy amount to an offence under Section 152?",
+            "positive": "No. Comments expressing disapprobation of the measures or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite secession, armed rebellion or subversive activities do not constitute an offence under Section 152.",
+            "negative": "Whoever purposely by words, signs, electronic communication, or financial means excites or attempts to excite secession, armed rebellion, or endangers sovereignty, unity and integrity of India shall be punished with life imprisonment or up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "News report: Armed militants stormed a government armoury and engaged security forces in a pitched battle, declaring they were fighting to overthrow the central government. Which BNS provision captures this conduct?",
+            "positive": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) provides that whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine.",
+            "negative": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) punishes whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "Counsel for the accused seeks the exact statutory wording of Section 147 of the Bharatiya Nyaya Sanhita for drafting a charge sheet on waging war against the Government of India.",
+            "positive": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine.",
+            "negative": "**151. Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power.—** Whoever, with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in any manner any of the lawful powers of such President or Governor, assaults or wrongfully restrains, or attempts wrongfully to restrain, or overawes, by means of criminal force or the show of criminal force, or attempts so to overawe, such President or Governor, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "What are the essential ingredients that must be proved to convict a person under Section 147 for waging war against the Government of India?",
+            "positive": "To establish an offence under Section 147, it must be shown that the accused either (i) waged war against the Government of India, (ii) attempted to wage such war, or (iii) abetted the waging of such war. The illustration given is that a person who joins an insurrection against the Government of India has committed the offence defined in this section. On proof of any of these, the punishment is death, or imprisonment for life, and the accused shall also be liable to fine.",
+            "negative": "Section 152 (Act endangering sovereignty, unity and integrity of India) requires proof that the accused, purposely or knowingly, by words, signs, visible representation, electronic communication or financial means, excited or attempted to excite secession, armed rebellion or subversive activities, or encouraged separatist feelings, or endangered the sovereignty or unity and integrity of India."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "If an attempt to wage war against the Government of India fails completely and no actual fighting occurs, can the accused still be punished under Section 147 with the same severity as someone who succeeded?",
+            "positive": "Yes. Section 147 expressly covers a person who 'attempts to wage such war' against the Government of India in the same breath as one who actually wages it or abets the waging of it — all three forms of conduct attract the identical punishment of death, or imprisonment for life, and liability to fine. The provision does not prescribe a lesser penalty merely because the war was only attempted and not completed.",
+            "negative": "Under Section 150 (Concealing with intent to facilitate design to wage war), a person who by any act or illegal omission conceals the existence of a design to wage war against the Government of India, intending or knowing it likely to facilitate such war, is punished with imprisonment up to ten years and fine — a markedly lesser punishment than under Section 147."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "Does the punishment under Section 147 of the BNS for waging war against the Government of India require the court to additionally impose a fine, or is fine merely discretionary?",
+            "positive": "Section 147 states that whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, 'shall be punished with death, or imprisonment for life and shall also be liable to fine.' The phrase 'shall also be liable to fine' makes the person liable to fine in addition to the sentence of death or life imprisonment, though it is for the court to determine whether to impose it in a given case.",
+            "negative": "Under Section 153 (Waging war against Government of any foreign State at peace with Government of India), the punishment structure is different: imprisonment for life, to which fine may be added, or imprisonment up to seven years, to which fine may be added, or with fine alone — giving the court a wider range of sentencing options than under Section 147."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "How does waging war against the Government of India under Section 147 differ from conspiring to commit such an offence under Section 148?",
+            "positive": "Section 147 punishes the substantive acts of waging war, attempting to wage war, or abetting the waging of war against the Government of India, with death or imprisonment for life and fine. Section 148, by contrast, punishes the conspiracy to commit any offence punishable under Section 147, or a conspiracy to overawe the Central Government or any State Government by criminal force, with a comparatively lesser punishment of imprisonment for life or up to ten years and fine.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "A person joins an armed insurrection against the Government of India but personally never fires a weapon, only providing logistical support to the insurgents on the battlefield. Is this person guilty under Section 147?",
+            "positive": "The illustration to Section 147 states that a person who joins an insurrection against the Government of India has committed the offence defined in the section. Joining the insurrection itself — even through abetment or participation short of direct combat — falls within waging or abetting the waging of war against the Government of India, punishable with death, or imprisonment for life, and liability to fine.",
+            "negative": "Section 155 (Receiving property taken by war or depredation mentioned in sections 153 and 154) punishes whoever receives any property knowing the same to have been taken in the commission of the offences under sections 153 and 154, with imprisonment up to seven years, fine, and forfeiture of the property so received — a distinct offence concerned with receiving war-related plunder rather than participation in the war itself."
+        },
+        {
+            "target_section_id": "Section 147",
+            "anchor": "Section 147 deals with waging war against the Government of India. Which other section in this Chapter deals with waging war against a foreign government, and how do the punishments compare?",
+            "positive": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) punishes whoever wages war against the government of a friendly foreign State, or attempts or abets such war, with imprisonment for life (to which fine may be added), or imprisonment up to seven years (to which fine may be added), or with fine — a notably lesser and more flexible punishment than the death penalty or life imprisonment prescribed under Section 147 for waging war against the Government of India itself.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) provides that whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "News report: Investigators allege that a group of expatriates living abroad held secret meetings to plan an armed uprising against the Indian government, though no weapons were ever procured. Which BNS provision applies to this planning?",
+            "positive": "Section 148 (Conspiracy to commit offences punishable by section 147) provides that whoever, within or without and beyond India, conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine.",
+            "negative": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) punishes whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, with imprisonment for life or imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "A defence lawyer needs the precise text of Section 148 of the Bharatiya Nyaya Sanhita, including its Explanation, to argue that mere discussion among friends does not amount to a conspiracy.",
+            "positive": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine. _Explanation_.—To constitute a conspiracy under this section, it is not necessary that any act or illegal omission shall take place in pursuance thereof.",
+            "negative": "**152. Act endangering sovereignty, unity and integrity of India.—** _Explanation_.—Comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite the activities referred to in this section do not constitute an offence under this section."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "What are the essential ingredients of the offence of conspiracy under Section 148 of the BNS?",
+            "positive": "Under Section 148, the prosecution must show that the accused (i) conspired, within or without and beyond India, to commit any offence punishable under Section 147, or (ii) conspired to overawe the Central Government or any State Government by means of criminal force or the show of criminal force. Per the Explanation to the section, it is not necessary to prove that any act or illegal omission took place in pursuance of the conspiracy — the agreement itself, with the requisite object, suffices.",
+            "negative": "Section 150 (Concealing with intent to facilitate design to wage war) requires proof that the accused, by an act or illegal omission, concealed the existence of a design to wage war against the Government of India, intending or knowing it likely that such concealment would facilitate the waging of such war."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "If a conspiracy under Section 148 is formed but the conspirators are arrested before taking any step to execute their plan, does the absence of an overt act provide a defence?",
+            "positive": "No. The Explanation to Section 148 expressly states that to constitute a conspiracy under this section, it is not necessary that any act or illegal omission shall take place in pursuance thereof. Thus, the offence is complete upon the formation of the conspiracy with the requisite object — to commit an offence under Section 147, or to overawe the Central or a State Government by criminal force — even if the conspirators never act on it.",
+            "negative": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) by contrast requires the accused to have actually collected men, arms or ammunition or otherwise prepared to wage war, with the requisite intention — mere agreement without any such preparatory act would not suffice for an offence under Section 149."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "Does the punishment for conspiracy under Section 148 of the BNS necessarily include a fine in addition to imprisonment?",
+            "positive": "Section 148 provides that a person convicted of the conspiracy described therein 'shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine' — meaning that, in addition to the term of imprisonment, the convict is also liable to a fine.",
+            "negative": "Section 157 (Public servant negligently suffering such prisoner to escape) provides that whoever, being a public servant having custody of a State prisoner or prisoner of war, negligently suffers such prisoner to escape, shall be punished with simple imprisonment for a term which may extend to three years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "How does the offence of conspiracy under Section 148 differ from the offence of waging war under Section 147 in terms of what conduct is criminalised and the punishment prescribed?",
+            "positive": "Section 147 criminalises the actual waging of war against the Government of India, an attempt to wage such war, or abetting the waging of such war, and prescribes death or imprisonment for life with liability to fine. Section 148 criminalises a step removed from that — merely conspiring (within or without and beyond India) to commit any offence under Section 147, or conspiring to overawe the Central or any State Government by criminal force — and prescribes a lesser punishment of imprisonment for life or up to ten years, with liability to fine. Unlike Section 147, no overt act is required for Section 148.",
+            "negative": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "Section 148 punishes conspiracies aimed at offences under Section 147 or at overawing government by criminal force. How does this compare with Section 152, which also criminalises certain acts that could be seen as threatening the State through words or propaganda rather than force?",
+            "positive": "Section 148 targets conspiratorial agreements — within or without and beyond India — either to commit any offence punishable under Section 147 (waging war) or to overawe the Central Government or any State Government by means of criminal force or the show of criminal force, punishable with imprisonment for life or up to ten years and fine, with no overt act required. Section 152, by contrast, targets individual acts of exciting or attempting to excite secession, armed rebellion or subversive activities, or encouraging separatist feelings, or endangering the sovereignty, unity and integrity of India, carried out purposely or knowingly by words, signs, visible representation, electronic communication or financial means, punishable with imprisonment for life or up to seven years and fine.",
+            "negative": "**152. Act endangering sovereignty, unity and integrity of India.—** Whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial mean, or otherwise, excites or attempts to excite, secession or armed rebellion or subversive activities, or encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India; or indulges in or commits any such act shall be punished with imprisonment for life or with imprisonment which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 148",
+            "anchor": "A small group of people based entirely outside India hold a meeting and agree to use armed force to overthrow the Central Government, but never set foot in India. Does the territorial location of the conspirators affect liability under Section 148?",
+            "positive": "No. Section 148 expressly applies to a conspiracy formed 'within or without and beyond India' to commit any of the offences punishable by Section 147, or to overawe the Central Government or any State Government by criminal force or the show of criminal force. The location of the conspirators outside India does not exempt them from liability — they shall be punished with imprisonment for life or imprisonment up to ten years and fine, subject to applicable jurisdictional provisions.",
+            "negative": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) is concerned with whoever wages war, or attempts or abets such war, against the government of a friendly foreign State — a wholly different object of protection from the Central or State Government of India addressed in Sections 147 and 148."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "News report: A raid on a remote warehouse uncovered a large cache of rifles, ammunition and military-style equipment allegedly being assembled by a banned organisation that has openly called for armed revolt against the Indian government. What offence under the BNS does this stockpiling potentially constitute?",
+            "positive": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) provides that whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine.",
+            "negative": "Section 150 (Concealing with intent to facilitate design to wage war) punishes whoever, by any act or illegal omission, conceals the existence of a design to wage war against the Government of India, intending or knowing it likely to facilitate the waging of such war, with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "For a charge under Section 149 of the BNS relating to collection of arms with intent to wage war, what is the exact statutory language a prosecutor should cite?",
+            "positive": "**149. Collecting arms, etc., with intention of waging war against Government of India.—** Whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine.",
+            "negative": "**156. Public servant voluntarily allowing prisoner of State or war to escape.—** Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, voluntarily allows such prisoner to escape from any place in which such prisoner is confined, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "What are the essential ingredients that must be established to convict someone under Section 149 for collecting arms with intent to wage war against the Government of India?",
+            "positive": "To convict under Section 149, it must be proved that the accused (i) collected men, arms or ammunition, or otherwise made preparations to wage war, and (ii) did so with the intention either of waging war against the Government of India or of being prepared to wage such war. Both the act of collection or preparation and the specific hostile intent towards the Government of India must be established; on proof, the punishment is imprisonment for life or imprisonment of either description for a term not exceeding ten years, with liability to fine.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) requires proof that the accused actually waged war, attempted to wage such war, or abetted the waging of such war against the Government of India, attracting the far more severe punishment of death or imprisonment for life with fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "If a person collects a large quantity of arms purely for self-defence against criminals in their area, with no intention of confronting the Government of India, can they be convicted under Section 149?",
+            "positive": "No. Section 149 requires that the collection of men, arms or ammunition, or other preparation to wage war, be done 'with the intention of either waging or being prepared to wage war against the Government of India.' Without this specific intention directed against the Government of India, mere collection of arms for unrelated purposes such as personal self-defence does not satisfy the mental element required by Section 149, although it may attract liability under other laws.",
+            "negative": "Section 151 (Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power) requires that the accused act 'with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising' any lawful power, and assault, wrongfully restrain, or overawe such President or Governor — a distinct intent and act from mere arms collection."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "Section 149 prescribes imprisonment for life or imprisonment of either description for a term not exceeding ten years for collecting arms with intent to wage war. Is the offender also liable to a fine, or is imprisonment the only punishment?",
+            "positive": "Section 149 states that whoever collects men, arms or ammunition or otherwise prepares to wage war with the requisite intention against the Government of India 'shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine' — so liability to fine is additional to, not a substitute for, the term of imprisonment.",
+            "negative": "Section 154 (Committing depredation on territories of foreign State at peace with Government of India) provides for imprisonment of either description for a term which may extend to seven years, and also liability to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation — adding a forfeiture consequence absent from Section 149."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "How does the offence of collecting arms to wage war under Section 149 relate to and differ from the offence of actually waging war under Section 147?",
+            "positive": "Section 149 criminalises the preparatory stage — collecting men, arms or ammunition, or otherwise preparing to wage war, with the intention of waging or being prepared to wage war against the Government of India — punishable with imprisonment for life or up to ten years and fine. Section 147 criminalises the substantive offence of actually waging war, attempting to wage it, or abetting its waging, which carries the more severe punishment of death or imprisonment for life with fine. Section 149 thus addresses conduct that precedes and may never culminate in the conduct punished under Section 147.",
+            "negative": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "Section 149 punishes collecting arms with intent to wage war, while Section 150 punishes concealing a design to wage war. How do these two provisions differ in the conduct they target?",
+            "positive": "Section 149 punishes the active conduct of collecting men, arms or ammunition, or otherwise preparing, with the intention of waging or being prepared to wage war against the Government of India — imprisonment for life or up to ten years and fine. Section 150 instead punishes the passive or facilitative conduct of a person who, by an act or illegal omission, conceals the existence of a design (formed by others) to wage such war, intending or knowing it likely that the concealment will facilitate the war — punishable with imprisonment up to ten years and fine, without a life-imprisonment option.",
+            "negative": "**150. Concealing with intent to facilitate design to wage war.—** Whoever by any act, or by any illegal omission, conceals the existence of a design to wage war against the Government of India, intending by such concealment to facilitate, or knowing it to be likely that such concealment will facilitate, the waging of such war, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "Does Section 149 of the BNS require that war actually be waged, or is mere preparation with the requisite intention sufficient for conviction?",
+            "positive": "Mere preparation with the requisite intention is sufficient. Section 149 punishes whoever 'collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India.' The phrase 'or being prepared to wage war' makes clear that the offence is complete upon collection or preparation undertaken with the specified intent, regardless of whether war is ever actually waged.",
+            "negative": "Section 148 (Conspiracy to commit offences punishable by section 147) similarly does not require completion of the underlying offence — its Explanation states that to constitute a conspiracy under that section, it is not necessary that any act or illegal omission shall take place in pursuance thereof — but Section 148 concerns conspiratorial agreement rather than the physical act of collecting arms or making preparations."
+        },
+        {
+            "target_section_id": "Section 149",
+            "anchor": "A person purchases ammunition and trains a group of recruits, openly stating the goal is to be ready to take up arms against the Government of India if the opportunity arises, but no specific date for an uprising has been fixed. Is this conduct covered by Section 149?",
+            "positive": "Yes. Section 149 covers a person who collects men, arms or ammunition or otherwise prepares to wage war 'with the intention of either waging or being prepared to wage war against the Government of India.' The alternative limb — 'being prepared to wage war' — captures exactly this scenario, where the accused has assembled men and ammunition and trained recruits with the stated readiness to fight the Government of India, even without a fixed date for the uprising. Such conduct is punishable with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and liability to fine.",
+            "negative": "Section 152 (Act endangering sovereignty, unity and integrity of India) covers a different kind of conduct — exciting or attempting to excite secession, armed rebellion or subversive activities, or encouraging separatist feelings, or endangering sovereignty or unity and integrity of India by words, signs, visible representation, electronic communication or financial means — punishable with imprisonment for life or up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "News report: A retired clerk who learned of an armed group's plan to attack a government installation chose not to inform the authorities and instead helped the group hide their meeting location, believing this would help their cause succeed. What offence might this conduct attract under the BNS?",
+            "positive": "Section 150 (Concealing with intent to facilitate design to wage war) provides that whoever, by any act, or by any illegal omission, conceals the existence of a design to wage war against the Government of India, intending by such concealment to facilitate, or knowing it to be likely that such concealment will facilitate, the waging of such war, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+            "negative": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) punishes whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "Please provide the verbatim text of Section 150 of the Bharatiya Nyaya Sanhita, 2023, for inclusion in a legal memorandum on concealment offences relating to war against the State.",
+            "positive": "**150. Concealing with intent to facilitate design to wage war.—** Whoever by any act, or by any illegal omission, conceals the existence of a design to wage war against the Government of India, intending by such concealment to facilitate, or knowing it to be likely that such concealment will facilitate, the waging of such war, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+            "negative": "**149. Collecting arms, etc., with intention of waging war against Government of India.—** Whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "What are the essential ingredients of the offence under Section 150 of the BNS relating to concealment of a design to wage war?",
+            "positive": "The essential ingredients of Section 150 are: (i) the existence of a design to wage war against the Government of India; (ii) an act, or an illegal omission, by the accused that conceals the existence of that design; and (iii) the accused's intention by such concealment to facilitate the waging of such war, or knowledge that the concealment is likely to facilitate it. On proof of these elements, the punishment is imprisonment of either description for a term which may extend to ten years, and liability to fine.",
+            "negative": "Section 155 (Receiving property taken by war or depredation mentioned in sections 153 and 154) requires proof that the accused received property knowing the same to have been taken in the commission of the offences mentioned in sections 153 and 154, and is punishable with imprisonment up to seven years, fine, and forfeiture of the property so received — a different concealment-adjacent offence concerned with receipt of war-plunder rather than concealment of a war design."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "If a person becomes aware of a design to wage war against the Government of India but does nothing at all — neither reporting it nor actively concealing it through any act — can mere silence amount to an offence under Section 150?",
+            "positive": "Section 150 requires concealment 'by any act, or by any illegal omission.' An 'illegal omission' under this section would be a failure to do something that the law requires, where such omission conceals the existence of the design and the person intends, or knows it likely, that this concealment will facilitate the waging of war. Whether mere silence amounts to an actionable 'illegal omission' depends on whether a legal duty to disclose existed; absent such a duty and the requisite intent or knowledge regarding facilitation, the bare ingredients of Section 150 — concealment plus intent/knowledge of facilitation — would not be made out by silence alone.",
+            "negative": "Section 148 (Conspiracy to commit offences punishable by section 147) penalises the conspiratorial agreement itself — to commit any offence under Section 147 or to overawe the Central or any State Government by criminal force — and, per its Explanation, requires no overt act or omission in pursuance of the conspiracy, unlike Section 150 which requires an act or illegal omission of concealment."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "Under Section 150, is it necessary to prove that the war was actually waged as a result of the accused's concealment, or is it enough that the concealment was likely to facilitate it?",
+            "positive": "It is enough that the concealment was likely to facilitate the war. Section 150 punishes concealment done either 'intending by such concealment to facilitate' the waging of war, 'or knowing it to be likely that such concealment will facilitate' the waging of such war. The disjunctive 'or knowing it to be likely' shows that actual facilitation, or actual waging of war as a direct consequence, is not a precondition — knowledge of likely facilitation suffices, and the punishment is imprisonment up to ten years and fine.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India), by contrast, is concerned with the actual waging, attempting to wage, or abetting the waging of war — substantive conduct rather than mere concealment of another's design — punishable with death or imprisonment for life and fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "Section 150 punishes concealment of a design to wage war with imprisonment up to ten years and fine. Is there an alternative sentence of life imprisonment available, as there is for some other offences in this Chapter?",
+            "positive": "No. Section 150 provides that the offender 'shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine' — there is no provision for life imprisonment under Section 150, unlike, for example, Section 149 (collecting arms to wage war) which allows for imprisonment for life or up to ten years.",
+            "negative": "**149. Collecting arms, etc., with intention of waging war against Government of India.—** Whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "How does the concealment offence under Section 150 differ from the conspiracy offence under Section 148 in terms of who can be held liable and what mental element is required?",
+            "positive": "Section 150 can be committed by a person who is not himself a party to any plan to wage war, but who, knowing of a design to wage war formed by others, conceals its existence by an act or illegal omission, with intent to facilitate, or knowledge that it is likely to facilitate, the waging of such war — punishable with imprisonment up to ten years and fine. Section 148, by contrast, applies to persons who are themselves party to a conspiracy — within or without and beyond India — to commit an offence under Section 147 or to overawe the Central or any State Government by criminal force, and is punishable more severely with imprisonment for life or up to ten years and fine, with no overt act required under its Explanation.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "A person hides documents revealing a plot to wage war against the Government of India purely out of fear for their own safety, without any desire to help the plotters succeed and without realising that hiding the documents could help them. Would Section 150 apply?",
+            "positive": "On these facts Section 150 would likely not apply, because the section requires that the concealment be done either 'intending by such concealment to facilitate' the waging of war, or 'knowing it to be likely that such concealment will facilitate' the waging of such war. A person who conceals out of fear, with no intention to help the plotters and no knowledge that the concealment is likely to facilitate the war, would lack the mental element — intention or knowledge of likely facilitation — that Section 150 requires for the act or illegal omission of concealment to be an offence.",
+            "negative": "Section 151 (Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power) requires the specific intention of inducing or compelling the President of India or a Governor to exercise or refrain from exercising any lawful power, coupled with an assault, wrongful restraint, or overawing by criminal force — an entirely different intent and conduct from concealment of a war design."
+        },
+        {
+            "target_section_id": "Section 150",
+            "anchor": "Comparing Section 150 with Section 158 of the BNS, both of which can involve a person assisting others connected with offences against the State by acts of concealment or harbouring — how do their subject matters and punishments differ?",
+            "positive": "Section 150 punishes concealing, by act or illegal omission, the existence of a design to wage war against the Government of India, with intent or knowledge that the concealment is likely to facilitate the waging of such war — punishable with imprisonment up to ten years and fine. Section 158 punishes a different act of concealment: knowingly aiding or assisting any State prisoner or prisoner of war to escape from lawful custody, rescuing or attempting to rescue such a prisoner, or harbouring or concealing such a prisoner who has escaped, or resisting recapture — punishable with imprisonment for life or imprisonment of either description for a term which may extend to ten years, and fine. Section 158's maximum punishment (including life imprisonment) is more severe than Section 150's (capped at ten years).",
+            "negative": "**158. Aiding escape of, rescuing or harbouring such prisoner.—** Whoever knowingly aids or assists any State prisoner or prisoner of war in escaping from lawful custody, or rescues or attempts to rescue any such prisoner, or harbours or conceals any such prisoner who has escaped from lawful custody, or offers or attempts to offer any resistance to the recapture of such prisoner, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "News report: During an official visit, a mob surrounded the Governor's convoy and physically blocked it from moving, shouting that the Governor would not be allowed to leave until he agreed to withhold his assent to a controversial bill. What BNS offence could this conduct amount to?",
+            "positive": "Section 151 (Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power) provides that whoever, with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in any manner any of the lawful powers of such President or Governor, assaults or wrongfully restrains, or attempts wrongfully to restrain, or overawes, by means of criminal force or the show of criminal force, or attempts so to overawe, such President or Governor, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) punishes whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, with death, or imprisonment for life and fine — a much graver offence directed at the Government generally rather than at restraining a specific constitutional functionary."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "Provide the complete statutory text of Section 151 of the Bharatiya Nyaya Sanhita, 2023 for a brief on offences against constitutional functionaries.",
+            "positive": "**151. Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power.—** Whoever, with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in any manner any of the lawful powers of such President or Governor, assaults or wrongfully restrains, or attempts wrongfully to restrain, or overawes, by means of criminal force or the show of criminal force, or attempts so to overawe, such President or Governor, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "What are the essential ingredients required to establish an offence under Section 151 of the BNS?",
+            "positive": "The essential ingredients of Section 151 are: (i) the accused must assault, wrongfully restrain (or attempt wrongfully to restrain), or overawe by criminal force or show of criminal force (or attempt so to overawe), the President of India or the Governor of any State; and (ii) this conduct must be done with the intention of inducing or compelling the President or Governor to exercise, or to refrain from exercising, in any manner, any of their lawful powers. On proof of these ingredients, the punishment is imprisonment of either description for a term which may extend to seven years, with liability to fine.",
+            "negative": "Section 152 (Act endangering sovereignty, unity and integrity of India) requires proof that the accused, purposely or knowingly, by words, signs, visible representation, electronic communication or financial means, excited or attempted to excite secession, armed rebellion or subversive activities, or encouraged separatist feelings, or endangered sovereignty or unity and integrity of India — a wholly different act and intent from compelling or restraining a constitutional functionary."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "If a person merely makes a show of force toward the President of India intended to overawe him into refraining from signing a bill, but no actual physical assault occurs and the attempt fails, can the offence under Section 151 still be made out?",
+            "positive": "Yes. Section 151 covers not only an actual assault or wrongful restraint, but also overawing 'by means of criminal force or the show of criminal force,' and expressly extends to an 'attempt so to overawe.' Thus, a show of criminal force intended to overawe the President into refraining from exercising a lawful power — such as signing a bill — falls within Section 151 even if the attempt does not succeed, provided the requisite intention to induce or compel is present. The punishment remains imprisonment of either description for a term which may extend to seven years, with liability to fine.",
+            "negative": "Section 147 requires that the accused actually wage war, attempt to wage such war, or abet the waging of such war against the Government of India — a 'show of force' against a single constitutional functionary, without more, would not by itself constitute waging or attempting to wage war under Section 147."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "Does Section 151 of the BNS protect only the President of India and Governors of States, or does it extend to other high constitutional functionaries such as the Vice-President or Chief Ministers?",
+            "positive": "Section 151, by its express terms, is confined to 'the President of India, or Governor of any State.' The section punishes assaulting, wrongfully restraining, or overawing such President or Governor with the intention of inducing or compelling them to exercise or refrain from exercising any of their lawful powers, with imprisonment up to seven years and fine. The text of Section 151 does not extend this specific protection to other functionaries such as the Vice-President or Chief Ministers.",
+            "negative": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) is concerned with whoever wages war against the government of a friendly foreign State, or attempts or abets such war — a provision aimed at protecting diplomatic relations with foreign States rather than domestic constitutional functionaries."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "How does the maximum punishment under Section 151 (assaulting the President or a Governor to compel exercise of lawful power) compare with the punishment for waging war under Section 147 and conspiracy under Section 148?",
+            "positive": "Section 151 prescribes imprisonment of either description for a term which may extend to seven years, with liability to fine — the least severe maximum among these three provisions. Section 147 prescribes death or imprisonment for life with fine for waging, attempting, or abetting war against the Government of India. Section 148 prescribes imprisonment for life or up to ten years with fine for conspiracy to commit a Section 147 offence or to overawe the Central or any State Government by criminal force. Thus, the punishment escalates from Section 151 (up to seven years) to Section 148 (life or up to ten years) to Section 147 (death or life imprisonment).",
+            "negative": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "Section 148 punishes conspiring to overawe the Central Government or a State Government by criminal force. How does this differ from Section 151, which also involves overawing by criminal force, but directed at the President or a Governor?",
+            "positive": "Section 151 targets overawing, by criminal force or the show of criminal force (or attempting so to overawe), directed specifically at the President of India or the Governor of a State as individuals, done with the intention of inducing or compelling them to exercise or refrain from exercising their lawful powers — punishable with imprisonment up to seven years and fine. Section 148, by contrast, targets a conspiracy to overawe the Central Government or any State Government — the institution as a whole, not a particular constitutional officeholder — by criminal force or show of criminal force, punishable with imprisonment for life or up to ten years and fine, a markedly higher maximum than under Section 151.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "A protestor pushes past a Governor's security cordon and grabs the Governor's arm while shouting demands that he dissolve the State Legislative Assembly. The protestor has no broader plan to wage war or rebellion. What offence under this Chapter is most directly applicable?",
+            "positive": "Section 151 (Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power) is the most directly applicable provision: the protestor's act of grabbing the Governor's arm constitutes an assault, and the demand that the Governor dissolve the State Legislative Assembly shows the intention of inducing or compelling the Governor to exercise (or refrain from exercising) a lawful power. This is punishable with imprisonment of either description for a term which may extend to seven years, and liability to fine.",
+            "negative": "Section 152 (Act endangering sovereignty, unity and integrity of India) instead addresses exciting or attempting to excite secession, armed rebellion or subversive activities, or encouraging separatist feelings, or endangering sovereignty or unity and integrity of India through words, signs, visible representation, electronic communication or financial means — conduct of a propaganda or incitement character rather than a direct physical assault on a constitutional functionary."
+        },
+        {
+            "target_section_id": "Section 151",
+            "anchor": "If the intention behind assaulting the President is unrelated to compelling or restraining any exercise of presidential power — for instance, a purely personal grievance with no connection to the President's official functions — would Section 151 still apply?",
+            "positive": "Section 151 is conditioned on the assault, wrongful restraint, or overawing being done 'with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in any manner any of the lawful powers of such President or Governor.' If the assault is motivated purely by personal grievance and bears no connection to inducing or compelling (or restraining) the exercise of any lawful power of the President, the specific intent required by Section 151 would not be established, even though the underlying assault might be punishable under other general provisions dealing with assault.",
+            "negative": "Section 156 (Public servant voluntarily allowing prisoner of State or war to escape) requires that the accused be a public servant having custody of a State prisoner or prisoner of war who voluntarily allows such prisoner to escape — an offence defined by the accused's official custodial role and a deliberate act of release, unrelated to any intention to influence a constitutional functionary's exercise of power."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "News report: An online video circulated widely in which a speaker called for an entire region of India to break away and form an independent country, urging viewers to take up arms to achieve this. Which BNS provision is most directly engaged by this video?",
+            "positive": "Section 152 (Act endangering sovereignty, unity and integrity of India) provides that whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial means, or otherwise, excites or attempts to excite secession or armed rebellion or subversive activities, or encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India, or indulges in or commits any such act, shall be punished with imprisonment for life or with imprisonment which may extend to seven years, and shall also be liable to fine.",
+            "negative": "Section 148 (Conspiracy to commit offences punishable by section 147) punishes conspiring to commit any offence under Section 147, or to overawe the Central Government or any State Government by criminal force or the show of criminal force, with imprisonment for life or up to ten years and fine — a conspiracy-based offence rather than one based on words, signs or electronic communication exciting secession."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "Please reproduce the full text of Section 152 of the Bharatiya Nyaya Sanhita, 2023, including its Explanation, for use in a legal research note on speech-based offences against the State.",
+            "positive": "**152. Act endangering sovereignty, unity and integrity of India.—** Whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial mean, or otherwise, excites or attempts to excite, secession or armed rebellion or subversive activities, or encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India; or indulges in or commits any such act shall be punished with imprisonment for life or with imprisonment which may extend to seven years, and shall also be liable to fine. _Explanation_.—Comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite the activities referred to in this section do not constitute an offence under this section.",
+            "negative": "**151. Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power.—** Whoever, with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in any manner any of the lawful powers of such President or Governor, assaults or wrongfully restrains, or attempts wrongfully to restrain, or overawes, by means of criminal force or the show of criminal force, or attempts so to overawe, such President or Governor, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "What are the essential ingredients that the prosecution must prove to secure a conviction under Section 152 of the BNS for endangering the sovereignty, unity and integrity of India?",
+            "positive": "The essential ingredients of Section 152 are: (i) the accused acted purposely or knowingly; (ii) the means used were words (spoken or written), signs, visible representation, electronic communication, financial means, or 'otherwise'; and (iii) the conduct excited or attempted to excite secession, armed rebellion or subversive activities, or encouraged feelings of separatist activities, or endangered sovereignty or unity and integrity of India, or the accused indulged in or committed any such act. On proof of these ingredients, the punishment is imprisonment for life or imprisonment which may extend to seven years, with liability to fine.",
+            "negative": "Section 149 (Collecting arms, etc., with intention of waging war against Government of India) requires proof that the accused collected men, arms or ammunition, or otherwise prepared to wage war, with the intention of waging or being prepared to wage war against the Government of India — a materially different physical act and intent from the speech-based or communicative conduct addressed in Section 152."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "An NGO worker writes an opinion article harshly criticising a government policy on regional autonomy and calls for the policy to be reversed through elections and lawful protest, without advocating secession or violence. Could this attract liability under Section 152?",
+            "positive": "No, such an article would fall within the Explanation to Section 152, which provides that comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means, without exciting or attempting to excite secession, armed rebellion or subversive activities, or the other activities referred to in the section, do not constitute an offence under Section 152.",
+            "negative": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) punishes whoever wages war against the government of a friendly foreign State, or attempts or abets such war, with imprisonment for life (to which fine may be added), or imprisonment up to seven years (to which fine may be added), or with fine — a provision concerned with armed conflict against a foreign government rather than domestic criticism of policy."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "Does Section 152 of the BNS require that the accused's words or communications actually succeed in inciting secession or rebellion, or is an unsuccessful attempt to excite such activities also punishable?",
+            "positive": "An unsuccessful attempt is also punishable. Section 152 expressly covers conduct that 'excites or attempts to excite' secession, armed rebellion or subversive activities, or that 'encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India.' The inclusion of 'attempts to excite' means the offence is complete on a purposeful or knowing attempt, regardless of whether the attempt actually succeeds in inciting the prohibited activities. The punishment is imprisonment for life or up to seven years, with liability to fine.",
+            "negative": "Section 150 (Concealing with intent to facilitate design to wage war) is concerned with a different form of conduct — concealment, by act or illegal omission, of the existence of a design to wage war against the Government of India, with intent to facilitate, or knowledge that it is likely to facilitate, the waging of such war — punishable with imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "What is the maximum punishment prescribed under Section 152 of the BNS for acts endangering the sovereignty, unity and integrity of India, and how does it compare to the punishment for waging war under Section 147?",
+            "positive": "Section 152 prescribes imprisonment for life or imprisonment which may extend to seven years, and the offender shall also be liable to fine. This is less severe than Section 147, which prescribes death, or imprisonment for life, and liability to fine for whoever wages war against the Government of India, attempts to wage such war, or abets the waging of such war. Both sections provide for life imprisonment as a possible sentence, but only Section 147 carries the death penalty, and Section 152's lower alternative caps at seven years compared to no equivalent fixed-term alternative under Section 147 (which is death or life only).",
+            "negative": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "How does Section 152's focus on words, signs, electronic communication and financial means to excite secession or rebellion distinguish it from Section 148's conspiracy offence, which can also involve agreements made through communication between conspirators?",
+            "positive": "Section 152 punishes a person, acting alone or otherwise, who purposely or knowingly, by words, signs, visible representation, electronic communication or financial means, excites or attempts to excite secession, armed rebellion or subversive activities, encourages separatist feelings, or endangers sovereignty or unity and integrity of India, or indulges in or commits any such act — punishable with imprisonment for life or up to seven years and fine. Section 148, by contrast, requires an agreement between two or more persons (a conspiracy) — within or without and beyond India — to commit an offence under Section 147 or to overawe the Central Government or any State Government by criminal force, punishable with imprisonment for life or up to ten years and fine, and under its Explanation no overt act is required. Section 152 does not require an agreement between multiple persons; a unilateral act of incitement suffices.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 152",
+            "anchor": "If a person uses financial means — for example, funding a separatist organisation's propaganda campaign — without personally writing or speaking any inciting words, can this attract liability under Section 152?",
+            "positive": "Yes. Section 152 expressly includes 'by use of financial mean' among the modes by which a person may excite or attempt to excite secession, armed rebellion or subversive activities, or encourage feelings of separatist activities, or endanger sovereignty or unity and integrity of India, or indulge in or commit any such act. Thus, purposely or knowingly funding such activities, even without personally authoring inciting words or signs, can fall within Section 152, punishable with imprisonment for life or up to seven years and fine.",
+            "negative": "Section 155 (Receiving property taken by war or depredation mentioned in sections 153 and 154) punishes whoever receives any property knowing the same to have been taken in the commission of the offences mentioned in sections 153 and 154 — financial conduct connected to receipt of war-plunder rather than to funding secessionist propaganda."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "News report: A group of armed Indian nationals reportedly crossed the border and engaged the army of a neighbouring country that maintains peaceful diplomatic relations with India, in what officials describe as an organised assault on that country's military positions. What BNS offence could this conduct constitute?",
+            "positive": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) provides that whoever wages war against the Government of any foreign State at peace with the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) provides that whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "For drafting an indictment, what is the exact statutory text of Section 153 of the Bharatiya Nyaya Sanhita, 2023 concerning waging war against a friendly foreign State?",
+            "positive": "**153. Waging war against Government of any foreign State at peace with Government of India.—**Whoever wages war against the Government of any foreign State at peace with the Government of India or attempts to wage such war, or abets the waging of such war, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine.",
+            "negative": "**154. Committing depredation on territories of foreign State at peace with Government of India.—** Whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "What are the essential ingredients of the offence under Section 153 of the BNS relating to waging war against a foreign State at peace with India?",
+            "positive": "The essential ingredients of Section 153 are: (i) the existence of a foreign State that is, at the relevant time, at peace with the Government of India; and (ii) the accused waged war against the government of that foreign State, or attempted to wage such war, or abetted the waging of such war. On proof of these ingredients, the punishment is imprisonment for life, to which fine may be added, or imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine alone.",
+            "negative": "Section 147 (Waging, or attempting to wage war, or abetting waging of war, against Government of India) requires that the war be waged, attempted, or abetted against the Government of India itself, attracting the more severe punishment of death or imprisonment for life with fine — there is no equivalent 'fine alone' sentencing option as exists under Section 153."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "If the foreign State against which war is waged is, at the time, in a state of hostility or armed conflict with India (i.e., not at peace with India), would Section 153 apply to an Indian national who wages war against that State?",
+            "positive": "Section 153 is expressly limited to waging war 'against the Government of any foreign State at peace with the Government of India.' The provision is targeted at protecting India's friendly relations with States that are at peace with it. If the foreign State is not at peace with India — for instance, if it is itself in a state of hostility with India — the specific condition of Section 153 (a foreign State 'at peace with the Government of India') would not be satisfied, and the conduct would fall outside the scope of this particular section.",
+            "negative": "Section 152 (Act endangering sovereignty, unity and integrity of India) is concerned with exciting or attempting to excite secession, armed rebellion or subversive activities, or endangering sovereignty or unity and integrity of India through words, signs, visible representation, electronic communication or financial means — a domestically-focused offence unrelated to the status of relations between India and a foreign State."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "Section 153 prescribes three alternative punishments: life imprisonment with possible fine, imprisonment up to seven years with possible fine, or fine alone. Does this mean a court could impose only a fine for waging war against a friendly foreign State, with no imprisonment at all?",
+            "positive": "Yes, on its text Section 153 provides for 'imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine' — the final alternative, 'with fine,' stands as an independent sentencing option distinct from the two imprisonment-based options, giving the court discretion to impose a fine without imprisonment in an appropriate case, depending on the gravity of the conduct.",
+            "negative": "Section 156 (Public servant voluntarily allowing prisoner of State or war to escape) provides for imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine — here the fine is mandatory in addition to imprisonment ('shall also be liable to fine'), unlike the standalone fine option under Section 153."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "How does the punishment for waging war against a foreign State at peace with India under Section 153 compare with the punishment for waging war against the Government of India itself under Section 147?",
+            "positive": "Section 153 punishes waging war (or attempting or abetting such war) against the government of a friendly foreign State with imprisonment for life, to which fine may be added, or imprisonment of either description up to seven years, to which fine may be added, or with fine. Section 147 punishes the same kinds of conduct (waging, attempting, or abetting war) directed against the Government of India itself with death, or imprisonment for life, and liability to fine. Section 147 is thus markedly more severe, reflecting that an attack on India's own Government is treated as graver than an attack on a friendly foreign State's government, and Section 147 has no 'fine only' option whereas Section 153 does.",
+            "negative": "**147. Waging, or attempting to wage war, or abetting waging of war, against Government of India.—** Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death, or imprisonment for life and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "Section 153 deals with waging full-scale war against a friendly foreign State, while Section 154 deals with depredation on that State's territories. How do these two offences differ in scope and punishment?",
+            "positive": "Section 153 punishes waging war, attempting to wage war, or abetting the waging of war against the government of a foreign State at peace with the Government of India, with imprisonment for life (to which fine may be added), or imprisonment up to seven years (to which fine may be added), or with fine. Section 154 punishes the lesser conduct of committing depredation, or making preparations to commit depredation, on the territories of such a foreign State, with imprisonment of either description for a term which may extend to seven years, and liability to fine and to forfeiture of property used in, intended for, or acquired by such depredation. Section 153 thus addresses organised warfare, whereas Section 154 addresses raiding or plundering short of full war, and only Section 154 carries a forfeiture consequence.",
+            "negative": "**154. Committing depredation on territories of foreign State at peace with Government of India.—** Whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "If a person merely makes preparations — such as assembling weapons and personnel — to wage war against a foreign State at peace with India, but the war never actually begins, is this covered by Section 153, or only by Section 154's 'preparations to commit depredation' language?",
+            "positive": "Section 153 itself covers an 'attempt to wage' war against a foreign State at peace with India, in addition to actually waging such war or abetting its waging — so an attempt (which would typically involve some preparatory steps going beyond mere planning) falls within Section 153, punishable with imprisonment for life (fine may be added), or up to seven years (fine may be added), or fine. Section 154's reference to 'makes preparations to commit depredation' is a separate and distinct limb concerned specifically with depredation (raiding/plundering) rather than full-scale war, and is punishable with imprisonment up to seven years, fine, and forfeiture.",
+            "negative": "**154. Committing depredation on territories of foreign State at peace with Government of India.—** Whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation."
+        },
+        {
+            "target_section_id": "Section 153",
+            "anchor": "Is the offence under Section 153 of waging war against a foreign State at peace with India limited to wars waged on Indian soil, or can it apply to conduct occurring abroad?",
+            "positive": "Section 153 does not, on its face, restrict the offence to conduct occurring on Indian soil — it penalises 'whoever wages war against the Government of any foreign State at peace with the Government of India or attempts to wage such war, or abets the waging of such war,' without a territorial qualification limiting the conduct to within India. This is in contrast to Section 148, which explicitly addresses conspiracies formed 'within or without and beyond India,' showing that the drafters of this Chapter contemplated extraterritorial conduct where relevant.",
+            "negative": "**148. Conspiracy to commit offences punishable by section 147.—** Whoever within or without and beyond India conspires to commit any of the offences punishable by section 147, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "News report: A group of armed men crossed into the border districts of a neighbouring country at peace with India, looted several villages, seized livestock and burned warehouses before retreating. Which BNS provision addresses this kind of cross-border raiding?",
+            "positive": "Section 154 (Committing depredation on territories of foreign State at peace with Government of India) provides that whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation.",
+            "negative": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) provides that whoever wages war against the Government of any foreign State at peace with the Government of India or attempts to wage such war, or abets the waging of such war, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment up to seven years, to which fine may be added, or with fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "Provide the verbatim statutory text of Section 154 of the Bharatiya Nyaya Sanhita, 2023, addressing depredation on the territories of a friendly foreign State, for a legal opinion on forfeiture orders.",
+            "positive": "**154. Committing depredation on territories of foreign State at peace with Government of India.—** Whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation.",
+            "negative": "**155. Receiving property taken by war or depredation mentioned in sections 153 and 154.—** Whoever receives any property knowing the same to have been taken in the commission of any of the offences mentioned in sections 153 and 154, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of the property so received."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "What are the essential ingredients of the offence of depredation under Section 154 of the BNS?",
+            "positive": "The essential ingredients of Section 154 are: (i) the existence of a foreign State whose territories are, at the relevant time, at peace with the Government of India; and (ii) the accused either committed depredation on those territories, or made preparations to commit such depredation. On proof, the punishment is imprisonment of either description for a term which may extend to seven years, with liability to fine, and to forfeiture of any property used or intended to be used in committing the depredation, or acquired by such depredation.",
+            "negative": "Section 153 (Waging war against Government of any foreign State at peace with Government of India) requires proof that the accused waged war, attempted to wage war, or abetted the waging of war against the government of a foreign State at peace with India — a graver and more organised form of hostility than the depredation (raiding/plundering) addressed in Section 154."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "If a person merely assembles boats, weapons and a crew on the Indian side of the border with the stated plan to raid a neighbouring friendly country's coastal villages, but the raid is thwarted before any crossing occurs, can Section 154 still apply?",
+            "positive": "Yes. Section 154 expressly covers a person who 'makes preparations to commit depredation' on the territories of a foreign State at peace with the Government of India, in addition to one who actually 'commits depredation.' Assembling boats, weapons and a crew with the stated plan to raid such a country's villages would constitute preparations to commit depredation, punishable with imprisonment of either description for a term which may extend to seven years, fine, and forfeiture of any property used or intended to be used in committing the depredation, even if the raid itself is thwarted.",
+            "negative": "Section 150 (Concealing with intent to facilitate design to wage war) punishes concealing, by act or illegal omission, the existence of a design to wage war against the Government of India, with intent or knowledge that the concealment is likely to facilitate the waging of such war — punishable with imprisonment up to ten years and fine, a different offence concerned with concealment of plans against India's own Government rather than preparation for raids on a foreign State's territory."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "Section 154 provides for forfeiture of property in addition to imprisonment and fine. What categories of property are liable to forfeiture under this section?",
+            "positive": "Under Section 154, the property liable to forfeiture falls into two categories: (i) any property used or intended to be used in committing the depredation (i.e., instrumentalities of the offence, such as weapons, vehicles or equipment), and (ii) any property acquired by such depredation (i.e., the proceeds or loot obtained from the raid). Both categories may be forfeited in addition to the sentence of imprisonment of either description for a term which may extend to seven years and liability to fine.",
+            "negative": "Section 155 (Receiving property taken by war or depredation mentioned in sections 153 and 154) provides for forfeiture of 'the property so received' — that is, property received by a person knowing it to have been taken in the commission of the offences under Sections 153 and 154 — a narrower forfeiture confined to the property actually received by the receiver, rather than instrumentalities or proceeds in the hands of the original depredator."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "How does the punishment under Section 154 for depredation on a friendly foreign State's territory compare with the punishment under Section 153 for waging war against that same foreign State?",
+            "positive": "Section 153 punishes waging war, attempting to wage war, or abetting the waging of war against the government of a foreign State at peace with India with imprisonment for life (to which fine may be added), or imprisonment of either description for a term which may extend to seven years (to which fine may be added), or with fine. Section 154 punishes the lesser conduct of committing or preparing to commit depredation on the territories of such a State with imprisonment of either description for a term which may extend to seven years, fine, and forfeiture of property used in or acquired by the depredation. Notably, Section 153 has a life-imprisonment alternative and a fine-only alternative that Section 154 lacks, while only Section 154 carries a forfeiture consequence.",
+            "negative": "**153. Waging war against Government of any foreign State at peace with Government of India.—**Whoever wages war against the Government of any foreign State at peace with the Government of India or attempts to wage such war, or abets the waging of such war, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "Section 154 (depredation on a friendly foreign State's territory) and Section 149 (collecting arms to wage war against the Government of India) both involve preparatory conduct with weapons or resources. How do they differ in their object and punishment?",
+            "positive": "Section 154 punishes depredation, or preparations to commit depredation, on the territories of a foreign State at peace with the Government of India — the object protected is a friendly foreign State's territory, and the punishment is imprisonment up to seven years, fine, and forfeiture of property used in or acquired by the depredation. Section 149 punishes collecting men, arms or ammunition, or otherwise preparing to wage war, with the intention of waging or being prepared to wage war against the Government of India — the object protected is the Government of India itself, and the punishment is imprisonment for life or up to ten years, with fine (no forfeiture provision). Section 149 thus carries a higher maximum (life imprisonment) than Section 154 (capped at seven years), reflecting the greater gravity of preparing to attack India's own Government.",
+            "negative": "**149. Collecting arms, etc., with intention of waging war against Government of India.—** Whoever collects men, arms or ammunition or otherwise prepares to wage war with the intention of either waging or being prepared to wage war against the Government of India, shall be punished with imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "Does Section 154 require that the depredation be committed by an organised armed group, or can a single individual's act of plundering on a friendly foreign State's territory fall within the section?",
+            "positive": "Section 154 simply provides that 'whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India' is liable under the section — the text does not impose any requirement that the offence be committed by an organised group as opposed to a single individual. The punishment of imprisonment up to seven years, fine, and forfeiture of property used in or acquired by the depredation applies to 'whoever' commits or prepares to commit the depredation, regardless of whether they act alone or with others.",
+            "negative": "Section 148 (Conspiracy to commit offences punishable by section 147), by its very nature as a conspiracy offence, necessarily requires an agreement between two or more persons — within or without and beyond India — to commit an offence under Section 147, or to overawe the Central Government or any State Government by criminal force, punishable with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 154",
+            "anchor": "If a foreign State is not at peace with India at the relevant time — for example, if active hostilities are ongoing between the two countries — does Section 154 apply to depredation committed on that State's territory by Indian nationals?",
+            "positive": "No. Section 154 is expressly limited to depredation, or preparations for depredation, 'on the territories of any foreign State at peace with the Government of India.' If the foreign State is not at peace with India at the relevant time, this condition is not satisfied, and the specific offence under Section 154 would not apply to depredation committed on that State's territory, although other provisions of law (such as those governing the conduct of hostilities) may be relevant.",
+            "negative": "Section 156 (Public servant voluntarily allowing prisoner of State or war to escape) applies to a public servant having custody of any State prisoner or prisoner of war who voluntarily allows such prisoner to escape — its application does not turn on the peacetime or wartime status of relations with a particular foreign State, but on the custodial relationship between the public servant and the prisoner."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 147 – Waging war against Government of India",
+            "section_b": "Section 148 – Conspiracy to wage war",
+            "text_a": "Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with death or imprisonment for life and fine.",
+            "text_b": "Whoever conspires to wage war against the Government of India or to overawe the Government by criminal force shall be punished with imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 147 punishes actual waging, attempting or abetting war (highest penalty: death or life); Section 148 punishes mere conspiracy to wage such war (lower penalty: life or up to ten years), reflecting the preparatory nature of conspiracy."
+        },
+        {
+            "section_a": "Section 149 – Collecting arms to wage war",
+            "section_b": "Section 150 – Concealing design to wage war",
+            "text_a": "Collecting men, arms or ammunition or otherwise preparing to wage war against the Government of India — punishable with life imprisonment or up to ten years.",
+            "text_b": "Concealing by any act or illegal omission the existence of a design to wage war against the Government of India — punishable with imprisonment up to ten years.",
+            "label": "similar",
+            "explanation": "Both sections criminalise preparatory acts short of actual war-waging; Section 149 targets active preparation (collecting arms), while Section 150 targets passive facilitation (concealing a known design)."
+        },
+        {
+            "section_a": "Section 153 – Waging war against friendly foreign State",
+            "section_b": "Section 154 – Depredation on territories of friendly foreign State",
+            "text_a": "Waging or abetting war against a foreign State at peace with India — life imprisonment or up to seven years and fine.",
+            "text_b": "Committing depredation or preparing to commit depredation on territories of a foreign State at peace with India — up to seven years, fine and forfeiture.",
+            "label": "similar",
+            "explanation": "Both sections protect friendly foreign States from Indian nationals' hostile acts but Section 153 addresses full-scale warfare while Section 154 addresses smaller-scale raids/looting ('depredation')."
+        },
+        {
+            "section_a": "Section 156 – Voluntary escape of State prisoner",
+            "section_b": "Section 157 – Negligent escape of State prisoner",
+            "text_a": "Public servant voluntarily allowing a State prisoner to escape — life imprisonment or up to ten years and fine.",
+            "text_b": "Public servant negligently suffering a State prisoner to escape — simple imprisonment up to three years and fine.",
+            "label": "different",
+            "explanation": "Both apply to public servants who are custodians of State prisoners, but Section 156 punishes intentional release (far higher penalty) while Section 157 punishes mere negligence (much lower penalty)."
+        },
+        {
+            "section_a": "Section 147 – Waging war (against Government of India)",
+            "section_b": "Section 152 – Endangering sovereignty, unity and integrity",
+            "text_a": "Waging, attempting to wage, or abetting war against the Government of India — death or imprisonment for life and fine.",
+            "text_b": "Exciting or attempting to excite secession, armed rebellion, subversive activities, or endangering sovereignty or integrity of India by words, signs, electronic communication or financial means — life imprisonment or up to seven years and fine.",
+            "label": "different",
+            "explanation": "Section 147 addresses violent armed conflict against the state; Section 152 addresses incitement and propaganda that endanger national unity without necessarily involving armed action."
+        },
+        {
+            "section_a": "Section 151 – Assaulting President/Governor",
+            "section_b": "Section 147 – Waging war against Government of India",
+            "text_a": "Assaulting or wrongfully restraining or overawing the President or Governor to compel or restrain exercise of lawful powers — imprisonment up to seven years and fine.",
+            "text_b": "Waging war against the Government of India — death or imprisonment for life and fine.",
+            "label": "different",
+            "explanation": "Both involve threats or force against constitutional authority, but Section 151 targets coercion of specific constitutional functionaries through assault or overawing; Section 147 targets armed insurrection against the Government at large."
+        },
+        {
+            "section_a": "Section 155 – Receiving depredation property",
+            "section_b": "Section 158 – Aiding escape of State prisoner",
+            "text_a": "Receiving property known to be taken by depredation on a friendly foreign State's territories — imprisonment up to seven years, fine and forfeiture.",
+            "text_b": "Knowingly aiding, rescuing, or harbouring an escaped State prisoner or prisoner of war — imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 155 punishes complicity in depredation offences through receiving stolen property; Section 158 punishes complicity in State prisoner custody offences through active assistance in escape."
+        },
+        {
+            "section_a": "Section 148 – Conspiracy to wage war",
+            "section_b": "Section 150 – Concealing design to wage war",
+            "text_a": "Conspiring to wage war against the Government of India — imprisonment for life or up to ten years and fine. No overt act required.",
+            "text_b": "Concealing the existence of a design to wage war by any act or illegal omission — imprisonment up to ten years and fine.",
+            "label": "similar",
+            "explanation": "Both cover passive/indirect support for war-waging: Section 148 punishes the conspirators themselves; Section 150 punishes any third party who knows and conceals the design."
+        },
+        {
+            "section_a": "Section 153 – War against friendly foreign State",
+            "section_b": "Section 147 – War against Government of India",
+            "text_a": "Waging or abetting war against a foreign State at peace with India — imprisonment for life or up to seven years and fine.",
+            "text_b": "Waging or abetting war against the Government of India — death or imprisonment for life and fine.",
+            "label": "different",
+            "explanation": "Both criminalise waging war but Section 147 is the most serious (carries death penalty) targeting the Indian state; Section 153 targets hostile acts against friendly foreign states (no death penalty)."
+        },
+        {
+            "section_a": "Section 149 – Collecting arms to wage war",
+            "section_b": "Section 147 – Waging war",
+            "text_a": "Collecting men, arms or ammunition with the intent to wage war against the Government of India — imprisonment for life or up to ten years.",
+            "text_b": "Waging war, attempting to wage war, or abetting the waging of war against the Government of India — death or imprisonment for life.",
+            "label": "different",
+            "explanation": "Section 149 criminalises preparatory acts (arms collection) before war begins; Section 147 criminalises actual waging, attempting, or abetting war. The former is punished less severely than the latter."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What is the difference between waging war and conspiring to wage war under the BNS?",
+            "relevant_section": "Section 147 and 148",
+            "relevant_text": "Section 147 punishes actual waging, attempting or abetting war — death or life imprisonment. Section 148 punishes conspiracy to wage war or to overawe the government by criminal force — life imprisonment or up to ten years. Crucially, Section 148 conspiracy requires no overt act in pursuance.",
+            "distractor_section": "Section 149",
+            "distractor_text": "Collecting arms or preparing to wage war — life imprisonment or up to ten years."
+        },
+        {
+            "query": "Can comments criticising government policy be prosecuted under Section 152?",
+            "relevant_section": "Section 152",
+            "relevant_text": "No. Comments expressing disapprobation of government measures with a view to obtaining alteration by lawful means, without exciting secession or armed rebellion, do not constitute an offence under Section 152.",
+            "distractor_section": "Section 147",
+            "distractor_text": "Waging war against the Government of India — death or imprisonment for life."
+        },
+        {
+            "query": "What is the liability of a jailer who negligently lets a State prisoner escape versus one who lets them escape intentionally?",
+            "relevant_section": "Section 156 and 157",
+            "relevant_text": "Voluntarily allowing escape (S.156): imprisonment for life or up to ten years and fine. Negligently suffering escape (S.157): simple imprisonment up to three years and fine.",
+            "distractor_section": "Section 158",
+            "distractor_text": "Aiding or harbouring an escaped State prisoner: imprisonment for life or up to ten years and fine."
+        },
+        {
+            "query": "What happens to property looted from a friendly foreign country's territory?",
+            "relevant_section": "Section 154 and 155",
+            "relevant_text": "Under Section 154, property used or acquired by depredation is subject to forfeiture. Under Section 155, anyone who receives such property knowing it to be obtained by depredation is punishable with up to seven years and fine, and the property received is also forfeited.",
+            "distractor_section": "Section 153",
+            "distractor_text": "Waging war against a friendly foreign State: imprisonment for life or up to seven years and fine."
+        },
+        {
+            "query": "If a person forcibly detains the Governor of a State to prevent him from signing a bill, what offence is committed?",
+            "relevant_section": "Section 151",
+            "relevant_text": "Whoever with the intention of inducing or compelling the President or Governor to exercise or refrain from exercising any lawful powers, assaults, wrongfully restrains or overawes such President or Governor by criminal force, shall be punished with imprisonment up to seven years and fine.",
+            "distractor_section": "Section 147",
+            "distractor_text": "Waging war against the Government of India — death or imprisonment for life."
+        }
+    ]
+}

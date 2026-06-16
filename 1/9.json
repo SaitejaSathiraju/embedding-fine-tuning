@@ -1,0 +1,606 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter IX: Of Offences Relating to Elections (Sections 169-177)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 170",
+            "anchor": "A candidate gives food and alcohol to voters to induce them to vote. What election offence is this?",
+            "positive": "This is bribery under Section 170, specifically 'treating'. Whoever gives a gratification to any person with the object of inducing them to exercise any electoral right, or accepts gratification as a reward for exercising any such right, commits bribery. Bribery by treating (gratification in food, drink, entertainment or provision) is punishable with fine only.",
+            "negative": "Whoever voluntarily interferes or attempts to interfere with the free exercise of any electoral right commits undue influence at an election."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "A party promises to implement a free electricity policy to win votes. Is this electoral bribery?",
+            "positive": "No. A declaration of public policy or a promise of public action shall not be an offence under Section 170 (bribery). The promise must be of private gratification to a specific person to constitute bribery.",
+            "negative": "A declaration of public policy or a promise of public action or the mere exercise of a legal right without intent to interfere with an electoral right shall not be deemed to be undue influence."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "A political leader tells a voter that God will curse them if they vote for the opposition. Is this an electoral offence?",
+            "positive": "Yes. Whoever induces or attempts to induce a candidate or voter to believe that he or any person in whom he is interested will become or will be rendered an object of Divine displeasure or spiritual censure, is deemed to interfere with the free exercise of the electoral right — constituting undue influence under Section 171.",
+            "negative": "Bribery involves giving or accepting gratification to induce or reward exercise of any electoral right. A religious threat does not involve material gratification."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "A person votes twice at the same election using their own name the second time. Is this personation?",
+            "positive": "Yes. Whoever having voted once at an election applies at the same election for a voting paper in his own name commits the offence of personation at an election under Section 172.",
+            "negative": "Whoever applies for a voting paper in the name of any other person, whether living or dead, or in a fictitious name, also commits personation. Both forms attract the same punishment."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "What is the punishment for electoral bribery?",
+            "positive": "Whoever commits bribery shall be punished with imprisonment up to one year or with fine or with both. However, bribery by treating (gratification in food, drink, entertainment or provision) shall be punished with fine only.",
+            "negative": "Whoever commits undue influence or personation at an election shall be punished with imprisonment up to one year or with fine or with both."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "A campaign worker threatens a voter with bodily harm if they vote for a rival party. What is the punishment?",
+            "positive": "This is undue influence. Whoever voluntarily interferes or attempts to interfere with the free exercise of any electoral right, including threatening any candidate or voter with injury of any kind, shall be punished with imprisonment up to one year or fine or both.",
+            "negative": "Bribery is punishable with imprisonment up to one year or fine or both; bribery by treating is punishable with fine only."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "A person publishes a false statement about a candidate's criminal history to damage their election chances. What offence is committed?",
+            "positive": "Whoever with intent to affect the result of an election makes or publishes any statement purporting to be a statement of fact which is false and which he knows or believes to be false or does not believe to be true in relation to the personal character or conduct of any candidate shall be punished with fine.",
+            "negative": "Whoever with intent to affect the result of an election makes or publishes statements purporting to be facts about a candidate — without being false — does not commit any offence."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "A supporter spends money on a candidate's campaign without the candidate's written authority. Is this an offence?",
+            "positive": "Yes. Whoever without the general or special authority in writing of a candidate incurs expenses for promoting or procuring the election of such candidate (e.g., holding a public meeting, advertisement) shall be punished with fine up to ten thousand rupees. Expenses under ten rupees may be retrospectively authorised in writing by the candidate within ten days.",
+            "negative": "Whoever being required by law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine up to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "A candidate fails to maintain records of election expenses as required by law. What is the punishment?",
+            "positive": "Whoever being required by any law or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine up to five thousand rupees.",
+            "negative": "Whoever without authority in writing of a candidate incurs expenses for promoting the election of such candidate shall be punished with fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "Can a person authorised to vote as a proxy commit personation at an election?",
+            "positive": "No. Section 172 provides that nothing in the section shall apply to a person who has been authorised to vote as proxy for an elector under any law for the time being in force insofar as he votes as a proxy for such elector.",
+            "negative": "Whoever applies for a voting paper in the name of any other person, whether living or dead, or in a fictitious name commits personation."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "What is the distinction between bribery and undue influence in elections?",
+            "positive": "Bribery (Section 170) involves material gratification — giving or accepting money, goods, or entertainment to induce exercise of an electoral right. Undue influence (Section 171) involves non-material coercion — threats of injury, spiritual threats, or other interference with free exercise of the electoral right without necessarily any exchange of property.",
+            "negative": "Personation at election: voting in someone else's name or voting twice under the same election."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "Is a true but damaging statement about a candidate's character an offence under Section 175?",
+            "positive": "No. Section 175 only punishes statements which are false and which the person knows or believes to be false or does not believe to be true. A true statement about a candidate's character or conduct, even if damaging, is not an offence under this section.",
+            "negative": "Whoever without authority of the candidate incurs expenses for the candidate's election shall be punished with fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "Is a person convicted of election bribery by treating liable to imprisonment?",
+            "positive": "No. Section 173 provides that bribery by treating shall be punished with fine only. Treating is defined as the form of bribery where the gratification consists in food, drink, entertainment or provision.",
+            "negative": "Undue influence and personation at an election are punishable with imprisonment up to one year or fine or both."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "If a person accepts a bribe in exchange for not voting, have they committed the offence of bribery?",
+            "positive": "Yes. Bribery extends to rewarding a person for having exercised any electoral right, and 'electoral right' includes the right to refrain from voting. Accepting gratification as a reward for exercising (or not exercising) the electoral right constitutes bribery.",
+            "negative": "Whoever makes or publishes any false statement about a candidate's personal character with intent to affect the election result shall be punished with fine."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "If someone spends eight rupees on a candidate's campaign posters without authority and the candidate approves in writing nine days later, is this an offence?",
+            "positive": "No. A person who incurs expenses not exceeding ten rupees without authority and obtains the candidate's written approval within ten days from the date the expenses were incurred is deemed to have incurred such expenses with the authority of the candidate — and commits no offence.",
+            "negative": "Whoever being required by law to keep accounts of election expenses fails to do so shall be punished with fine up to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "Election bribery scandal: party worker caught handing out cash envelopes outside polling booth, news report says voters were told money was a 'reward' for having already voted for the party.",
+            "positive": "Section 170 (Bribery): a person who gives a gratification to any person with the object of inducing him or any other person to exercise any electoral right, or of rewarding any person for having exercised any such right, commits the offence of bribery.",
+            "negative": "Section 171(2)(a) (Undue influence): whoever threatens any candidate or voter, or any person in whom a candidate or voter is interested, with injury of any kind shall be deemed to interfere with the free exercise of the electoral right."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "What are the essential ingredients required to establish the offence of bribery under Section 170 of the BNS?",
+            "positive": "The essential ingredients of bribery under Section 170 are: (i) giving a gratification to any person with the object of inducing him or any other person to exercise any electoral right, or rewarding any person for having exercised such right; or (ii) accepting, for oneself or another, any gratification as a reward for exercising any electoral right or for inducing or attempting to induce another to exercise such right. A declaration of public policy or promise of public action is excluded from the offence.",
+            "negative": "Section 172 (Personation at elections): applying for a voting paper in the name of another person, living or dead, or in a fictitious name, or, having voted once, applying again in one's own name, commits personation."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "Section 170(2) and (3) BNS — deeming provisions for offers, attempts and acceptance of gratification in bribery cases",
+            "positive": "Under Section 170(2), a person who offers, or agrees to give, or offers or attempts to procure, a gratification shall be deemed to give a gratification. Under Section 170(3), a person who obtains or agrees to accept or attempts to obtain a gratification shall be deemed to accept a gratification, and a person who accepts a gratification as a motive for doing what he does not intend to do, or as a reward for doing what he has not done, shall be deemed to have accepted the gratification as a reward.",
+            "negative": "Section 176 (Illegal payments in connection with an election): whoever without the general or special authority in writing of a candidate incurs or authorises expenses for promoting the election of such candidate shall be punished with fine which may extend to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "If a person merely offers a gratification to a voter but the voter refuses to accept it, has the offence of bribery already been completed?",
+            "positive": "Yes. Under Section 170(2), a person who offers, or agrees to give, or offers or attempts to procure, a gratification shall be deemed to give a gratification — so the act of offering itself constitutes the giving of gratification for the purposes of the bribery offence under Section 170(1).",
+            "negative": "Section 169 defines 'electoral right' as the right of a person to stand, or not to stand as, or to withdraw from being, a candidate or to vote or refrain from voting at an election — this defined term is used throughout the bribery and undue influence provisions."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "Section 169 BNS defines 'candidate' and 'electoral right' — how do these definitions apply to the offence of bribery under Section 170?",
+            "positive": "Section 170's offence of bribery operates by reference to the definition of 'electoral right' in Section 169(b), i.e., the right of a person to stand, or not to stand as, or to withdraw from being, a candidate, or to vote or refrain from voting at an election. Bribery consists of giving or accepting gratification to induce or reward the exercise of any such electoral right.",
+            "negative": "Section 175 (False statement in connection with an election): whoever with intent to affect the result of an election makes or publishes any false statement of fact regarding the personal character or conduct of any candidate, which he knows or believes to be false, shall be punished with fine."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "How does bribery under Section 170 differ from personation under Section 172 in terms of the conduct targeted?",
+            "positive": "Bribery under Section 170 targets the corruption of a voter's or candidate's will through giving or accepting gratification to induce or reward the exercise of an electoral right. It is an offence against the integrity of the decision-making process itself.",
+            "negative": "Section 172 (Personation at elections) targets fraud in the identity of the voter: applying for a voting paper in the name of another person (living or dead) or a fictitious name, or voting a second time in one's own name after having already voted once, commits personation at an election."
+        },
+        {
+            "target_section_id": "Section 170",
+            "anchor": "A returning officer wants to know: does promising a free electricity scheme as part of a party's election manifesto amount to bribery under Section 170, or is it protected?",
+            "positive": "It is protected. The proviso to Section 170(1) states that a declaration of public policy or a promise of public action shall not be an offence under Section 170. A manifesto promise of a public welfare scheme is a declaration of public policy, not bribery.",
+            "negative": "Section 171(3) similarly protects a declaration of public policy or a promise of public action, or the mere exercise of a legal right without intent to interfere with an electoral right, from being deemed undue influence."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "Goons linked to a candidate threaten shopkeepers in a village that their shops will be vandalised if they don't vote for a particular party. What offence under the election chapter does this describe?",
+            "positive": "This is undue influence at an election under Section 171. Section 171(2)(a) provides that whoever threatens any candidate or voter, or any person in whom a candidate or voter is interested, with injury of any kind shall be deemed to interfere with the free exercise of the electoral right within the meaning of Section 171(1).",
+            "negative": "Section 170 (Bribery) deals with giving or accepting gratification — money, goods or other reward — to induce or reward the exercise of an electoral right, which is a distinct mode of corrupting elections from threats of injury."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "What are the essential ingredients of the offence of 'undue influence at an election' under Section 171 of the BNS?",
+            "positive": "The essential ingredient under Section 171(1) is voluntarily interfering or attempting to interfere with the free exercise of any electoral right. Without limiting this generality, Section 171(2) deems two specific acts to constitute such interference: (a) threatening any candidate or voter, or any person in whom they are interested, with injury of any kind; or (b) inducing or attempting to induce a candidate or voter to believe that he or someone in whom he is interested will become an object of Divine displeasure or spiritual censure.",
+            "negative": "Section 172 (Personation at elections) covers applying for a voting paper in another's name or a fictitious name, or voting a second time in one's own name, and abetting, procuring or attempting to procure such voting."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "Does Section 171(3) of the BNS create any exception for promises of public policy in cases of alleged undue influence?",
+            "positive": "Yes. Section 171(3) provides that a declaration of public policy or a promise of public action, or the mere exercise of a legal right without intent to interfere with an electoral right, shall not be deemed to be interference within the meaning of Section 171.",
+            "negative": "Section 170(1) proviso similarly excludes a declaration of public policy or a promise of public action from being an offence of bribery."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "If a person genuinely exercises a legal right (such as terminating a tenancy for unrelated reasons) and a tenant alleges this was done to coerce his vote, is this automatically undue influence under Section 171?",
+            "positive": "No. Section 171(3) excludes from the scope of undue influence 'the mere exercise of a legal right without intent to interfere with an electoral right'. Only where the legal right is exercised with the intent to interfere with the free exercise of an electoral right would Section 171 be attracted.",
+            "negative": "Section 174 prescribes that whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "Section 169(b) defines 'electoral right' — explain how this definition operates within the undue influence offence under Section 171.",
+            "positive": "Section 171(1) makes it an offence to voluntarily interfere or attempt to interfere with the 'free exercise of any electoral right' — a phrase defined in Section 169(b) as the right of a person to stand, or not to stand as, or to withdraw from being, a candidate, or to vote or refrain from voting at an election. Threats or spiritual coercion that interfere with any of these rights fall under Section 171.",
+            "negative": "Section 176 deals with illegal payments in connection with an election — incurring expenses without the general or special authority in writing of a candidate for promoting his election, punishable with fine up to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "Threatening a voter with physical injury versus threatening a voter with 'Divine displeasure' — are both treated as undue influence under Section 171, or only the former?",
+            "positive": "Both are treated as undue influence under Section 171(2). Clause (a) covers threatening any candidate or voter (or a person in whom they are interested) with injury of any kind, while clause (b) covers inducing or attempting to induce a candidate or voter to believe that he or someone in whom he is interested will become an object of Divine displeasure or spiritual censure. Both are deemed to interfere with the free exercise of the electoral right under Section 171(1).",
+            "negative": "Section 172's proviso states that nothing in that section shall apply to a person authorised to vote as proxy for an elector under any law for the time being in force, in so far as he votes as such proxy."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "What punishment does a person convicted of undue influence at an election under Section 171 face?",
+            "positive": "Section 174 provides that whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Section 173 provides that whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, except that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 171",
+            "anchor": "How is the offence of undue influence under Section 171 distinguished from the offence of personation under Section 172?",
+            "positive": "Undue influence under Section 171 consists of voluntarily interfering or attempting to interfere with the free exercise of any electoral right — for instance, by threats of injury or by inducing belief in Divine displeasure. It targets coercion of the voter's or candidate's will.",
+            "negative": "Personation under Section 172 consists of applying for a voting paper in the name of any other person, living or dead, or in a fictitious name, or, having voted once, applying again in one's own name at the same election — it targets fraudulent impersonation in the act of voting, not coercion of will."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "Election fraud case: a man is found to have collected and submitted four ballot papers in the names of his deceased relatives at a polling station. What offence has he committed?",
+            "positive": "He has committed personation at an election under Section 172, which covers applying for a voting paper in the name of any other person, whether living or dead, or in a fictitious name.",
+            "negative": "Section 170(1) defines bribery as giving a gratification to any person with the object of inducing him or any other person to exercise any electoral right, or accepting gratification as a reward for exercising or for inducing another to exercise any such right."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "What are the essential ingredients of 'personation at an election' under Section 172, including the modes of liability for abetment?",
+            "positive": "Section 172 covers: (i) applying for a voting paper in the name of any other person, whether living or dead, or in a fictitious name; (ii) having voted once at an election, applying at the same election for a voting paper in one's own name; and (iii) abetting, procuring or attempting to procure the voting by any person in either of these ways. Any of these constitutes the offence of personation at an election, subject to the proxy-voting exception.",
+            "negative": "Section 171(2)(b) deems a person to interfere with the free exercise of an electoral right where he induces or attempts to induce a candidate or voter to believe he or someone in whom he is interested will become an object of Divine displeasure or spiritual censure."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "A registered proxy votes on behalf of an elector under the applicable proxy-voting law. Could this attract liability for personation under Section 172?",
+            "positive": "No. The proviso to Section 172 expressly states that nothing in the section shall apply to a person who has been authorised to vote as proxy for an elector under any law for the time being in force, in so far as he votes as a proxy for such elector.",
+            "negative": "Section 176's proviso similarly carves out an exception: if a person incurs unauthorised expenses not exceeding ten rupees and obtains the candidate's written approval within ten days, he is deemed to have incurred the expenses with the candidate's authority."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "Under Section 169(a), a 'candidate' is a person nominated as a candidate at an election. Does this definition have any bearing on who can commit personation under Section 172?",
+            "positive": "Section 172 does not restrict the offence of personation to candidates — it applies to 'whoever' applies for a voting paper in another's name or a fictitious name, or votes twice, or abets such conduct. The defined term 'candidate' in Section 169(a) is more directly relevant to Sections 170, 171, 175 and 176, which speak of inducing or affecting a 'candidate'.",
+            "negative": "Section 177 makes it an offence for a person required by law to keep accounts of election expenses to fail to keep such accounts, punishable with fine which may extend to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "If a person votes once validly and then, due to a clerical error by polling staff, is handed a second ballot paper which he accepts and casts in his own name, has he committed personation under Section 172?",
+            "positive": "On the text of Section 172, a person who having voted once at an election applies at the same election for a voting paper in his own name commits personation, regardless of how the second opportunity arose; the section as drafted does not carve out an exception for clerical errors by polling staff (unlike the express proxy-voting exception in its proviso).",
+            "negative": "Section 175 punishes a false statement made or published with intent to affect the result of an election, in relation to the personal character or conduct of a candidate, which the maker knows or believes to be false — a different kind of electoral wrongdoing concerning campaign speech rather than the voting act."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "What is the prescribed punishment for personation at an election committed under Section 172?",
+            "positive": "Section 174 provides that whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Section 173 provides that whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, except that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "How does personation at an election under Section 172 differ from making a false statement in connection with an election under Section 175?",
+            "positive": "Personation under Section 172 is a fraud committed in the act of voting itself — applying for a voting paper in another's name, a fictitious name, or voting twice in one's own name, or abetting such conduct.",
+            "negative": "False statement under Section 175 is a fraud committed through campaign communication — making or publishing a statement of fact about a candidate's personal character or conduct, known or believed to be false, with intent to affect the election result, punishable with fine."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "A man is convicted of bribing voters with cash payments (not food or drink). What sentence can the court impose under the BNS?",
+            "positive": "Section 173 provides that whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. Since cash payment is not 'treating' (which is limited to food, drink, entertainment or provision), the full range of punishment — imprisonment up to one year, or fine, or both — is available.",
+            "negative": "Section 176 punishes illegal payments in connection with an election — incurring or authorising election expenses without the candidate's general or special written authority — with fine which may extend to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "What are the essential elements determining the punishment prescribed under Section 173 for the offence of bribery, including the special rule for 'treating'?",
+            "positive": "Section 173 prescribes that bribery (as defined in Section 170) shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. However, the proviso carves out an exception: bribery by 'treating' shall be punished with fine only. The Explanation to Section 173 defines 'treating' as that form of bribery where the gratification consists in food, drink, entertainment, or provision.",
+            "negative": "Section 174 prescribes that the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, with no separate 'treating'-type exception."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "Section 173 BNS — punishment for bribery — cross-reference to the Explanation defining 'treating'",
+            "positive": "The Explanation to Section 173 defines 'treating' as that form of bribery where the gratification consists in food, drink, entertainment, or provision. This Explanation governs the application of the proviso to Section 173, under which bribery by treating attracts fine only rather than the general punishment of imprisonment up to one year, or fine, or both.",
+            "negative": "Section 169(b) defines 'electoral right' as the right of a person to stand, or not to stand as, or to withdraw from being, a candidate, or to vote or refrain from voting at an election — a definition used to determine the scope of the bribery offence under Section 170 itself."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "If gratification consists of providing free transport (e.g., a bus ride) to voters rather than food, drink, entertainment, or provision, does the lesser 'treating' punishment under Section 173 apply?",
+            "positive": "Based strictly on the Explanation to Section 173, 'treating' is limited to gratification consisting in food, drink, entertainment, or provision. Free transport is not among the categories listed, so on the face of the text, bribery by providing free transport would not fall within the 'treating' proviso and would attract the general punishment of imprisonment up to one year, or fine, or both.",
+            "negative": "Section 171(2)(a) deems threatening any candidate or voter, or any person in whom they are interested, with injury of any kind to be interference with the free exercise of the electoral right, attracting the punishment under Section 174."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "Why does the punishment scheme under Section 173 treat 'bribery by treating' more leniently (fine only) compared to other forms of bribery (imprisonment or fine)?",
+            "positive": "Section 173 punishes general bribery with imprisonment up to one year, or fine, or both, but its proviso punishes 'bribery by treating' — where the gratification consists in food, drink, entertainment, or provision, as defined in the Explanation — with fine only, reflecting that such in-kind, often low-value gratification is treated as a lesser form of electoral corruption than monetary or other bribery.",
+            "negative": "Section 177 punishes failure to keep election accounts (where required by law) with fine which may extend to five thousand rupees, reflecting a purely regulatory, fine-only offence unrelated to bribery."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "Compare the punishment under Section 173 (bribery) with the punishment under Section 174 (undue influence or personation) in terms of maximum imprisonment.",
+            "positive": "Under Section 173, bribery (other than by treating) is punishable with imprisonment of either description for a term which may extend to one year, or with fine, or with both — the same maximum imprisonment term as under Section 174.",
+            "negative": "Section 174 provides that whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both — identical in maximum term to the general bribery punishment under Section 173."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "Punishment under Section 173 for bribery versus the fine prescribed under Section 175 for a false statement about a candidate — which carries the heavier maximum penalty?",
+            "positive": "Section 173 (bribery, other than by treating) carries the heavier maximum penalty — imprisonment of either description for a term which may extend to one year, or fine, or both — compared to Section 175.",
+            "negative": "Section 175 provides that whoever, with intent to affect the result of an election, makes or publishes a false statement of fact regarding the personal character or conduct of a candidate, which he knows or believes to be false or does not believe to be true, shall be punished with fine — fine only, with no imprisonment provided."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "A person is convicted of both threatening a rival candidate's supporters and impersonating a deceased voter at the polling booth. What single punishment provision covers both these convictions?",
+            "positive": "Section 174 covers both: whoever commits the offence of undue influence (Section 171, which includes threatening a candidate or voter with injury) or personation at an election (Section 172, which includes voting in the name of a deceased person) shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Section 173 provides that whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, except that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "What are the essential elements of the punishment prescribed under Section 174 for undue influence or personation at an election?",
+            "positive": "Section 174 provides a single punishment provision for two distinct offences defined elsewhere in the Chapter — undue influence at an election (Section 171) and personation at an election (Section 172). Whoever commits either offence shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. Unlike Section 173, there is no carve-out for a lesser fine-only category.",
+            "negative": "Section 170 defines the offence of bribery as giving a gratification to induce or reward the exercise of any electoral right, or accepting such gratification as a reward, subject to the proviso excluding declarations of public policy or promises of public action."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "Section 174 BNS prescribes 'imprisonment of either description' for undue influence or personation — what does 'either description' mean and is there a minimum term?",
+            "positive": "Section 174 prescribes 'imprisonment of either description for a term which may extend to one year, or with fine, or with both' — meaning the court may impose either simple or rigorous imprisonment up to a maximum of one year, with no minimum term specified, or a fine, or both punishments together.",
+            "negative": "Section 173 likewise prescribes imprisonment of either description for a term which may extend to one year, or fine, or both, for general bribery, but additionally provides that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "If a person is found guilty solely of bribery by treating (gratification consisting only of food and drink), can the court sentence them under Section 174 instead of Section 173 to impose imprisonment?",
+            "positive": "No. Section 174 only applies to the offences of undue influence (Section 171) and personation (Section 172). Bribery, including bribery by treating, is governed exclusively by Section 173, under which bribery by treating shall be punished with fine only — Section 174's imprisonment option cannot be invoked for a bribery-by-treating conviction.",
+            "negative": "Section 173 provides that whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, save that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "Section 171 and Section 172 define the offences of undue influence and personation respectively — how does Section 174 relate to these two provisions structurally?",
+            "positive": "Section 174 is the dedicated punishment provision for the two offences defined separately in Section 171 (undue influence at an election) and Section 172 (personation at an election). Rather than each defining section prescribing its own punishment, Section 174 consolidates the punishment for both into a single provision: imprisonment of either description for a term which may extend to one year, or fine, or both.",
+            "negative": "Section 169 is a definitions provision applicable 'for the purposes of this Chapter', defining 'candidate' and 'electoral right', terms which are then used in Sections 170, 171, 175 and 176."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "How does the maximum punishment under Section 174 for personation compare with the fine-only punishment under Section 177 for failure to keep election accounts?",
+            "positive": "Section 174 prescribes imprisonment of either description for a term which may extend to one year, or fine, or both, for personation at an election (among other offences) — a substantially more severe maximum punishment than Section 177.",
+            "negative": "Section 177 provides that whoever, being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election, fails to keep such accounts shall be punished with fine which may extend to five thousand rupees — a fine-only, regulatory offence."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "A first-time offender is convicted under Section 174 for a relatively minor act of undue influence (a single verbal threat with no actual harm caused). Could the court impose a fine instead of imprisonment?",
+            "positive": "Yes. Section 174 gives the court discretion: it provides for imprisonment of either description for a term which may extend to one year, 'or with fine, or with both' — so a fine alone, without any imprisonment, is a permissible sentence for an offence under Section 174.",
+            "negative": "Section 170(1) defines bribery to include accepting gratification as a reward for exercising any electoral right or for inducing or attempting to induce any other person to exercise any such right, an offence punishable separately under Section 173."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "Distinguish the scope of Section 174 (punishment for undue influence or personation) from Section 173 (punishment for bribery) in terms of which underlying offences each one punishes.",
+            "positive": "Section 174 prescribes punishment for two offences: undue influence at an election (defined in Section 171) and personation at an election (defined in Section 172) — both punishable with imprisonment up to one year, or fine, or both, with no fine-only carve-out.",
+            "negative": "Section 173 prescribes punishment for the single offence of bribery (defined in Section 170) — generally imprisonment up to one year, or fine, or both, but with a proviso that bribery by 'treating' (gratification of food, drink, entertainment or provision) shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "A blogger publishes an article during election season falsely claiming a candidate was previously convicted of a crime, when in fact the candidate has no such conviction, intending to damage the candidate's vote share. What offence has been committed?",
+            "positive": "This is an offence under Section 175 (False statement in connection with an election). Whoever with intent to affect the result of an election makes or publishes any statement purporting to be a statement of fact which is false and which he either knows or believes to be false or does not believe to be true, in relation to the personal character or conduct of any candidate, shall be punished with fine.",
+            "negative": "Section 170(1) proviso clarifies that a declaration of public policy or a promise of public action shall not be an offence of bribery — a different protection applicable to campaign promises rather than statements about a candidate's character."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "What are the essential ingredients an investigator must establish to prove the offence of 'false statement in connection with an election' under Section 175?",
+            "positive": "The essential ingredients under Section 175 are: (i) the accused made or published a statement purporting to be a statement of fact; (ii) the statement is false; (iii) the accused either knew or believed it to be false, or did not believe it to be true; (iv) the statement related to the personal character or conduct of a candidate; and (v) the statement was made or published with intent to affect the result of an election. If proved, the punishment is fine.",
+            "negative": "Section 172 covers applying for a voting paper in the name of another person (living or dead) or a fictitious name, or, having voted once, applying again in one's own name, or abetting such voting, constituting personation at an election."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "Section 175 BNS prescribes punishment of 'fine' for false statements about a candidate — is there any cross-reference to a separate punishment section, unlike Sections 170-172?",
+            "positive": "No. Unlike Sections 170, 171 and 172 (whose punishments are prescribed separately by Sections 173 and 174 respectively), Section 175 itself prescribes the punishment directly within the same section: whoever commits the offence described shall be punished with fine. There is no separate cross-referenced punishment provision for Section 175.",
+            "negative": "Section 173 is the dedicated punishment provision for the offence of bribery defined in Section 170, prescribing imprisonment up to one year, or fine, or both, except that bribery by treating is punished with fine only."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "A news outlet publishes a statement during an election that turns out to be false about a candidate's business dealings (not personal character), but the publisher genuinely and reasonably believed it to be true at the time. Is this an offence under Section 175?",
+            "positive": "On the text of Section 175, the offence requires that the person 'either knows or believes to be false or does not believe to be true' the statement. If the publisher genuinely believed the statement to be true, this element would not be satisfied, and no offence under Section 175 would arise — regardless of whether the statement later turns out to be false.",
+            "negative": "Section 171(3) provides that a declaration of public policy or a promise of public action, or the mere exercise of a legal right without intent to interfere with an electoral right, shall not be deemed interference within the meaning of Section 171."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "Does Section 175 require that the false statement actually affect the outcome of the election, or is intent sufficient?",
+            "positive": "Intent is sufficient. Section 175 criminalises making or publishing a false statement 'with intent to affect the result of an election' — the offence is complete upon making or publishing such a statement with the requisite intent and knowledge/belief as to falsity; the section does not require proof that the election result was actually affected.",
+            "negative": "Section 170(1)(i) similarly criminalises giving a gratification 'with the object of inducing' a person to exercise an electoral right — the offence of bribery is likewise complete on the giving with the requisite object, regardless of whether the recipient was actually induced."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "How does the offence under Section 175 (false statement about a candidate) differ from personation under Section 172 in terms of the harm targeted?",
+            "positive": "Section 175 targets harm to a candidate's reputation and electoral prospects through the dissemination of knowingly or recklessly false statements about that candidate's personal character or conduct, made with intent to affect the election result, and is punishable with fine.",
+            "negative": "Section 172 targets harm to the integrity of the voting process itself through fraudulent impersonation — applying for a voting paper in another's name, a fictitious name, or voting twice — and is punishable, via Section 174, with imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "Compare the punishment for an offence under Section 175 (false statement about a candidate) with the punishment for undue influence under Section 171 read with Section 174.",
+            "positive": "An offence under Section 175 (false statement in connection with an election) is punishable with fine only — there is no provision for imprisonment under this section.",
+            "negative": "An offence of undue influence under Section 171, read with the punishment provision in Section 174, is punishable with imprisonment of either description for a term which may extend to one year, or with fine, or with both — a more severe maximum than Section 175's fine-only punishment."
+        },
+        {
+            "target_section_id": "Section 175",
+            "anchor": "A candidate's opponent circulates a pamphlet during the campaign stating the candidate 'has been convicted of corruption' when no such conviction exists, knowing the claim is false, in order to swing votes. Apart from being a false statement under Section 175, could the conduct also fall under Section 170 (bribery)?",
+            "positive": "No, not on these facts. Section 175 is the applicable provision: making or publishing a statement purporting to be fact, which is false and known to be false, regarding the personal character or conduct of a candidate, with intent to affect the election result, is punishable with fine.",
+            "negative": "Section 170(1) requires giving or accepting a 'gratification' to induce or reward the exercise of an electoral right; circulating a false pamphlet about a candidate's character involves no gratification to any person and therefore does not constitute bribery under Section 170."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "A local businessman pays for a large hoarding advertisement promoting a candidate during the election campaign, without ever obtaining that candidate's written consent. The candidate later says they never asked for or knew about it. What offence, if any, has the businessman committed?",
+            "positive": "Section 176 (Illegal payments in connection with an election): whoever without the general or special authority in writing of a candidate incurs or authorises expenses on account of an advertisement, circular, publication or any other way for the purpose of promoting or procuring the election of such candidate shall be punished with fine which may extend to ten thousand rupees.",
+            "negative": "Section 177 (Failure to keep election accounts): whoever being required by any law or rule having the force of law to keep accounts of election expenses fails to keep such accounts shall be punished with fine which may extend to five thousand rupees."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "What are the essential ingredients of the offence of 'illegal payments in connection with an election' under Section 176, including the categories of expenditure covered?",
+            "positive": "The essential ingredients under Section 176 are: (i) the accused incurred or authorised expenses; (ii) without the general or special authority in writing of a candidate; (iii) the expenses were on account of holding a public meeting, an advertisement, circular or publication, or any other way whatsoever; and (iv) the purpose was promoting or procuring the election of such candidate. The punishment is fine which may extend to ten thousand rupees, subject to the proviso for amounts not exceeding ten rupees ratified within ten days.",
+            "negative": "Section 173 prescribes that bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both, except that bribery by treating shall be punished with fine only."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "Section 176 proviso BNS — cross-reference on retrospective authorisation of small unauthorised election expenses",
+            "positive": "The proviso to Section 176 states that if a person, having incurred expenses not exceeding ten rupees without authority, obtains within ten days from the date such expenses were incurred the approval in writing of the candidate, he shall be deemed to have incurred such expenses with the authority of the candidate — and therefore commits no offence under Section 176.",
+            "negative": "Section 170(1) proviso provides a different kind of exemption: a declaration of public policy or a promise of public action shall not be an offence of bribery, regardless of any monetary threshold or subsequent ratification."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "If a supporter incurs unauthorised election expenses of exactly twelve rupees and obtains the candidate's written approval within five days, does the proviso to Section 176 apply to exempt the supporter from liability?",
+            "positive": "No. The proviso to Section 176 only applies where the unauthorised expenses do not exceed ten rupees. Since twelve rupees exceeds this threshold, the proviso's deeming of authority (even with timely written approval) would not apply on the text of Section 176, and the general offence and fine of up to ten thousand rupees would remain applicable.",
+            "negative": "Section 174 provides that whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "Does Section 176 require the candidate's knowledge of the unauthorised expenditure for the offence to be made out, or only the absence of written authority?",
+            "positive": "Section 176 turns on the absence of 'the general or special authority in writing of a candidate' — it is the absence of written authority (general or special) that is the operative element, regardless of whether the candidate had informal knowledge of the expenditure. Authority must be in writing; mere awareness or tacit approval is not stated to suffice on the text of the section (except as provided by the ten-rupee proviso requiring written approval).",
+            "negative": "Section 171(2)(b) deems a person to interfere with the free exercise of an electoral right where he induces or attempts to induce a candidate or voter to believe he or someone in whom he is interested will become an object of Divine displeasure or spiritual censure."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "How does the offence under Section 176 (illegal payments in connection with an election) differ from bribery under Section 170 in terms of who is targeted by the prohibited conduct?",
+            "positive": "Section 176 targets unauthorised election campaign spending on behalf of a candidate (e.g., public meetings, advertisements, circulars or publications) without the candidate's written authority, punishable with fine up to ten thousand rupees — it is a regulatory offence concerning campaign finance discipline, not voter corruption.",
+            "negative": "Section 170 targets the corruption of voters or candidates themselves through giving or accepting gratification to induce or reward the exercise of an electoral right, punishable under Section 173 with imprisonment up to one year, or fine, or both (fine only for treating)."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "Compare the maximum fine prescribed under Section 176 for illegal election payments with the maximum fine prescribed under Section 177 for failure to keep election accounts.",
+            "positive": "Section 176 prescribes a fine which may extend to ten thousand rupees for incurring or authorising election expenses without the candidate's written authority.",
+            "negative": "Section 177 prescribes a fine which may extend to five thousand rupees for failing to keep accounts of election expenses where required by law or a rule having the force of law — half the maximum fine prescribed under Section 176."
+        },
+        {
+            "target_section_id": "Section 176",
+            "anchor": "A vendor supplies printed campaign banners worth fifteen thousand rupees to a candidate's campaign office on the candidate's own written instructions. Could the vendor be liable under Section 176?",
+            "positive": "No, not on the facts as stated. Section 176 applies to a person who incurs or authorises election expenses 'without the general or special authority in writing of a candidate'. Where the candidate has given written instructions (i.e., written authority) for the expenditure, the conduct falls outside the scope of Section 176's prohibition.",
+            "negative": "Section 172 provides that nothing in the section on personation shall apply to a person who has been authorised to vote as proxy for an elector under any law for the time being in force, in so far as he votes as proxy for such elector — a different kind of statutory authorisation exception."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "An election agent who was legally required to maintain a ledger of all campaign expenditure simply never kept any records at all. What offence does this constitute under the BNS?",
+            "positive": "This constitutes the offence under Section 177 (Failure to keep election accounts): whoever being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine which may extend to five thousand rupees.",
+            "negative": "Section 176 punishes a different failure — incurring or authorising election expenses without the general or special authority in writing of a candidate — with fine which may extend to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "What are the essential ingredients that must be proved to establish an offence under Section 177 for failure to keep election accounts?",
+            "positive": "The essential ingredients under Section 177 are: (i) the accused was required by any law for the time being in force, or any rule having the force of law, to keep accounts of expenses incurred at or in connection with an election; and (ii) the accused failed to keep such accounts. If proved, the punishment is fine which may extend to five thousand rupees.",
+            "negative": "Section 170(3) deems a person who obtains or agrees to accept or attempts to obtain a gratification to accept a gratification, and deems a person who accepts a gratification as a motive or reward for a future or past act to have accepted it as a reward, for purposes of the bribery offence."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "Section 177 BNS speaks of being 'required by any law for the time being in force or any rule having the force of law' — what does this phrase mean for identifying who can be held liable?",
+            "positive": "Section 177's liability is conditional: it applies only to a person who is 'required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election'. The duty to keep accounts arises from external law or rules (such as election law provisions on candidate expenditure), and Section 177 punishes the failure to comply with that pre-existing duty, with fine up to five thousand rupees.",
+            "negative": "Section 169 defines 'candidate' and 'electoral right' for the purposes of Chapter IX — these definitions are foundational to the offences in Sections 170-172 and 175-176, though Section 177's duty arises from external law rather than these definitions directly."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "If a person was never under any legal obligation to keep election accounts in the first place (no applicable law or rule required it), can they be punished under Section 177 for not keeping such accounts?",
+            "positive": "No. Section 177 applies only to a person 'being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election'. Absent such a legal requirement, the failure to keep accounts would not fall within Section 177.",
+            "negative": "Section 176's proviso operates independently of any accounting obligation: it deems certain small unauthorised expenses (not exceeding ten rupees) to have been incurred with the candidate's authority if approved in writing within ten days."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "Is the punishment under Section 177 for failure to keep election accounts limited to a fine, or can imprisonment also be imposed?",
+            "positive": "The punishment under Section 177 is limited to a fine which may extend to five thousand rupees — there is no provision for imprisonment under this section.",
+            "negative": "By contrast, Section 174 provides that the offences of undue influence or personation at an election are punishable with imprisonment of either description for a term which may extend to one year, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "Compare the conduct punished under Section 177 (failure to keep election accounts) with the conduct punished under Section 176 (illegal payments in connection with an election).",
+            "positive": "Section 177 punishes a failure of compliance — not keeping required records of election expenses — with fine up to five thousand rupees, where the duty to keep such accounts arises under any law or rule having the force of law.",
+            "negative": "Section 176 punishes a substantive act — incurring or authorising election expenses for promoting a candidate's election without that candidate's general or special written authority — with fine up to ten thousand rupees, subject to the ten-rupee retrospective-approval proviso."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "An NGO monitoring election expenditure asks: does Section 177 itself specify what records must be kept, or does it simply impose a penalty for non-compliance with obligations found elsewhere?",
+            "positive": "Section 177 does not itself specify what records must be kept; it simply penalises the failure to keep accounts that a person is 'required by any law for the time being in force or any rule having the force of law' to keep, with fine which may extend to five thousand rupees. The substantive accounting obligations are found in other laws or rules, not in Section 177 itself.",
+            "negative": "Section 175 by contrast sets out its own complete substantive standard within the section: making or publishing a statement of fact, known or believed to be false, about a candidate's personal character or conduct, with intent to affect the election result, punished with fine."
+        },
+        {
+            "target_section_id": "Section 172",
+            "anchor": "During a poll, election officials notice the same person's name being used to apply for ballot papers at two different points in the queue at the same polling station. Both attempts are by the same individual. What offence is described, and does it matter whether the name used belonged to a real living elector?",
+            "positive": "If the person applies for a voting paper in the name of any other person, whether living or dead, or in a fictitious name, this is personation under Section 172 regardless of whether the name belongs to a real living elector, a deceased person, or is entirely made up — all three categories are expressly covered by the section's text.",
+            "negative": "Section 177 punishes, with fine which may extend to five thousand rupees, the failure of a person required by law or rule having the force of law to keep accounts of expenses incurred at or in connection with an election."
+        },
+        {
+            "target_section_id": "Section 173",
+            "anchor": "A person is found guilty of bribery involving gratification in the form of free liquor distributed at a campaign event. The court must decide between the general bribery punishment and the treating proviso under Section 173 — which applies?",
+            "positive": "The treating proviso applies. The Explanation to Section 173 defines 'treating' as that form of bribery where the gratification consists in food, drink, entertainment, or provision; free liquor falls within 'drink'. Accordingly, under the proviso to Section 173, this offence shall be punished with fine only, rather than the general punishment of imprisonment up to one year, or fine, or both.",
+            "negative": "Section 175 punishes, with fine, the making or publishing of a false statement of fact about a candidate's personal character or conduct, made with intent to affect the election result and known or believed to be false — an entirely separate offence from bribery."
+        },
+        {
+            "target_section_id": "Section 174",
+            "anchor": "Section 174 BNS — punishment for undue influence or personation at an election — full text and cross-reference to the defining sections",
+            "positive": "Section 174 (Punishment for undue influence or personation at an election) provides: whoever commits the offence of undue influence (as defined in Section 171) or personation (as defined in Section 172) at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+            "negative": "Section 176 (Illegal payments in connection with an election) provides that whoever without the general or special authority in writing of a candidate incurs or authorises expenses for promoting or procuring the election of such candidate shall be punished with fine which may extend to ten thousand rupees, subject to the ten-rupee proviso."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "A district election office wants a quick reference: which BNS section penalises a candidate's agent for not maintaining the legally mandated expenditure register, and what is the maximum fine?",
+            "positive": "Section 177 (Failure to keep election accounts) is the applicable provision. Whoever being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine which may extend to five thousand rupees.",
+            "negative": "Section 176 (Illegal payments in connection with an election) penalises incurring or authorising election expenses without the candidate's general or special written authority, with fine which may extend to ten thousand rupees."
+        },
+        {
+            "target_section_id": "Section 177",
+            "anchor": "Section 177 prescribes a fine 'which may extend to five thousand rupees' for failure to keep election accounts. Is there any minimum fine specified, and is imprisonment available as an alternative?",
+            "positive": "Section 177 prescribes only that the fine 'may extend to five thousand rupees' — no minimum fine is specified, and the section does not provide imprisonment as an alternative or additional punishment; it is a fine-only provision.",
+            "negative": "Section 173 likewise prescribes a fine for bribery by treating, but for general bribery it prescribes imprisonment of either description for a term which may extend to one year, or with fine, or with both — offering the court a choice unavailable under Section 177."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 170 – Bribery",
+            "section_b": "Section 171 – Undue influence",
+            "text_a": "Bribery: giving or accepting gratification to induce or reward the exercise of any electoral right.",
+            "text_b": "Undue influence: voluntarily interfering with the free exercise of any electoral right, including threats of injury or inducing belief in Divine displeasure.",
+            "label": "different",
+            "explanation": "Bribery involves tangible gratification (money, goods, food); undue influence covers intangible coercive acts (threats, spiritual intimidation) that interfere with electoral freedom without necessarily involving any payment."
+        },
+        {
+            "section_a": "Section 172 – Personation at election",
+            "section_b": "Section 170 – Bribery",
+            "text_a": "Personation: applying for a voting paper in another person's name or in a fictitious name, or voting twice at the same election.",
+            "text_b": "Bribery: giving gratification to induce or reward exercise of an electoral right.",
+            "label": "different",
+            "explanation": "Personation is fraudulent misrepresentation of identity to obtain a vote; bribery is a financial/material inducement to influence how or whether a person votes. Both undermine electoral integrity but through different mechanisms."
+        },
+        {
+            "section_a": "Section 173 – Punishment for bribery",
+            "section_b": "Section 174 – Punishment for undue influence/personation",
+            "text_a": "Bribery: imprisonment up to one year or fine or both; bribery by treating: fine only.",
+            "text_b": "Undue influence or personation: imprisonment up to one year or fine or both.",
+            "label": "similar",
+            "explanation": "Both offences carry the same maximum imprisonment (one year), reflecting equal culpability. The one distinction is that Section 173 carves out 'treating' (food/drink) as attracting fine only."
+        },
+        {
+            "section_a": "Section 175 – False statement about candidate",
+            "section_b": "Section 170 – Bribery",
+            "text_a": "False statement about a candidate's personal character or conduct with intent to affect the election result — punishable with fine.",
+            "text_b": "Bribery — imprisonment up to one year or fine or both.",
+            "label": "different",
+            "explanation": "Both target corrupt interference with elections but Section 175 involves defamatory deception about candidates (punished with fine only) while Section 170 involves material inducement to voters (punished with imprisonment or fine)."
+        },
+        {
+            "section_a": "Section 176 – Illegal election payments",
+            "section_b": "Section 177 – Failure to keep election accounts",
+            "text_a": "Incurring election expenses without candidate's authority — fine up to ten thousand rupees.",
+            "text_b": "Failure to keep required accounts of election expenses — fine up to five thousand rupees.",
+            "label": "similar",
+            "explanation": "Both regulate financial compliance in elections with fine-only penalties; Section 176 targets unauthorised spending while Section 177 targets record-keeping failures."
+        },
+        {
+            "section_a": "Section 171 – Undue influence",
+            "section_b": "Section 175 – False statement about candidate",
+            "text_a": "Undue influence: threats, spiritual threats, or other interference with free exercise of electoral rights — imprisonment up to one year or fine or both.",
+            "text_b": "False statement about candidate's character or conduct to affect election result — fine only.",
+            "label": "different",
+            "explanation": "Undue influence (against voters/candidates) attracts imprisonment; publishing false statements (about candidates) attracts only a fine — reflecting a policy judgment that voter coercion is more serious than candidate defamation in the election context."
+        },
+        {
+            "section_a": "Section 170 – Bribery (receiving gratification)",
+            "section_b": "Section 172 – Personation",
+            "text_a": "Accepting gratification as a reward for exercising an electoral right — imprisonment up to one year or fine or both.",
+            "text_b": "Voting in another's name, fictitious name, or voting twice — imprisonment up to one year or fine or both.",
+            "label": "similar",
+            "explanation": "Both are election offences attracting identical maximum penalties. Bribery targets the corruption of will; personation targets identity fraud in the voting act itself."
+        },
+        {
+            "section_a": "Section 170 – Bribery (treating)",
+            "section_b": "Section 175 – False statement about candidate",
+            "text_a": "Bribery by treating (food, drink, entertainment) — fine only.",
+            "text_b": "False statement about a candidate's personal character to affect election — fine only.",
+            "label": "similar",
+            "explanation": "Both are election offences attracting fine only (not imprisonment), reflecting their less serious nature compared to direct bribery or undue influence."
+        },
+        {
+            "section_a": "Section 171 – Undue influence (spiritual threat)",
+            "section_b": "Section 170 – Bribery",
+            "text_a": "Inducing a voter to believe they will suffer Divine displeasure constitutes undue influence — imprisonment up to one year or fine or both.",
+            "text_b": "Giving gratification to induce exercise of electoral right — imprisonment up to one year or fine or both.",
+            "label": "similar",
+            "explanation": "Both offences carry the same penalty. The distinction is the method of influencing voters: bribery uses positive material inducement; undue influence uses fear (material or spiritual)."
+        },
+        {
+            "section_a": "Section 176 – Illegal payments",
+            "section_b": "Section 170 – Bribery",
+            "text_a": "Spending without candidate's written authority on election promotion — fine up to ten thousand rupees.",
+            "text_b": "Giving money to voters to induce or reward exercise of electoral rights — imprisonment up to one year or fine or both.",
+            "label": "different",
+            "explanation": "Section 176 regulates the mechanics of campaign financing (procedural); Section 170 addresses the corruption of voters' free will (substantive). Bribery carries imprisonment; illegal payments do not."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "Is giving a voter a free meal to gain their vote electoral bribery?",
+            "relevant_section": "Section 170 and 173",
+            "relevant_text": "Yes, it is bribery by treating. Giving food, drink or entertainment to induce exercise of an electoral right is 'treating' under Section 170. Under Section 173, treating is punishable with fine only (not imprisonment).",
+            "distractor_section": "Section 171",
+            "distractor_text": "Undue influence is interfering with the free exercise of any electoral right through threats or spiritual censure — punishable with imprisonment up to one year or fine or both."
+        },
+        {
+            "query": "Does making a true but damaging statement about a candidate's past criminal conviction constitute an offence under Section 175?",
+            "relevant_section": "Section 175",
+            "relevant_text": "No. Section 175 only punishes statements which are false and which the person knows or believes to be false. A true statement, even if damaging to a candidate's electoral prospects, does not constitute an offence.",
+            "distractor_section": "Section 170",
+            "distractor_text": "Bribery involves giving or accepting gratification to induce or reward exercise of electoral rights."
+        },
+        {
+            "query": "Can a person be jailed for personation at an election?",
+            "relevant_section": "Section 172 and 174",
+            "relevant_text": "Yes. Whoever commits personation at an election shall be punished under Section 174 with imprisonment up to one year or fine or both.",
+            "distractor_section": "Section 173",
+            "distractor_text": "Bribery by treating is punishable with fine only. Non-treating bribery is punishable with imprisonment up to one year or fine or both."
+        },
+        {
+            "query": "When can election expenses incurred without a candidate's authority be condoned?",
+            "relevant_section": "Section 176",
+            "relevant_text": "Where expenses not exceeding ten rupees are incurred without authority, they can be condoned if the candidate provides written approval within ten days of the expenses being incurred — in which case the person is deemed to have had authority.",
+            "distractor_section": "Section 177",
+            "distractor_text": "Failure to keep accounts of election expenses — fine up to five thousand rupees."
+        },
+        {
+            "query": "What is the difference between bribery and undue influence in elections?",
+            "relevant_section": "Section 170 and 171",
+            "relevant_text": "Bribery (S.170): giving or accepting material gratification (money, goods, food) to induce or reward the exercise of an electoral right — imprisonment up to one year or fine. Undue influence (S.171): voluntary interference with the free exercise of an electoral right through threats of injury, spiritual censure or other coercion — imprisonment up to one year or fine.",
+            "distractor_section": "Section 172",
+            "distractor_text": "Personation: voting in another's name, fictitious name, or voting twice — imprisonment up to one year or fine or both."
+        }
+    ]
+}

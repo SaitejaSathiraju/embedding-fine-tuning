@@ -1,0 +1,224 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter VIII: Of Offences Relating to the Army, Navy and Air Force (Sections 159-168)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 159",
+            "anchor": "A civilian encourages a soldier to desert his post and betray his country. Is this abetment of mutiny?",
+            "positive": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman in the Army, Navy or Air Force of the Government of India or attempts to seduce any such officer, soldier, sailor or airman from his allegiance or his duty, shall be punished with imprisonment for life or imprisonment up to ten years and fine.",
+            "negative": "Whoever abets the committing of mutiny, if mutiny is committed in consequence of that abetment, shall be punished with death or imprisonment for life or imprisonment up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 160",
+            "anchor": "A person abets mutiny and the mutiny actually occurs as a result. What is the punishment?",
+            "positive": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman in the Army, Navy or Air Force of the Government of India shall, if mutiny be committed in consequence of that abetment, be punished with death or with imprisonment for life, or imprisonment up to ten years and fine.",
+            "negative": "Whoever abets the committing of mutiny or attempts to seduce any soldier from his allegiance or duty shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 161",
+            "anchor": "A civilian instigates an army officer to assault his superior officer while the superior is on duty. What is the punishment if the assault is not committed?",
+            "positive": "Whoever abets an assault by an officer, soldier, sailor or airman on any superior officer being in the execution of his office shall be punished with imprisonment up to three years and fine (irrespective of whether the assault is committed).",
+            "negative": "Whoever abets such an assault, if the assault is actually committed in consequence of the abetment, shall be punished with imprisonment up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 162",
+            "anchor": "A civilian instigates a soldier to attack his superior officer; the soldier acts on the instigation and attacks the superior. What is the punishment?",
+            "positive": "Whoever abets an assault by a soldier on any superior officer being in the execution of his office, shall, if such assault be committed in consequence of that abetment, be punished with imprisonment up to seven years and fine.",
+            "negative": "Whoever abets an assault by a soldier on any superior officer shall be punished with imprisonment up to three years and fine (if the assault is not committed)."
+        },
+        {
+            "target_section_id": "Section 163",
+            "anchor": "A person encourages an airman to desert the Air Force. What is the punishment?",
+            "positive": "Whoever abets the desertion of any officer, soldier, sailor or airman in the Army, Navy or Air Force of the Government of India shall be punished with imprisonment up to two years or fine or both.",
+            "negative": "Whoever, knowing that an officer or soldier has deserted, harbours such person shall be punished with imprisonment up to two years or fine or both (except where given by the deserter's spouse)."
+        },
+        {
+            "target_section_id": "Section 164",
+            "anchor": "A family member (not a spouse) knowingly shelters a deserter from the Indian Army. Are they guilty?",
+            "positive": "Yes. Whoever knowing or having reason to believe that an officer, soldier, sailor or airman has deserted, harbours such person shall be punished with imprisonment up to two years or fine or both. The exception applies only to the deserter's spouse.",
+            "negative": "Whoever abets the desertion of any officer, soldier, sailor or airman shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 165",
+            "anchor": "A ship's captain doesn't notice a deserter hidden on his vessel due to lax discipline. Is the captain liable?",
+            "positive": "The master or person in charge of a merchant vessel on board of which any deserter is concealed shall, though ignorant of such concealment, be liable to a penalty not exceeding three thousand rupees if he might have known of such concealment but for some neglect of his duty or want of discipline on board.",
+            "negative": "Whoever knowing that a soldier has deserted harbours such soldier shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 166",
+            "anchor": "A person encourages a sailor to disobey a lawful order and the sailor actually acts on the encouragement. What is the punishment?",
+            "positive": "Whoever abets what he knows to be an act of insubordination by an officer, soldier, sailor or airman in the Army, Navy or Air Force shall, if such act of insubordination be committed in consequence of that abetment, be punished with imprisonment up to two years or fine or both.",
+            "negative": "Whoever abets the committing of mutiny by a soldier shall be punished with imprisonment for life or up to ten years and fine (even if mutiny is not committed)."
+        },
+        {
+            "target_section_id": "Section 167",
+            "anchor": "Can a soldier already subject to the Army Act 1950 be tried under BNS Chapter VIII for the same act?",
+            "positive": "No. No person subject to the Air Force Act, 1950, the Army Act, 1950 or the Navy Act, 1957 shall be subject to punishment under BNS for any of the offences defined in Chapter VIII.",
+            "negative": "Whoever abets mutiny by an officer, soldier, sailor or airman shall be punished with imprisonment for life or up to ten years and fine."
+        },
+        {
+            "target_section_id": "Section 168",
+            "anchor": "A civilian wears an Indian Army uniform to deceive people into thinking he is a soldier. What offence is committed?",
+            "positive": "Whoever, not being a soldier, sailor or airman in the Army, Naval or Air service of the Government of India, wears any garb or carries any token resembling that used by such a soldier, sailor or airman with the intention that it may be believed that he is such, shall be punished with imprisonment up to three months or fine up to two thousand rupees or both.",
+            "negative": "Whoever, not belonging to a certain class of public servants, wears garb or carries token used by that class of public servants with the intention that it may be believed he belongs to that class, shall be punished with imprisonment up to three months or fine up to five thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 159",
+            "anchor": "What is the difference between abetting mutiny where mutiny occurs versus where it does not?",
+            "positive": "Where mutiny is NOT committed: punishment under Section 159 — imprisonment for life or up to ten years and fine. Where mutiny IS committed in consequence: punishment under Section 160 — death or imprisonment for life or up to ten years and fine.",
+            "negative": "Abetment of desertion by a soldier: imprisonment up to two years or fine or both — much lower than mutiny."
+        },
+        {
+            "target_section_id": "Section 163",
+            "anchor": "What is the difference between abetting desertion (Section 163) and abetting mutiny (Section 159)?",
+            "positive": "Abetting desertion (Section 163): imprisonment up to two years or fine or both. Abetting mutiny (Section 159): imprisonment for life or up to ten years and fine. Desertion involves a single soldier abandoning duty; mutiny involves collective insubordination against authority.",
+            "negative": "Harbouring a deserter (Section 164): imprisonment up to two years or fine or both (except the deserter's spouse)."
+        },
+        {
+            "target_section_id": "Section 164",
+            "anchor": "Does a wife who shelters her deserter-husband commit an offence under BNS?",
+            "positive": "No. The exception under Section 164 provides that this provision does not extend to the case in which the harbour is given by the spouse of the deserter.",
+            "negative": "Whoever knowing that a soldier has deserted harbours such person shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 161",
+            "anchor": "How does abetting an assault on a superior officer (Section 161) differ from abetting mutiny (Section 159)?",
+            "positive": "Abetting assault on a superior officer (Section 161) involves instigating physical violence against a specific commanding officer and carries up to three years (or up to seven if the assault occurs, Section 162). Abetting mutiny (Section 159) involves inciting collective insubordination against the entire military authority structure and carries up to life imprisonment.",
+            "negative": "Abetting an act of insubordination by a soldier: up to two years or fine or both if the act is committed."
+        },
+        {
+            "target_section_id": "Section 166",
+            "anchor": "Does abetment of insubordination require the insubordinate act to actually occur?",
+            "positive": "Yes under Section 166. The section provides: 'whoever abets what he knows to be an act of insubordination shall, if such act of insubordination be committed in consequence of that abetment, be punished'. The offence only crystallises when insubordination actually occurs.",
+            "negative": "Abetting mutiny does not require mutiny to occur — even an attempt to seduce a soldier from his allegiance without any mutiny occurring is punishable under Section 159."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 159 – Abetting mutiny (mutiny not committed)",
+            "section_b": "Section 160 – Abetment of mutiny where mutiny committed",
+            "text_a": "Abetting mutiny or attempting to seduce a soldier from his allegiance — imprisonment for life or up to ten years and fine.",
+            "text_b": "Abetting mutiny where mutiny is actually committed in consequence — death or imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 159 covers abetment of mutiny even if mutiny is not committed; Section 160 covers abetment specifically where the mutiny is carried out, attracting the additional possibility of the death penalty."
+        },
+        {
+            "section_a": "Section 161 – Abetting assault on superior officer (no assault)",
+            "section_b": "Section 162 – Abetting assault on superior officer (assault committed)",
+            "text_a": "Abetting assault by a soldier on a superior officer being in execution of office — imprisonment up to three years and fine.",
+            "text_b": "Abetting such assault, if assault is committed — imprisonment up to seven years and fine.",
+            "label": "different",
+            "explanation": "Section 161 applies whether or not the assault occurs; Section 162 applies where the assault is actually committed, attracting a higher sentence."
+        },
+        {
+            "section_a": "Section 163 – Abetting desertion",
+            "section_b": "Section 164 – Harbouring deserter",
+            "text_a": "Abetting the desertion of a soldier — imprisonment up to two years or fine or both.",
+            "text_b": "Knowingly harbouring a deserter — imprisonment up to two years or fine or both (exception: spouse).",
+            "label": "similar",
+            "explanation": "Both carry the same penalty (two years or fine); they differ in the nature of the act: Section 163 criminalises encouraging desertion before it occurs; Section 164 criminalises sheltering a deserter after it has occurred."
+        },
+        {
+            "section_a": "Section 164 – Harbouring deserter",
+            "section_b": "Section 165 – Negligent concealment of deserter on vessel",
+            "text_a": "Knowingly harbouring a deserter — imprisonment up to two years or fine or both (except spouse).",
+            "text_b": "Master of a merchant vessel on which a deserter is concealed, though unaware, liable to a penalty not exceeding three thousand rupees if the concealment was due to his neglect.",
+            "label": "different",
+            "explanation": "Section 164 punishes knowing, intentional harbouring with imprisonment; Section 165 punishes negligent failure to discover concealment by a ship's captain with a monetary penalty only — no imprisonment."
+        },
+        {
+            "section_a": "Section 168 – Wearing military garb by civilian",
+            "section_b": "Section 205 (Chapter XII) – Wearing public servant garb by civilian",
+            "text_a": "Not being a soldier/sailor/airman, wearing military garb with intention to be believed to be one — imprisonment up to three months or fine up to two thousand rupees or both.",
+            "text_b": "Not being a public servant, wearing their garb with intention to be believed to belong to that class — imprisonment up to three months or fine up to five thousand rupees or both.",
+            "label": "similar",
+            "explanation": "Both sections criminalise impersonation through garb/tokens, but Section 168 applies specifically to military personnel, while Section 205 applies to civilian public servants — with Section 205 imposing a higher monetary penalty."
+        },
+        {
+            "section_a": "Section 159 – Abetting mutiny",
+            "section_b": "Section 166 – Abetting insubordination",
+            "text_a": "Abetting mutiny — imprisonment for life or up to ten years and fine.",
+            "text_b": "Abetting insubordination where the act is committed — imprisonment up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Both involve civilian instigation of military misconduct but mutiny (collective rebellion) is a far graver offence than individual insubordination, reflected in the dramatically higher sentence for abetting mutiny."
+        },
+        {
+            "section_a": "Section 167 – Persons subject to service Acts (exclusion)",
+            "section_b": "Section 159 – Abetting mutiny",
+            "text_a": "No person subject to the Army Act, Air Force Act or Navy Act shall be subject to punishment under BNS Chapter VIII for offences defined therein.",
+            "text_b": "Whoever abets the committing of mutiny by a soldier shall be punished with imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Section 167 is an exclusion clause: it means BNS Chapter VIII applies only to civilians. Military personnel who abets mutiny would be tried under the applicable service Act, not BNS."
+        },
+        {
+            "section_a": "Section 160 – Abetment of mutiny (mutiny committed)",
+            "section_b": "Section 162 – Abetment of assault on superior (assault committed)",
+            "text_a": "If mutiny is committed in consequence of abetment — death or imprisonment for life or up to ten years and fine.",
+            "text_b": "If assault on superior is committed in consequence of abetment — imprisonment up to seven years and fine.",
+            "label": "different",
+            "explanation": "Both penalise effective abetment where the principal offence actually occurred, but mutiny (carrying death or life) is a graver collective offence compared to individual assault on a superior (up to seven years)."
+        },
+        {
+            "section_a": "Section 163 – Abetting desertion",
+            "section_b": "Section 159 – Abetting mutiny",
+            "text_a": "Abetting desertion of any soldier/sailor/airman — imprisonment up to two years or fine or both.",
+            "text_b": "Abetting mutiny or seducing soldier from allegiance — imprisonment for life or up to ten years and fine.",
+            "label": "different",
+            "explanation": "Both involve instigating soldiers to breach military duty but Section 163 targets individual desertion (lower threat, lower penalty); Section 159 targets mutiny (collective rebellion, highest threat, life imprisonment or more)."
+        },
+        {
+            "section_a": "Section 166 – Abetting insubordination (act committed)",
+            "section_b": "Section 163 – Abetting desertion",
+            "text_a": "Abetting insubordination where the act is actually committed — imprisonment up to two years or fine or both.",
+            "text_b": "Abetting desertion — imprisonment up to two years or fine or both.",
+            "label": "similar",
+            "explanation": "Both carry identical maximum penalties (two years), but they differ in the act abetted: insubordination (defiance of a specific order) versus desertion (abandonment of military service entirely)."
+        },
+        {
+            "section_a": "Section 159 – Abetting mutiny",
+            "section_b": "Section 163 – Abetting desertion",
+            "text_a": "Abetting mutiny — life imprisonment or up to ten years.",
+            "text_b": "Abetting desertion — up to two years or fine.",
+            "label": "different",
+            "explanation": "Mutiny threatens the entire military chain of command and is treated as equivalent in gravity to treason; desertion is a purely personal dereliction of duty — hence the vast sentencing gap between the two."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "When can a civilian be tried under BNS Chapter VIII for military-related offences?",
+            "relevant_section": "Section 167",
+            "relevant_text": "Civilians can always be tried under Chapter VIII for these offences. Section 167 provides that persons subject to the Army Act, Air Force Act or Navy Act cannot be tried under BNS Chapter VIII — i.e., the chapter applies only to civilians, not to military personnel.",
+            "distractor_section": "Section 159",
+            "distractor_text": "Whoever abets the committing of mutiny — imprisonment for life or up to ten years and fine."
+        },
+        {
+            "query": "What additional punishment is possible when abetted mutiny actually occurs compared to when it does not?",
+            "relevant_section": "Section 159 and 160",
+            "relevant_text": "If mutiny is not committed: Section 159 — life imprisonment or up to ten years, fine. If mutiny is committed: Section 160 — death additionally becomes possible, along with life imprisonment or up to ten years, fine.",
+            "distractor_section": "Section 162",
+            "distractor_text": "If assault on a superior is committed in consequence of abetment — imprisonment up to seven years and fine."
+        },
+        {
+            "query": "Is a deserter's wife guilty of an offence if she hides her husband?",
+            "relevant_section": "Section 164",
+            "relevant_text": "No. Section 164 expressly excepts the case in which the harbour is given by the spouse of the deserter.",
+            "distractor_section": "Section 163",
+            "distractor_text": "Whoever abets the desertion of any soldier shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "query": "Can a ship's captain be liable for a deserter concealed on his vessel without his knowledge?",
+            "relevant_section": "Section 165",
+            "relevant_text": "Yes — if the concealment was due to his neglect of duty or want of discipline. The master is liable to a penalty not exceeding three thousand rupees even if ignorant of the concealment, provided he could have discovered it but for such neglect.",
+            "distractor_section": "Section 164",
+            "distractor_text": "Knowingly harbouring a deserter — imprisonment up to two years or fine or both."
+        },
+        {
+            "query": "What is the distinction between abetting insubordination (Section 166) and abetting mutiny (Section 159)?",
+            "relevant_section": "Section 159 and 166",
+            "relevant_text": "Abetting insubordination (Section 166) targets encouraging a soldier to defy a specific order — punishable with up to two years only when the act is committed. Abetting mutiny (Section 159) targets encouraging collective rebellion against military authority — punishable with life imprisonment even if mutiny does not occur.",
+            "distractor_section": "Section 160",
+            "distractor_text": "Abetment of mutiny where mutiny is actually committed — death or life imprisonment or up to ten years and fine."
+        }
+    ]
+}

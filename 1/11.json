@@ -1,0 +1,666 @@
+{
+    "chapter_metadata": {
+        "chapter_title": "Bharatiya Nyaya Sanhita, 2023 - Chapter XI: Of Offences Against the Public Tranquillity (Sections 189-197)"
+    },
+    "triplets": [
+        {
+            "target_section_id": "Section 189",
+            "anchor": "What number of persons and what common object constitute an 'unlawful assembly' under the BNS?",
+            "positive": "An assembly of five or more persons is an unlawful assembly if their common object is: (a) to overawe the Central/State Government, Parliament or Legislature, or any public servant by criminal force; (b) to resist execution of any law or legal process; (c) to commit mischief, criminal trespass or other offence; (d) to take possession of property or deprive enjoyment of rights by criminal force; or (e) to compel any person to do or omit to do something by criminal force.",
+            "negative": "Rioting is when force or violence is used by an unlawful assembly or any member thereof in prosecution of the common object of such assembly."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "A member of an unlawful assembly did not personally commit any violence but another member did. Is the passive member guilty?",
+            "positive": "Yes. Under Section 190, if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members knew to be likely to be committed, every person who at the time of the committing of that offence is a member of the same assembly is guilty of that offence.",
+            "negative": "Whoever is guilty of rioting shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "When does an unlawful assembly become 'rioting'?",
+            "positive": "Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of rioting. The key additional element that converts unlawful assembly into rioting is the actual use of force or violence.",
+            "negative": "An unlawful assembly is an assembly of five or more persons whose common object is to overawe any government or legislature by criminal force, resist any law, commit mischief, etc."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "A person deliberately provokes a crowd to start a riot and rioting actually occurs. What is the punishment?",
+            "positive": "Whoever malignantly or wantonly by doing anything illegal gives provocation to any person intending or knowing it likely that such provocation will cause rioting shall, if rioting is committed in consequence, be punished with imprisonment up to one year or fine or both. If rioting is not committed, imprisonment up to six months or fine or both.",
+            "negative": "Whoever is guilty of rioting shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "A landowner knows a riot is happening on his property but does nothing to stop it or inform the police. Is he liable?",
+            "positive": "Yes. The owner or occupier of land upon which an unlawful assembly is held or a riot is committed shall be punishable with fine not exceeding one thousand rupees if he, knowing or having reason to believe such offence is being or has been committed, does not give the earliest notice to the nearest police station, or does not use all lawful means in his power to prevent or disperse it.",
+            "negative": "Rioting is when force or violence is used by an unlawful assembly in prosecution of the common object — punishable with up to two years or fine."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "Two persons fight in a public park disturbing passers-by. What offence is this?",
+            "positive": "This is an affray. When two or more persons, by fighting in a public place, disturb the public peace, they are said to commit an affray. Whoever commits an affray shall be punished with imprisonment up to one month or fine up to one thousand rupees or both.",
+            "negative": "Rioting is when force or violence is used by an unlawful assembly (five or more members) in prosecution of their common object — punishable with up to two years or fine."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "A person physically attacks a police officer who is trying to disperse a riot. What offence is committed?",
+            "positive": "Whoever assaults or obstructs any public servant or uses criminal force on any public servant in the discharge of his duty in endeavouring to disperse an unlawful assembly or to suppress a riot or affray, shall be punished with imprisonment up to three years or with fine not less than twenty-five thousand rupees or both.",
+            "negative": "Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation shall be punished with imprisonment up to three months or fine up to one thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "A person delivers a speech inciting religious hatred that disturbs public peace. What offence is committed?",
+            "positive": "Whoever by words spoken or written, signs, visible representations, electronic communication or otherwise promotes or attempts to promote disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups shall be punished with imprisonment up to three years or fine or both. If committed in a place of worship: imprisonment up to five years and fine.",
+            "negative": "Whoever endangers sovereignty or unity and integrity of India by exciting secession or armed rebellion shall be punished with imprisonment for life or up to seven years and fine."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "A person publishes statements claiming a certain religious community cannot be loyal to the Indian Constitution. What offence has been committed?",
+            "positive": "Whoever makes or publishes any imputation that any class of persons cannot, by reason of their being members of any religious, racial, language or regional group or caste or community, bear true faith and allegiance to the Constitution of India or uphold the sovereignty and integrity of India, shall be punished with imprisonment up to three years or fine or both.",
+            "negative": "Whoever promotes enmity between different religious or racial groups by words or electronic communication shall be punished with imprisonment up to three years or fine or both."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "An assembly was lawful at the start but became violent. Can it be treated as an unlawful assembly?",
+            "positive": "Yes. Section 189 provides in its Explanation that an assembly which was not unlawful when it assembled may subsequently become an unlawful assembly.",
+            "negative": "Rioting requires actual use of force or violence by an unlawful assembly in prosecution of the common object — the assembly must first be unlawful."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "What is the punishment for rioting while armed with a deadly weapon?",
+            "positive": "Whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment up to five years or fine or both — compared to two years for unarmed rioting.",
+            "negative": "Whoever is a member of an unlawful assembly, being armed with any deadly weapon, shall be punished with imprisonment up to two years or fine or both."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "What is the enhanced punishment for committing promoting enmity offences in a place of worship?",
+            "positive": "Whoever commits the offence of promoting enmity or prejudicial acts in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment up to five years and fine (compared to three years in general).",
+            "negative": "Whoever commits the offence of imputations prejudicial to national integration in a place of worship shall also be punished with imprisonment up to five years and fine."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "How does affray differ from rioting?",
+            "positive": "Affray (Section 194) involves two or more persons fighting in a public place disturbing public peace — punishable with up to one month imprisonment. Rioting (Section 191) requires an unlawful assembly of five or more persons using force in prosecution of their common object — punishable with up to two years. Rioting is a graver, more organised offence.",
+            "negative": "Rioting is when force or violence is used by an unlawful assembly in prosecution of the common object of such assembly."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "What is the minimum fine for assaulting a public servant who is dispersing a riot?",
+            "positive": "Whoever assaults or uses criminal force on any public servant in the discharge of his duty in dispersing an unlawful assembly or suppressing a riot or affray shall be liable to a fine which shall not be less than twenty-five thousand rupees (plus imprisonment up to three years, or both).",
+            "negative": "Whoever assaults or uses criminal force to a person otherwise than on grave provocation shall be punished with imprisonment up to three months or fine up to one thousand rupees or both."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "How does Section 197 differ from Section 196?",
+            "positive": "Section 196 punishes promoting enmity or prejudicial acts between different groups (e.g., by inciting hatred). Section 197 punishes specific acts prejudicial to national integration, such as making imputations that a class of persons cannot be loyal to the Constitution, asserting deprivation of citizenship rights, or spreading false/misleading information jeopardising sovereignty and integrity.",
+            "negative": "Section 152 punishes exciting secession, armed rebellion or subversive activities that endanger sovereignty or unity of India — carrying imprisonment for life or up to seven years."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "News report: A mob of around 50 villagers gathered outside the local government office, demanding officials hand over disputed land by force, and threatened to use violence if denied. What charge could the police invoke against the gathering itself?",
+            "positive": "Section 189 (Unlawful assembly) provides that an assembly of five or more persons is an unlawful assembly if its common object includes, by means of criminal force or show of criminal force, taking or obtaining possession of any property, or compelling any person to do what he is not legally bound to do. A person who, being aware of facts rendering the assembly unlawful, intentionally joins or continues in it is punishable with imprisonment up to six months, or fine, or both.",
+            "negative": "Section 192 punishes a person who malignantly or wantonly, by doing anything illegal, gives provocation intending or knowing it likely that such provocation will cause rioting; if rioting results, punishment is imprisonment up to one year or fine or both, and if not, up to six months or fine or both."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "What are the essential ingredients required to establish the offence of 'unlawful assembly' under Section 189 of the BNS?",
+            "positive": "The essential ingredients are: (1) an assembly of five or more persons; and (2) the common object of the persons composing that assembly is one of the five objects specified in clauses (a) to (e) of sub-section (1) — overawing the Government, Parliament or a public servant by criminal force; resisting execution of law or legal process; committing mischief, criminal trespass or other offence; forcibly taking possession of property or depriving enjoyment of a right; or compelling a person by criminal force to do or omit an act he is not bound to do or entitled to do.",
+            "negative": "Section 191 provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "Can an assembly of exactly four persons, even with a clearly unlawful common object such as forcibly seizing property, be prosecuted as an 'unlawful assembly' under Section 189?",
+            "positive": "No. Section 189(1) defines an unlawful assembly as 'an assembly of five or more persons' having one of the specified common objects. The minimum statutory number is five persons; an assembly of fewer than five persons, however unlawful its purpose, does not fall within the definition of 'unlawful assembly' under this section.",
+            "negative": "Section 194 defines affray as a situation where two or more persons, by fighting in a public place, disturb the public peace — requiring only two persons, unlike the five-person threshold for unlawful assembly."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "Legal practitioner query: Under Section 189(6) and (7) of the BNS, what is the liability of a person who hires others to join an unlawful assembly, and of a person who harbours such hired persons on his premises?",
+            "positive": "Under sub-section (6), whoever hires, engages, employs, or promotes or connives at the hiring, engagement or employment of any person to join or become a member of any unlawful assembly is punishable as a member of such unlawful assembly, and is liable for any offence committed by such hired person as a member of the assembly in the same manner as if he himself had committed it. Under sub-section (7), whoever harbours, receives or assembles, in any house or premises in his occupation, charge or control, persons knowing that they have been or are about to be hired, engaged or employed to join or become members of an unlawful assembly, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
+            "negative": "Section 193 makes the owner or occupier of land on which an unlawful assembly is held or a riot is committed liable to a fine not exceeding one thousand rupees if he fails to give the earliest notice to the police or fails to use lawful means to prevent or disperse the assembly or riot."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "If a person joins an assembly of five or more persons, knowing that it has been lawfully commanded to disperse, what is the punishment under Section 189, and how does this differ from the punishment for merely being a member of an unlawful assembly?",
+            "positive": "Under Section 189(3), whoever joins or continues in an unlawful assembly, knowing that such unlawful assembly has been commanded in the manner prescribed by law to disperse, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. This is significantly higher than the punishment under sub-section (2) for an ordinary member of an unlawful assembly, which is imprisonment up to six months, or fine, or both. The Explanation to sub-section (5) clarifies that if the assembly is an unlawful assembly within sub-section (1), the offender is punishable under sub-section (3).",
+            "negative": "Section 191(2) provides that whoever is guilty of rioting shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both, while sub-section (3) raises this to five years for a rioter armed with a deadly weapon."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "Under Section 189(4) and (9), what additional punishment applies to a member of an unlawful assembly, or a person hired to assist it, who is armed with a deadly weapon?",
+            "positive": "Under sub-section (4), whoever, being armed with any deadly weapon, or with anything which, used as a weapon of offence, is likely to cause death, is a member of an unlawful assembly, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Under sub-section (9), a person engaged or hired as referred to in sub-section (8) who goes armed, or engages or offers to go armed, with such a deadly weapon shall likewise be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+            "negative": "Section 191(3) provides that whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both — a higher term than the two years prescribed under Section 189(4) for mere armed membership without actual force or violence being used."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "Distinguish between Section 189 (unlawful assembly) and Section 191 (rioting) in terms of what additional conduct converts the former into the latter.",
+            "positive": "Section 189 criminalises mere membership of an assembly of five or more persons formed with one of the specified unlawful common objects, even if no force is ever used — punishable generally with imprisonment up to six months or fine or both for simple membership. Section 191 (Rioting) requires the additional element that force or violence is actually used by the unlawful assembly or any member thereof in prosecution of the common object; once that happens, every member becomes guilty of rioting, punishable with imprisonment up to two years (or five years if armed with a deadly weapon).",
+            "negative": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members knew to be likely to be committed in prosecution of that object, every person who at the time of the committing of that offence is a member of the same assembly is guilty of that offence."
+        },
+        {
+            "target_section_id": "Section 189",
+            "anchor": "Statutory cross-reference question: Which sub-section of Section 189 deals with a person merely offering or attempting to be hired to assist an unlawful assembly, as opposed to one who is actually hired or engaged?",
+            "positive": "Sub-section (8) of Section 189 provides that whoever is engaged, or hired, or offers or attempts to be hired or engaged, to do or assist in doing any of the acts specified in sub-section (1), shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. This applies even to a mere offer or attempt to be hired, not only to persons actually engaged.",
+            "negative": "Section 197(1) deals with imputations or assertions, by words, signs, visible representations or electronic communication, that a class of persons cannot bear true faith and allegiance to the Constitution of India, punishable with imprisonment which may extend to three years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "News report: During a protest march that turned violent, one group of marchers smashed shop windows while other marchers who were present did nothing but continued marching with the group. Can the non-violent marchers also be held guilty of the vandalism?",
+            "positive": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence. Thus, the non-violent marchers who remained members of the assembly at the time the vandalism occurred could also be held guilty of that offence, provided it was committed in prosecution of, or was known to be likely in prosecution of, the assembly's common object.",
+            "negative": "Section 189(2) provides that whoever, being aware of facts which render any assembly an unlawful assembly, intentionally joins that assembly, or continues in it, is said to be a member of an unlawful assembly and is punishable with imprisonment up to six months, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "What are the essential ingredients that must be proved to fix a member of an unlawful assembly with guilt for an offence committed by another member, under Section 190?",
+            "positive": "Section 190 requires proof that: (1) an offence was committed by a member of an unlawful assembly; (2) such offence was committed either in prosecution of the common object of that assembly, or was an offence which the members of that assembly knew to be likely to be committed in prosecution of that object; and (3) the accused was, at the time of the commission of that offence, a member of the same assembly. If these are established, every such member is guilty of the offence actually committed, even if he did not personally commit it.",
+            "negative": "Section 189(1) defines an unlawful assembly as an assembly of five or more persons whose common object is, among other things, to commit any mischief or criminal trespass, or other offence, or by criminal force to take possession of property or compel a person to act against his will."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "Edge case: If an unlawful assembly's common object was only to peacefully picket a factory, but one member unexpectedly assaults a security guard, are all members automatically guilty of that assault under Section 190?",
+            "positive": "Not automatically. Section 190 fixes liability on every member only if the offence was committed in prosecution of the common object of the assembly, or was an offence which the members of that assembly knew to be likely to be committed in prosecution of that object. If the assault was a wholly unexpected, individual act outside the common object and not one the members knew was likely, the other members would not be liable under Section 190 merely by virtue of membership.",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "Legal practitioner query: Does Section 190 of the BNS prescribe its own separate punishment, or does the liability fixed under it attract the punishment for the substantive offence committed?",
+            "positive": "Section 190 itself does not prescribe a separate punishment; it operates as a deeming/liability provision. It provides that every member of the unlawful assembly who, at the time the offence was committed, was a member of the same assembly, 'is guilty of that offence' — i.e., the substantive offence actually committed by the other member (such as rioting, mischief, hurt, etc.), and would accordingly be liable to the punishment prescribed for that substantive offence.",
+            "negative": "Section 192 prescribes its own specific punishments: imprisonment up to one year or fine or both if rioting is committed in consequence of the provocation given, and imprisonment up to six months or fine or both if rioting is not committed."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "How does the principle of constructive/vicarious liability under Section 190 of the BNS compare with the liability of every member of an unlawful assembly for rioting under Section 191?",
+            "positive": "Section 190 imposes liability on every member of an unlawful assembly for any offence committed by any member of that assembly in prosecution of, or as known to be likely in prosecution of, the common object — this is a general provision covering any substantive offence (e.g., hurt, mischief, criminal trespass). Section 191 is a more specific application of the same principle confined to the offence of rioting: whenever force or violence is used by the unlawful assembly or any member, every member becomes guilty of rioting specifically, punishable under sub-sections (2) and (3).",
+            "negative": "Section 191(2) and (3) provide that a person guilty of rioting shall be punished with imprisonment up to two years, or fine, or both, and if armed with a deadly weapon likely to cause death, with imprisonment up to five years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "Statutory cross-reference: Section 190 refers to 'the common object of that assembly' — which section of the BNS defines what constitutes an unlawful assembly and lists the possible common objects?",
+            "positive": "Section 189(1) of the BNS defines 'unlawful assembly' as an assembly of five or more persons whose common object falls within clauses (a) to (e) — overawing the Government or Parliament/Legislature or a public servant by criminal force; resisting execution of law or legal process; committing mischief, criminal trespass or other offence; forcibly taking possession of property or depriving enjoyment of a right; or compelling a person by criminal force to act or refrain from acting against his legal rights or duties. Section 190 presupposes such an unlawful assembly as defined in Section 189 and extends liability for offences committed in prosecution of that common object to every member.",
+            "negative": "Section 193(1) makes the owner or occupier of land on which an unlawful assembly or riot takes place punishable with fine not exceeding one thousand rupees for failing to give notice to police or failing to use lawful means to prevent or disperse the assembly or riot."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "Distinguish between the liability imposed on a passive member of an unlawful assembly under Section 190 and the liability of a person who hires others to join an unlawful assembly under Section 189(6).",
+            "positive": "Section 190 fixes a member of an unlawful assembly with guilt for an offence actually committed by a different member, where that offence was committed in prosecution of, or known to be likely in prosecution of, the common object — the liability arises from continuing presence/membership at the time of the offence. Section 189(6), by contrast, fixes liability on a person who hires, engages, employs, or connives at the hiring of another person to join an unlawful assembly, making the hirer punishable as a member of such assembly and liable for offences committed by the hired person, even though the hirer may not himself be physically present at the assembly.",
+            "negative": "Section 189(1) designates an assembly of five or more persons as an 'unlawful assembly' if its common object falls within the five categories specified in clauses (a) to (e), such as resisting execution of law or committing mischief, criminal trespass or other offence."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "If a riot occurs and during that riot one member of the unlawful assembly commits the separate offence of mischief by burning a vehicle, can other members who did not light the fire be charged with mischief by virtue of Section 190, in addition to being guilty of rioting under Section 191?",
+            "positive": "Yes, potentially. Section 190 provides that if an offence (such as mischief) is committed by any member of an unlawful assembly in prosecution of the common object, or as one the members knew to be likely to be committed in prosecution of that object, every person who at the time was a member of the same assembly is guilty of that offence. Separately, Section 191(1) provides that whenever force or violence is used by the unlawful assembly or any member, every member is guilty of rioting. The two provisions can operate together — a member could be liable for rioting under Section 191 and also for the substantive offence of mischief under Section 190, if the conditions of each are met.",
+            "negative": "Section 194(1) provides that when two or more persons, by fighting in a public place, disturb the public peace, they are said to commit an affray, punishable under sub-section (2) with imprisonment up to one month, or fine up to one thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 190",
+            "anchor": "What is the title and core rule of Section 190 of the BNS, 2023?",
+            "positive": "Section 190, titled 'Every member of unlawful assembly guilty of offence committed in prosecution of common object', provides: if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence.",
+            "negative": "Section 196(1) punishes, among other things, a person who by words, signs, visible representations or electronic communication promotes or attempts to promote disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, with imprisonment which may extend to three years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "News report: A protest outside a government office escalated when several demonstrators began pelting stones at police barricades and pushing through cordons using physical force. What offence under the BNS would this escalation amount to?",
+            "positive": "This would amount to rioting under Section 191. Sub-section (1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting, punishable under sub-section (2) with imprisonment up to two years, or fine, or both.",
+            "negative": "Section 189(5) provides that whoever knowingly joins or continues in any assembly of five or more persons likely to cause a disturbance of the public peace, after such assembly has been lawfully commanded to disperse, shall be punished with imprisonment up to six months, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "What are the essential ingredients of the offence of rioting under Section 191 of the BNS?",
+            "positive": "The essential ingredients of rioting under Section 191(1) are: (1) there must be an unlawful assembly (as defined under Section 189); and (2) force or violence must be used by that unlawful assembly, or by any member of it, in prosecution of the common object of the assembly. If both conditions are satisfied, every member of the assembly is guilty of the offence of rioting, regardless of whether that particular member personally used force.",
+            "negative": "Section 189(1) defines an unlawful assembly as an assembly of five or more persons whose common object is, inter alia, to overawe by criminal force the Central or State Government, Parliament or a State Legislature, or any public servant in the exercise of lawful power."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "Edge case: If an unlawful assembly consists of exactly five members and only one of them throws a punch in furtherance of the assembly's common object, are all five members guilty of rioting, or only the one who used force?",
+            "positive": "All five members would be guilty of rioting. Section 191(1) states that whenever force or violence is used by an unlawful assembly, or by ANY MEMBER THEREOF, in prosecution of the common object of such assembly, EVERY MEMBER of such assembly is guilty of the offence of rioting. The use of force by even a single member, if in prosecution of the common object, attaches liability for rioting to all members of the assembly.",
+            "negative": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object, or such as the members knew to be likely to be committed in prosecution of that object, every person who at the time of the offence is a member of the same assembly is guilty of that offence."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "Legal practitioner query: What is the punishment prescribed under Section 191(2) for simple rioting, and how does sub-section (3) enhance this punishment?",
+            "positive": "Under Section 191(2), whoever is guilty of rioting shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Sub-section (3) enhances this for an aggravated form: whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.",
+            "negative": "Section 192 prescribes that if rioting is committed in consequence of malignant or wanton provocation, the provocateur shall be punished with imprisonment up to one year or fine or both, and if rioting is not committed in consequence, with imprisonment up to six months or fine or both."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "Statutory cross-reference: Section 191 refers to force or violence being used 'by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly' — which section defines 'unlawful assembly' and its common objects for this purpose?",
+            "positive": "Section 189(1) defines an 'unlawful assembly' as an assembly of five or more persons whose common object falls within one of five specified categories — overawing the Government, Parliament or a public servant by criminal force; resisting execution of law or legal process; committing mischief, criminal trespass or other offence; forcibly taking possession of property or depriving enjoyment of a right; or compelling a person by criminal force to act or refrain from acting contrary to his legal rights or duties. Section 191's reference to 'unlawful assembly' and 'common object' draws directly on this definition in Section 189.",
+            "negative": "Section 193(2) and (3) deal with the liability of a person, or the agent/manager of a person, who is the owner or occupier of land, or who claims an interest in land, for whose benefit a riot is committed, where such person or agent had reason to believe the riot or unlawful assembly was likely and failed to use lawful means to prevent it."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "Compare and distinguish Section 191 (Rioting) from Section 192 (Provoking riot) in terms of who is punished and what conduct is required.",
+            "positive": "Section 191 punishes the members of an unlawful assembly itself, who are guilty of rioting when force or violence is used by the assembly or any member thereof in prosecution of its common object — punishable with up to two years (or five years if armed). Section 192, by contrast, punishes a person — who need not be a member of the unlawful assembly — who malignantly or wantonly, by doing anything illegal, gives provocation intending or knowing it likely that such provocation will cause rioting to be committed; if rioting actually results, the provocateur is punished with imprisonment up to one year or fine or both, and if rioting does not result, with imprisonment up to six months or fine or both.",
+            "negative": "Section 195(1) punishes whoever assaults or obstructs, or uses criminal force on, any public servant in the discharge of his duty in endeavouring to disperse an unlawful assembly or suppress a riot or affray, with imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "If a member of an unlawful assembly who participates in rioting is found to be carrying a sharp weapon capable of causing death, but does not actually use it during the riot, can the enhanced punishment under Section 191(3) still apply?",
+            "positive": "Yes. Section 191(3) provides that whoever is guilty of rioting, BEING ARMED with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. The provision is triggered by the rioter being armed with such a weapon at the time of the rioting; it does not require that the weapon actually be used or wielded against anyone.",
+            "negative": "Section 189(4) similarly provides that whoever, being armed with any deadly weapon, or with anything which, used as a weapon of offence, is likely to cause death, is a member of an unlawful assembly, shall be punished with imprisonment up to two years, or fine, or both — this applies even without the use of force that would constitute rioting."
+        },
+        {
+            "target_section_id": "Section 191",
+            "anchor": "What is the title and operative rule of Section 191 of the BNS, 2023, regarding the offence of rioting?",
+            "positive": "Section 191, titled 'Rioting', provides under sub-section (1) that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting. Sub-section (2) prescribes imprisonment up to two years, or fine, or both, for rioting generally, while sub-section (3) prescribes imprisonment up to five years, or fine, or both, where the rioter is armed with a deadly weapon or anything likely to cause death if used as a weapon of offence.",
+            "negative": "Section 194(2) provides that whoever commits an affray shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "News report: A bystander shouted inflammatory slogans and threw an object into a crowd, deliberately trying to provoke a confrontation between two groups, but the crowd dispersed peacefully without any violence breaking out. Has any offence been committed under the BNS even though no riot occurred?",
+            "positive": "Yes. Section 192 punishes whoever malignantly, or wantonly by doing anything which is illegal, gives provocation to any person intending or knowing it to be likely that such provocation will cause the offence of rioting to be committed. Even if the offence of rioting is NOT committed in consequence, the provocateur shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
+            "negative": "Section 191(2) provides that whoever is guilty of rioting shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "What are the essential ingredients of the offence under Section 192 of the BNS (wantonly giving provocation with intent to cause riot)?",
+            "positive": "The essential ingredients are: (1) the accused malignantly, or wantonly by doing something illegal, gives provocation to any person; and (2) the accused either intends, or knows it to be likely, that such provocation will cause the offence of rioting to be committed. The punishment then bifurcates based on outcome: if rioting is in fact committed in consequence of the provocation, imprisonment up to one year, or fine, or both; if rioting is not committed, imprisonment up to six months, or fine, or both.",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "Edge case: Does the person who 'wantonly gives provocation' under Section 192 need to be a member of the unlawful assembly that subsequently riots?",
+            "positive": "No, Section 192 does not require the provocateur to be a member of the unlawful assembly. It simply requires that a person 'malignantly, or wantonly by doing anything which is illegal, gives provocation to any person' with the requisite intention or knowledge that it is likely to cause rioting. This means an outsider who incites or provokes a crowd into rioting can be separately punished under Section 192, distinct from the liability of the actual rioters under Section 191.",
+            "negative": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "Legal practitioner query: Under Section 192 of the BNS, what mental element (intention or knowledge) must be proved on the part of the accused regarding the consequence of his provocation?",
+            "positive": "Section 192 requires that the accused, in malignantly or wantonly doing anything which is illegal and which amounts to giving provocation to any person, must do so 'intending or knowing it to be likely that such provocation will cause the offence of rioting to be committed.' Thus, either actual intention to cause rioting, or knowledge that rioting is a likely consequence of the provocation, suffices to establish the requisite mental element.",
+            "negative": "Section 196(1) requires that the accused promotes or attempts to promote disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "Statutory cross-reference: Section 192 speaks of 'the offence of rioting' being committed or not committed in consequence of provocation — which section of the BNS defines and punishes 'rioting' itself?",
+            "positive": "Section 191 of the BNS defines and punishes 'rioting'. Sub-section (1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting; sub-sections (2) and (3) prescribe punishments of up to two years (or up to five years if armed with a deadly weapon). Section 192's bifurcated punishment scheme turns on whether this offence of rioting, as defined in Section 191, is in fact committed as a consequence of the provocation.",
+            "negative": "Section 193(1) makes the owner or occupier of land on which an unlawful assembly or riot takes place punishable with fine not exceeding one thousand rupees for failing to give notice to police or use lawful means to prevent or disperse the assembly or riot."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "Compare Section 192 (provoking riot) with Section 195 (assaulting a public servant suppressing a riot) — what is the conceptual difference in the role of the offender under each provision?",
+            "positive": "Section 192 punishes a person whose illegal act of provocation triggers or risks triggering a riot in the first place — the offender's wrongful conduct precedes and instigates the rioting, with punishment of up to one year (if riot committed) or six months (if not). Section 195 punishes a person who, once an unlawful assembly, riot or affray is already underway, assaults, obstructs or uses criminal force against a public servant who is endeavouring to disperse the assembly or suppress the riot or affray — the offender's wrongful conduct comes during the State's response to the disorder, with punishment of up to three years and a minimum fine of twenty-five thousand rupees.",
+            "negative": "Section 195(2) provides that whoever threatens to assault or attempts to obstruct, or threatens or attempts to use criminal force on, any public servant in the discharge of his duty in endeavouring to disperse an unlawful assembly or suppress a riot or affray, shall be punished with imprisonment up to one year, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "If a person's wanton illegal act provokes a crowd and rioting actually breaks out, what is the maximum term of imprisonment that person faces under Section 192, as compared to if the rioting had not occurred?",
+            "positive": "Under Section 192, if the offence of rioting is committed in consequence of the provocation, the person shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. If the offence of rioting is NOT committed in consequence of such provocation, the person shall instead be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both — i.e., the maximum term doubles where rioting actually results.",
+            "negative": "Section 191(3) provides that a rioter who is armed with a deadly weapon, or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "What is the full title of Section 192 of the BNS, and what does it broadly criminalise?",
+            "positive": "Section 192 is titled 'Wantonly giving provocation with intent to cause riot - if rioting be committed; if not committed.' It criminalises malignantly or wantonly doing anything illegal so as to give provocation to a person, where the accused intends or knows it likely that such provocation will cause the offence of rioting — prescribing different punishments depending on whether rioting actually results from the provocation.",
+            "negative": "Section 197(1) is titled 'Imputations, assertions prejudicial to national integration' and punishes specified imputations, assertions, counsels, pleas or appeals made by words, signs, visible representations or electronic communication, with imprisonment which may extend to three years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "News report: A landlord was informed that a large unlawful gathering had assembled on his farmland and was preparing to riot, but he took no steps to alert the police or to stop it, and the riot subsequently occurred. What is his potential liability under the BNS?",
+            "positive": "Under Section 193(1), the owner or occupier of land upon which an unlawful assembly is held, or a riot is committed, and any person having or claiming an interest in such land, shall be punishable with fine not exceeding one thousand rupees, if he or his agent or manager, knowing that such offence is being or has been committed, or having reason to believe it is likely to be committed, does not give the earliest notice thereof in his power to the officer in charge at the nearest police station, and does not, having reason to believe it was about to be committed, use all lawful means in his power to prevent it, and, in the event of its taking place, does not use all lawful means in his power to disperse or suppress the riot or unlawful assembly.",
+            "negative": "Section 191(2) provides that whoever is guilty of rioting shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "What are the essential ingredients for fixing liability on a landowner or occupier under Section 193(1) of the BNS for failing to act regarding a riot on his land?",
+            "positive": "The essential ingredients under Section 193(1) are: (1) an unlawful assembly is held, or a riot is committed, on land owned or occupied by the accused (or in which he has or claims an interest); (2) the accused, or his agent or manager, either knows that such offence is being or has been committed, or has reason to believe it is likely to be committed; and (3) despite such knowledge or belief, the accused or his agent/manager fails to give the earliest possible notice to the officer in charge of the nearest police station, fails (where he had reason to believe it was about to occur) to use all lawful means to prevent it, and fails, once it occurs, to use all lawful means to disperse or suppress the riot or unlawful assembly. The prescribed punishment is fine not exceeding one thousand rupees.",
+            "negative": "Section 189(1) defines 'unlawful assembly' as an assembly of five or more persons whose common object falls within the categories described in clauses (a) to (e), such as resisting the execution of law or committing mischief or criminal trespass."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "Edge case: Under Section 193(2) and (3), can a person be made liable for a riot committed on land in which he merely 'claims an interest' (without being the owner or occupier), if the riot was committed for his benefit?",
+            "positive": "Yes. Section 193(2) provides that whenever a riot is committed for the benefit or on behalf of any person who is the owner or occupier of land respecting which such riot takes place, OR who claims any interest in such land, or in the subject of any dispute which gave rise to the riot, or who has accepted or derived any benefit therefrom, such person shall be punishable with fine, if he or his agent or manager, having reason to believe the riot or the unlawful assembly causing it was likely, fails to use all lawful means to prevent or suppress and disperse it. Sub-section (3) extends a parallel fine-based liability to the agent or manager of such a person in the same circumstances.",
+            "negative": "Section 195(1) punishes whoever assaults or obstructs, or uses criminal force on, any public servant in the discharge of his duty in endeavouring to disperse an unlawful assembly, or to suppress a riot or affray, with imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "Legal practitioner query: What is the precise quantum and nature of the fine prescribed under Section 193(1) of the BNS for an owner or occupier's failure to act regarding an unlawful assembly or riot on his land?",
+            "positive": "Section 193(1) prescribes a fine 'not exceeding one thousand rupees' for the owner or occupier of land (or person having or claiming an interest in it) who fails, despite knowledge or reason to believe an unlawful assembly is held or a riot is or has been committed on such land, to give the earliest notice to the nearest police station, to use lawful means to prevent it (where he had reason to believe it was about to occur), or to use lawful means to disperse or suppress it once it occurs. No imprisonment is prescribed under this sub-section — the punishment is fine only, capped at one thousand rupees.",
+            "negative": "Section 194(2) provides that whoever commits an affray shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "Statutory cross-reference: Section 193 imposes liability concerning land 'upon which an unlawful assembly is held, or such riot is committed' — which sections of the BNS define 'unlawful assembly' and 'riot' for the purposes of Section 193?",
+            "positive": "Section 189 defines 'unlawful assembly' as an assembly of five or more persons whose common object falls within the categories set out in clauses (a) to (e) of sub-section (1). Section 191 defines 'rioting' as occurring whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly. Section 193's liability for owners, occupiers and persons interested in land is triggered by an unlawful assembly (as defined in Section 189) being held, or a riot (as defined in Section 191) being committed, on that land.",
+            "negative": "Section 196(2) provides that whoever commits an offence specified in sub-section (1) of Section 196 in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "Compare and distinguish the liability of a landowner under Section 193 with the liability of a member of an unlawful assembly under Section 189 — in particular, what type of conduct (act vs omission) does each provision target?",
+            "positive": "Section 189 targets active, voluntary conduct — intentionally joining or continuing in an assembly known to be unlawful, or being armed as a member of it — and imposes punishments of imprisonment (up to six months, or up to two years in aggravated cases) or fine. Section 193, by contrast, targets a failure to act — the omission of an owner, occupier, or person interested in land to give notice to the police, or to use lawful means to prevent, disperse or suppress an unlawful assembly or riot occurring on that land, despite knowledge or reason to believe it is occurring or about to occur — and imposes only a fine not exceeding one thousand rupees, with no imprisonment.",
+            "negative": "Section 189(3) provides that whoever joins or continues in an unlawful assembly, knowing that it has been commanded in the manner prescribed by law to disperse, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "If a riot is committed on a piece of land for the benefit of a person who merely 'has accepted or derived any benefit' from it, but that person is neither the owner, occupier, nor claims any interest in the land, can he still be punished under Section 193(2)?",
+            "positive": "Yes. Section 193(2) extends liability not only to a person who is the owner or occupier of the land or who claims an interest in it or in the subject of the dispute giving rise to the riot, but also to a person 'who has accepted or derived any benefit therefrom' — i.e., from the riot. Such a person shall be punishable with fine if he, or his agent or manager, having reason to believe the riot or the unlawful assembly causing it was likely, fails to use all lawful means in his power to prevent it and to suppress and disperse it.",
+            "negative": "Section 192 punishes whoever malignantly, or wantonly by doing anything which is illegal, gives provocation to any person intending or knowing it likely that such provocation will cause rioting — with imprisonment up to one year (if rioting results) or up to six months (if not), or fine, or both."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "What is the title of Section 193 of the BNS, and how many sub-sections does it contain dealing with the liability of owners, occupiers, beneficiaries, and their agents or managers?",
+            "positive": "Section 193 is titled 'Liability of owner, occupier, etc., of land on which an unlawful assembly or riot takes place.' It contains three sub-sections: sub-section (1) deals with the owner/occupier/interested person's failure to notify police or prevent/suppress the assembly or riot, punishable with fine not exceeding one thousand rupees; sub-section (2) deals with the liability, by fine, of a person for whose benefit a riot is committed where he or his agent/manager fails to act despite reason to believe the riot was likely; and sub-section (3) imposes a parallel fine-based liability directly on the agent or manager of such a beneficiary in the same circumstances.",
+            "negative": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "News report: Outside a crowded railway station, two men got into a heated argument that turned into a physical scuffle, with both throwing punches in full view of commuters, causing a disturbance. What offence, if any, have they committed under the BNS?",
+            "positive": "This would amount to an affray under Section 194(1), which provides that when two or more persons, by fighting in a public place, disturb the public peace, they are said to commit an affray. Under sub-section (2), whoever commits an affray shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both.",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting, punishable under sub-section (2) with imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "What are the essential ingredients of the offence of 'affray' under Section 194 of the BNS?",
+            "positive": "The essential ingredients of affray under Section 194(1) are: (1) two or more persons must be fighting; (2) the fighting must take place in a public place; and (3) the fighting must disturb the public peace. If these elements are satisfied, the persons fighting are said to commit an affray, punishable under sub-section (2) with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both.",
+            "negative": "Section 189(1) defines 'unlawful assembly' as an assembly of five or more persons whose common object falls within the categories specified in clauses (a) to (e), such as overawing the Government by criminal force or committing mischief or criminal trespass."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "Edge case: What is the minimum number of persons required for the offence of 'affray' under Section 194, and how does this compare with the minimum number required to constitute an 'unlawful assembly' under Section 189?",
+            "positive": "Section 194(1) requires a minimum of 'two or more persons' fighting in a public place and disturbing the public peace to constitute an affray. This is a much lower threshold than Section 189(1), which requires 'an assembly of five or more persons' with a specified common object to constitute an unlawful assembly. Affray can therefore occur between as few as two persons, whereas unlawful assembly (and consequently rioting under Section 191, which is premised on an unlawful assembly) requires at least five persons.",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "Legal practitioner query: What is the maximum punishment, in terms of both imprisonment and fine, that can be imposed for the offence of affray under Section 194(2) of the BNS?",
+            "positive": "Under Section 194(2), whoever commits an affray shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both. This is among the lightest punishments prescribed in Chapter XI of the BNS for offences against public tranquillity.",
+            "negative": "Section 193(1) prescribes a fine not exceeding one thousand rupees, with no imprisonment, for an owner or occupier of land who fails to give notice to the police or to use lawful means to prevent, disperse or suppress an unlawful assembly or riot on his land."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "Statutory cross-reference: Does Section 194 (affray) require the existence of an 'unlawful assembly' as defined under Section 189, or a 'common object' as required for rioting under Section 191?",
+            "positive": "No. Section 194(1) is self-contained and does not refer to or require an 'unlawful assembly' under Section 189 or a 'common object' as required for rioting under Section 191. It simply requires that two or more persons, by fighting in a public place, disturb the public peace. Unlike Sections 189 to 193, which build upon the concept of an unlawful assembly with a common object, affray under Section 194 can arise from a purely spontaneous fight between as few as two individuals.",
+            "negative": "Section 192 punishes whoever malignantly or wantonly, by doing anything illegal, gives provocation intending or knowing it likely that such provocation will cause the offence of rioting (as defined in Section 191) to be committed."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "Compare Section 194 (affray) with Section 191 (rioting) on the basis of (a) minimum number of participants, (b) requirement of a common object, and (c) maximum punishment.",
+            "positive": "Affray (Section 194): requires only two or more persons fighting in a public place disturbing public peace, with no common object requirement, and is punishable with imprisonment up to one month or fine up to one thousand rupees, or both. Rioting (Section 191): requires an unlawful assembly of five or more persons (as defined in Section 189) with a specified common object, where force or violence is used by the assembly or any member in prosecution of that common object; it is punishable with imprisonment up to two years, or fine, or both, and up to five years if the rioter is armed with a deadly weapon. Rioting is thus a far graver and more organised offence than affray.",
+            "negative": "Section 189(1) defines 'unlawful assembly' as an assembly of five or more persons whose common object falls within the categories described in clauses (a) to (e) of that sub-section."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "If a fight between three people breaks out inside a private residence, with no members of the public present or affected, would this satisfy the requirements of affray under Section 194?",
+            "positive": "No. Section 194(1) requires that the fighting takes place 'in a public place' and that it 'disturb the public peace.' A fight occurring entirely within a private residence, with no public element and no disturbance of public peace, would not satisfy the definitional requirements of affray under Section 194, even though three persons (more than the minimum two) are involved.",
+            "negative": "Section 189(1) requires an assembly of five or more persons with a specified common object for the assembly to be designated an 'unlawful assembly', regardless of whether the assembly takes place in a public or private location."
+        },
+        {
+            "target_section_id": "Section 194",
+            "anchor": "What is the exact title of Section 194 of the BNS, and what is its core definitional statement?",
+            "positive": "Section 194 is titled 'Affray.' Its core definitional statement, in sub-section (1), is: 'When two or more persons, by fighting in a public place, disturb the public peace, they are said to commit an affray.' Sub-section (2) then prescribes the punishment: imprisonment of either description for a term which may extend to one month, or fine which may extend to one thousand rupees, or both.",
+            "negative": "Section 195 is titled 'Assaulting or obstructing public servant when suppressing riot, etc.' and punishes assaulting, obstructing or using criminal force against a public servant endeavouring to disperse an unlawful assembly or suppress a riot or affray, with imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "News report: While police personnel were attempting to disperse an unruly mob, a man in the crowd struck one of the officers and pushed past the police line using force. What offence has this man committed against the police officer?",
+            "positive": "Under Section 195(1), whoever assaults or obstructs any public servant or uses criminal force on any public servant in the discharge of his duty as such public servant in endeavouring to disperse an unlawful assembly, or to suppress a riot or affray, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which shall not be less than twenty-five thousand rupees, or with both.",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting, punishable under sub-section (2) with imprisonment up to two years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "What are the essential ingredients of the offence under Section 195(1) of the BNS — assaulting or obstructing a public servant when suppressing a riot?",
+            "positive": "The essential ingredients under Section 195(1) are: (1) the accused assaults or obstructs a public servant, or uses criminal force on a public servant; (2) the public servant is, at that time, discharging his duty as such public servant; and (3) the public servant's duty being discharged is that of endeavouring to disperse an unlawful assembly, or to suppress a riot or affray. If established, the punishment is imprisonment of either description for a term which may extend to three years, or fine which shall not be less than twenty-five thousand rupees, or both.",
+            "negative": "Section 194(1) provides that when two or more persons, by fighting in a public place, disturb the public peace, they are said to commit an affray, punishable under sub-section (2) with imprisonment up to one month, or fine up to one thousand rupees, or both."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "Edge case: If a person merely threatens to assault a public servant who is trying to disperse an unlawful assembly, without actually assaulting or using force on him, is any offence committed under Section 195?",
+            "positive": "Yes. Section 195(2) provides that whoever threatens to assault or attempts to obstruct any public servant or threatens or attempts to use criminal force to any public servant in the discharge of his duty as such public servant in endeavouring to disperse an unlawful assembly, or to suppress a riot or affray, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. This is a lesser offence and lesser punishment compared to sub-section (1), which deals with actual assault, obstruction or use of criminal force.",
+            "negative": "Section 192 punishes whoever malignantly or wantonly by doing anything illegal gives provocation to any person, intending or knowing it likely that such provocation will cause rioting, with imprisonment up to one year (if rioting results) or up to six months (if not), or fine, or both."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "Legal practitioner query: What is distinctive about the fine prescribed under Section 195(1) of the BNS, compared to most other fines in Chapter XI?",
+            "positive": "Section 195(1) prescribes a fine 'which shall not be less than twenty-five thousand rupees' — i.e., a mandatory MINIMUM fine of twenty-five thousand rupees, in addition to or in lieu of imprisonment up to three years. This is distinctive within Chapter XI, where most other provisions (e.g., Section 193's fine of 'not exceeding one thousand rupees', or Section 194's fine 'which may extend to one thousand rupees') prescribe only a maximum (ceiling) fine rather than a statutory minimum.",
+            "negative": "Section 193(1) prescribes a fine 'not exceeding one thousand rupees' for an owner or occupier of land who fails to give notice to police or use lawful means to prevent, disperse or suppress an unlawful assembly or riot on his land."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "Statutory cross-reference: Section 195 applies where a public servant is 'endeavouring to disperse an unlawful assembly, or to suppress a riot or affray' — which sections of the BNS define these three terms (unlawful assembly, riot, and affray)?",
+            "positive": "Section 189 defines 'unlawful assembly' as an assembly of five or more persons with a common object falling within clauses (a) to (e) of sub-section (1). Section 191 defines 'rioting' as occurring whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly. Section 194 defines 'affray' as occurring when two or more persons, by fighting in a public place, disturb the public peace. Section 195 applies its enhanced protections for public servants who are endeavouring to disperse an assembly falling under Section 189, or to suppress a riot under Section 191 or an affray under Section 194.",
+            "negative": "Section 190 provides that if an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "Compare the maximum imprisonment terms for the offence of rioting under Section 191(2) and the offence of assaulting a public servant suppressing a riot under Section 195(1) — which carries the higher maximum term, and by how much?",
+            "positive": "Section 195(1) carries a higher maximum term of imprisonment than Section 191(2). Section 191(2) prescribes imprisonment of either description for a term which may extend to two years, or fine, or both, for simple rioting. Section 195(1) prescribes imprisonment of either description for a term which may extend to three years, or fine which shall not be less than twenty-five thousand rupees, or both, for assaulting, obstructing, or using criminal force on a public servant endeavouring to disperse an unlawful assembly or suppress a riot or affray. Thus, Section 195(1)'s maximum term is one year longer than Section 191(2)'s, and additionally carries a mandatory minimum fine that Section 191(2) does not.",
+            "negative": "Section 191(3) provides that whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both — which is a higher maximum than Section 195(1)'s three years."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "What is the title of Section 195 of the BNS, and how do sub-sections (1) and (2) differ in the conduct and punishment they address?",
+            "positive": "Section 195 is titled 'Assaulting or obstructing public servant when suppressing riot, etc.' Sub-section (1) addresses ACTUAL assault, obstruction, or use of criminal force on a public servant discharging his duty in endeavouring to disperse an unlawful assembly or suppress a riot or affray, punishable with imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both. Sub-section (2) addresses lesser conduct — a mere THREAT to assault, or an ATTEMPT to obstruct, or a THREAT or ATTEMPT to use criminal force on such a public servant — punishable with the lesser penalty of imprisonment up to one year, or fine, or both.",
+            "negative": "Section 196(1) punishes a person who, by words, signs, visible representations or electronic communication, promotes or attempts to promote disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, with imprisonment up to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "News report: A social media influencer posted a video using inflammatory language designed to spread hatred between two religious communities, which caused tension and unrest in several neighbourhoods. What offence under the BNS could this conduct attract?",
+            "positive": "Under Section 196(1)(a), whoever by words, either spoken or written, or by signs or by visible representations or through electronic communication or otherwise, promotes or attempts to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, shall be punished with imprisonment which may extend to three years, or with fine, or with both.",
+            "negative": "Section 197(1)(c) punishes making or publishing any assertion, counsel, plea or appeal concerning the obligation of any class of persons, by reason of their being members of any religious, racial, language or regional group or caste or community, where such assertion, counsel, plea or appeal causes or is likely to cause disharmony or feelings of enmity or hatred or ill-will between such members and other persons."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "What are the three categories of conduct criminalised under Section 196(1) of the BNS relating to promoting enmity between groups?",
+            "positive": "Section 196(1) criminalises three categories of conduct: (a) by words, signs, visible representations, electronic communication or otherwise, promoting or attempting to promote, on grounds of religion, race, place of birth, residence, language, caste, community or any other ground, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities; (b) committing any act prejudicial to the maintenance of harmony between such groups, which disturbs or is likely to disturb the public tranquillity; and (c) organising or participating in any exercise, movement, drill or similar activity intending or knowing it likely that participants will use or be trained to use criminal force or violence against any such group, causing or likely to cause fear, alarm or insecurity. All three are punishable with imprisonment up to three years, or fine, or both.",
+            "negative": "Section 197(1) punishes, by words, signs, visible representations or electronic communication, making or publishing imputations that a class of persons cannot bear true faith and allegiance to the Constitution, asserting deprivation of citizens' rights, making assertions likely to cause disharmony, or publishing false or misleading information jeopardising the sovereignty, unity, integrity or security of India."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "Edge case: Under Section 196(1)(c), is mere organisation of a drill or training exercise sufficient for the offence, or must actual violence have occurred?",
+            "positive": "Mere organisation (or participation) is sufficient; actual violence need not have occurred. Section 196(1)(c) covers a person who organises any exercise, movement, drill or similar activity INTENDING that participants shall use or be trained to use criminal force or violence, or KNOWING IT TO BE LIKELY that they will do so, against any religious, racial, language or regional group or caste or community, where such activity for any reason causes or is likely to cause fear, alarm or a feeling of insecurity among members of such group. The offence is complete on organisation/participation with the requisite intention or knowledge and the requisite effect (or likelihood of effect) of fear/alarm/insecurity — actual use of force or violence is not a precondition.",
+            "negative": "Section 191(1) requires that force or violence actually be used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, for every member of such assembly to be guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "Legal practitioner query: What is the enhanced punishment under Section 196(2) of the BNS, and what triggers it?",
+            "positive": "Section 196(2) provides that whoever commits an offence specified in sub-section (1) (i.e., any of the conduct under clauses (a), (b) or (c)) IN ANY PLACE OF WORSHIP, or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to FIVE YEARS and shall also be liable to fine — an enhancement from the general punishment of imprisonment up to three years, or fine, or both, under sub-section (1).",
+            "negative": "Section 197(2) similarly provides that whoever commits an offence specified in sub-section (1) of Section 197 in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "Statutory cross-reference: Section 196(2) and Section 197(2) both prescribe an enhanced punishment of up to five years' imprisonment plus fine for offences committed 'in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies' — is this enhancement language identical across both sections, or are there differences in the underlying offences they enhance?",
+            "positive": "The enhancement language in Section 196(2) and Section 197(2) is essentially identical — both prescribe imprisonment which may extend to five years and a mandatory liability to fine for committing 'an offence specified in sub-section (1)' of the respective section in a place of worship or religious assembly. The underlying offences differ: Section 196(1) covers promoting enmity/disharmony between groups and prejudicial acts/activities affecting communal harmony; Section 197(1) covers imputations and assertions prejudicial to national integration, such as denying a class of persons' loyalty to the Constitution or publishing false information jeopardising India's sovereignty.",
+            "negative": "Section 196(1) covers promoting or attempting to promote disharmony or enmity between religious, racial, language or regional groups or castes or communities by words, signs, visible representations or electronic communication, or committing prejudicial acts, or organising/participating in activities involving training in criminal force or violence against such groups."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "Compare Section 196(1)(b) (acts prejudicial to maintenance of harmony) with the offence of affray under Section 194 — does Section 196(1)(b) require a fight between persons, like affray does?",
+            "positive": "No, Section 196(1)(b) does not require a fight between persons. It punishes whoever 'commits any act which is prejudicial to the maintenance of harmony between different religious, racial, language or regional groups or castes or communities, and which disturbs or is likely to disturb the public tranquillity' — this can be any act (not necessarily violent or involving a physical altercation) that is prejudicial to inter-group harmony and disturbs or threatens public tranquillity. By contrast, Section 194(1) specifically requires 'two or more persons, by fighting in a public place' to disturb the public peace, which necessarily involves a physical fight between participants.",
+            "negative": "Section 194(2) provides that whoever commits an affray shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to one thousand rupees, or with both."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "What is the full title of Section 196 of the BNS, and what is the general (non-enhanced) punishment under sub-section (1)?",
+            "positive": "Section 196 is titled 'Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony.' Under sub-section (1), the general punishment for any of the offences specified in clauses (a), (b) or (c) — committed otherwise than in a place of worship or religious assembly — is imprisonment which may extend to three years, or with fine, or with both.",
+            "negative": "Section 195(1) is part of the title 'Assaulting or obstructing public servant when suppressing riot, etc.' and prescribes imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both, for assaulting, obstructing or using criminal force on a public servant dispersing an unlawful assembly or suppressing a riot or affray."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "News report: An online article falsely claimed that members of a particular linguistic community could never be loyal citizens of India and should be denied equal rights, leading to widespread outrage. What offence under the BNS could the author of this article face?",
+            "positive": "Under Section 197(1)(a) and (b), whoever, by words either spoken or written or by signs or by visible representations or through electronic communication or otherwise, makes or publishes any imputation that any class of persons cannot, by reason of their being members of any religious, racial, language or regional group or caste or community, bear true faith and allegiance to the Constitution of India or uphold the sovereignty and integrity of India, or asserts, counsels, advises, propagates or publishes that any class of persons shall, by reason of such membership, be denied or deprived of their rights as citizens of India, shall be punished with imprisonment which may extend to three years, or with fine, or with both.",
+            "negative": "Section 196(1)(a) punishes promoting or attempting to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, by words, signs, visible representations or electronic communication."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "What are the four categories of conduct criminalised under Section 197(1) of the BNS dealing with imputations and assertions prejudicial to national integration?",
+            "positive": "Section 197(1) criminalises, by words spoken or written, signs, visible representations, electronic communication or otherwise: (a) making or publishing any imputation that any class of persons cannot, by reason of membership of a religious, racial, language or regional group or caste or community, bear true faith and allegiance to the Constitution of India or uphold the sovereignty and integrity of India; (b) asserting, counselling, advising, propagating or publishing that any class of persons shall, by reason of such membership, be denied or deprived of their rights as citizens of India; (c) making or publishing any assertion, counsel, plea or appeal concerning the obligation of any class of persons, by reason of such membership, which causes or is likely to cause disharmony or feelings of enmity, hatred or ill-will between such members and other persons; and (d) making or publishing false or misleading information jeopardising the sovereignty, unity and integrity or security of India. All are punishable with imprisonment which may extend to three years, or fine, or both.",
+            "negative": "Section 196(1)(b) punishes committing any act which is prejudicial to the maintenance of harmony between different religious, racial, language or regional groups or castes or communities, and which disturbs or is likely to disturb the public tranquillity, with imprisonment up to three years, or fine, or both."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "Edge case: Under Section 197(1)(d), does the offence of publishing 'false or misleading information jeopardising the sovereignty, unity and integrity or security of India' require that the information relate to any particular religious, racial, or linguistic group, unlike clauses (a) to (c)?",
+            "positive": "No. Clause (d) of Section 197(1) is broader in this respect: it punishes whoever 'makes or publishes false or misleading information, jeopardising the sovereignty, unity and integrity or security of India' without requiring, on its face, that such information relate to any class of persons defined by religion, race, language, region, caste or community — unlike clauses (a), (b) and (c), each of which is expressly tied to 'any class of persons' being 'members of any religious, racial, language or regional group or caste or community.' Clause (d) thus targets false/misleading information that threatens national sovereignty, unity, integrity or security more generally.",
+            "negative": "Section 196(1)(a) is expressly confined to promoting or attempting to promote, on grounds of religion, race, place of birth, residence, language, caste or community or any other ground whatsoever, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "Legal practitioner query: What is the enhanced punishment under Section 197(2) of the BNS for offences under sub-section (1) committed in a place of worship, and how does the general punishment under sub-section (1) compare?",
+            "positive": "Under Section 197(1), the general punishment for any of the offences specified in clauses (a) to (d) is imprisonment which may extend to three years, or with fine, or with both. Under Section 197(2), whoever commits an offence specified in sub-section (1) in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment which may extend to FIVE YEARS and shall ALSO BE LIABLE TO FINE — i.e., both a higher imprisonment ceiling and a mandatory liability to fine (rather than fine being merely an alternative or optional addition).",
+            "negative": "Section 196(2) provides that whoever commits an offence specified in sub-section (1) of Section 196 in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "Statutory cross-reference: How does Section 197(1)(c) — assertions causing disharmony or enmity concerning obligations of a class of persons — relate to, and potentially overlap with, Section 196(1)(a) — promoting enmity between groups by words or electronic communication?",
+            "positive": "There is potential overlap. Section 196(1)(a) punishes promoting or attempting to promote, by words, signs, visible representations or electronic communication, disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, on specified grounds. Section 197(1)(c) punishes making or publishing any assertion, counsel, plea or appeal concerning the OBLIGATION of any class of persons, by reason of their membership of such a group, where the assertion CAUSES OR IS LIKELY TO CAUSE disharmony or feelings of enmity, hatred or ill-will between such members and other persons. Both provisions are punishable with imprisonment up to three years, or fine, or both (and up to five years plus fine if committed in a place of worship), but Section 197(1)(c) is narrower in being tied specifically to assertions about the 'obligations' of a class of persons, whereas Section 196(1)(a) covers a broader range of communication promoting inter-group enmity generally.",
+            "negative": "Section 196(1)(c) punishes organising or participating in any exercise, movement, drill or similar activity intending or knowing it likely that participants will use or be trained to use criminal force or violence against any religious, racial, language or regional group or caste or community, where such activity causes or is likely to cause fear, alarm or insecurity among members of such group."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "Compare Section 197(1)(a) (imputation of disloyalty to the Constitution based on group membership) with Section 197(1)(b) (assertion that a class shall be denied citizens' rights) — are these the same offence or distinct categories?",
+            "positive": "These are distinct categories within the same section. Section 197(1)(a) punishes making or publishing any IMPUTATION that any class of persons CANNOT, by reason of their being members of a religious, racial, language or regional group or caste or community, bear true faith and allegiance to the Constitution of India or uphold the sovereignty and integrity of India — i.e., an imputation of inherent disloyalty. Section 197(1)(b) punishes asserting, counselling, advising, propagating or publishing that any class of persons SHALL be denied or deprived of their RIGHTS AS CITIZENS of India, by reason of such membership — i.e., advocacy for stripping a group of its citizenship rights. Both are listed as separate clauses under sub-section (1) and carry the same punishment of imprisonment up to three years, or fine, or both.",
+            "negative": "Section 196(2) provides that whoever commits an offence specified in sub-section (1) of Section 196 in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "What is the exact title of Section 197 of the BNS, 2023, and what is the maximum imprisonment term under sub-section (1) for the offences it specifies?",
+            "positive": "Section 197 is titled 'Imputations, assertions prejudicial to national integration.' Under sub-section (1), the offences specified in clauses (a) to (d) — relating to imputations of disloyalty, assertions of denial of citizenship rights, assertions causing disharmony regarding obligations of a class of persons, and publication of false or misleading information jeopardising sovereignty, unity, integrity or security of India — are punishable with imprisonment which may extend to three years, or with fine, or with both.",
+            "negative": "Section 196 is titled 'Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony', and under sub-section (1) prescribes imprisonment which may extend to three years, or with fine, or with both, for the offences specified in clauses (a) to (c)."
+        },
+        {
+            "target_section_id": "Section 192",
+            "anchor": "A political agitator deliberately incites a crowd by spreading an illegal rumour, intending that it cause rioting, but the local police intervene before any violence breaks out. Under the BNS, can the agitator still be prosecuted, and what is the maximum punishment if no riot actually occurred?",
+            "positive": "Yes. Under Section 192, even where the offence of rioting is NOT committed in consequence of the provocation, a person who malignantly or wantonly, by doing anything illegal, gives provocation intending or knowing it to be likely that such provocation will cause rioting shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
+            "negative": "Section 196(1) punishes a person who, by words, signs, visible representations or electronic communication, promotes or attempts to promote disharmony or feelings of enmity, hatred or ill-will between different religious, racial, language or regional groups or castes or communities, with imprisonment up to three years, or fine, or both, irrespective of whether any riot actually results."
+        },
+        {
+            "target_section_id": "Section 193",
+            "anchor": "Distinguish the liability of an 'agent or manager' under Section 193(3) from the liability of the principal landowner/beneficiary under Section 193(2) of the BNS.",
+            "positive": "Section 193(2) makes the person who is the owner or occupier of land, or who claims an interest in such land or in the subject of the dispute giving rise to the riot, or who has accepted or derived benefit from the riot, punishable with fine if he or his agent or manager fails to use lawful means to prevent, suppress and disperse a riot or unlawful assembly he had reason to believe was likely. Section 193(3) imposes a directly parallel fine-based liability on the AGENT OR MANAGER of such a person, where that agent or manager, having reason to believe the riot or unlawful assembly was likely, fails to use lawful means in his own power to prevent it and to suppress and disperse it — i.e., the agent or manager can be punished in his own right, independent of the principal's liability under sub-section (2).",
+            "negative": "Section 191(1) provides that whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly, every member of such assembly is guilty of the offence of rioting."
+        },
+        {
+            "target_section_id": "Section 195",
+            "anchor": "A protestor, upon seeing police approach to disperse an unlawful assembly, raises his fist and shouts that he will assault the first officer who comes near, but takes no further action before being arrested. Has any offence under Section 195 been committed?",
+            "positive": "Yes. Section 195(2) provides that whoever THREATENS to assault, or attempts to obstruct, or threatens or attempts to use criminal force on, any public servant in the discharge of his duty as such public servant in endeavouring to disperse an unlawful assembly, or to suppress a riot or affray, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. A mere threat to assault an officer attempting to disperse the assembly falls within this sub-section, even without an actual assault.",
+            "negative": "Section 195(1) punishes actual assault, obstruction, or use of criminal force on a public servant endeavouring to disperse an unlawful assembly or suppress a riot or affray, with imprisonment up to three years, or fine not less than twenty-five thousand rupees, or both — a higher punishment than the mere threat or attempt covered by sub-section (2)."
+        },
+        {
+            "target_section_id": "Section 196",
+            "anchor": "If a person's activity under Section 196(1)(c) — organising a drill intending participants to be trained in criminal force against a religious group — causes fear and insecurity among members of that group, but is carried out inside a temple during a religious ceremony, what punishment applies?",
+            "positive": "The enhanced punishment under Section 196(2) would apply. Section 196(2) provides that whoever commits an offence specified in sub-section (1) — including the organising/participating-in-training-activity offence under clause (c) — in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to FIVE YEARS and shall ALSO BE LIABLE TO FINE, as opposed to the general punishment of imprisonment up to three years, or fine, or both, under sub-section (1).",
+            "negative": "Section 197(2) provides that whoever commits an offence specified in sub-section (1) of Section 197 — such as making imputations that a class of persons cannot be loyal to the Constitution — in any place of worship or in any assembly engaged in the performance of religious worship or religious ceremonies, shall be punished with imprisonment which may extend to five years and shall also be liable to fine."
+        },
+        {
+            "target_section_id": "Section 197",
+            "anchor": "A pamphlet circulated online falsely claims, without referring to any particular religious or linguistic group, that a foreign power is about to annex part of India's territory with the connivance of the government, with the apparent purpose of undermining public confidence in India's territorial integrity. Which clause of Section 197(1) would most directly apply, and what is the prescribed punishment?",
+            "positive": "Clause (d) of Section 197(1) would most directly apply: whoever makes or publishes false or misleading information, jeopardising the sovereignty, unity and integrity or security of India, shall be punished with imprisonment which may extend to three years, or with fine, or with both. Unlike clauses (a) to (c), clause (d) does not require the false information to relate to any particular religious, racial, language or regional group or caste or community.",
+            "negative": "Section 197(1)(a) punishes making or publishing any imputation that any class of persons cannot, by reason of their being members of any religious, racial, language or regional group or caste or community, bear true faith and allegiance to the Constitution of India or uphold the sovereignty and integrity of India, also punishable with imprisonment up to three years, or fine, or both."
+        }
+    ],
+    "contrastive_pairs": [
+        {
+            "section_a": "Section 189 – Unlawful assembly",
+            "section_b": "Section 191 – Rioting",
+            "text_a": "Unlawful assembly: five or more persons with common object to overawe government, resist law, commit mischief etc. — member punishable with up to six months.",
+            "text_b": "Rioting: when force or violence is used by an unlawful assembly in prosecution of its common object — punishable with up to two years.",
+            "label": "different",
+            "explanation": "Rioting is unlawful assembly plus actual use of force or violence. Every rioter is a member of an unlawful assembly, but not every member of an unlawful assembly is a rioter."
+        },
+        {
+            "section_a": "Section 191 – Rioting",
+            "section_b": "Section 194 – Affray",
+            "text_a": "Rioting: use of force by an unlawful assembly (five or more) in prosecution of the common object — imprisonment up to two years; armed: up to five years.",
+            "text_b": "Affray: two or more persons fighting in a public place disturbing public peace — imprisonment up to one month or fine up to one thousand rupees.",
+            "label": "different",
+            "explanation": "Both involve public violence, but affray requires only two persons and has no 'common object' requirement, attracting a far lower penalty. Rioting requires five or more persons acting with a common unlawful object."
+        },
+        {
+            "section_a": "Section 196 – Promoting enmity between groups",
+            "section_b": "Section 197 – Imputations prejudicial to national integration",
+            "text_a": "Promoting disharmony, enmity or hatred between religious/racial groups by words, signs or electronic communication — imprisonment up to three years; in place of worship: five years.",
+            "text_b": "Imputations that a class of persons cannot be loyal to the Constitution, or assertions depriving citizens of rights, or false information jeopardising sovereignty — imprisonment up to three years; in place of worship: five years.",
+            "label": "similar",
+            "explanation": "Both criminalise speech/representation that undermines communal or national harmony with identical base penalties. Section 196 is broader (any group-based enmity); Section 197 specifically targets loyalty-to-Constitution imputations and rights-deprivation claims."
+        },
+        {
+            "section_a": "Section 190 – Every member guilty of offence in prosecution of common object",
+            "section_b": "Section 192 – Provoking riot",
+            "text_a": "Every member of an unlawful assembly is guilty of any offence committed by any member in prosecution of the common object, or which members knew likely to be committed.",
+            "text_b": "Whoever malignantly gives provocation intending to cause rioting — if riot occurs: up to one year; if not: up to six months.",
+            "label": "different",
+            "explanation": "Section 190 extends liability to passive members of the assembly for offences committed by active members; Section 192 punishes the external provocateur who triggers the riot from the outside."
+        },
+        {
+            "section_a": "Section 193 – Landowner's liability for riot on land",
+            "section_b": "Section 195 – Assaulting public servant dispersing riot",
+            "text_a": "Landowner who fails to notify police or prevent a riot on his land — punishable with fine not exceeding one thousand rupees.",
+            "text_b": "Assaulting or obstructing a public servant dispersing a riot — imprisonment up to three years and fine not less than twenty-five thousand rupees.",
+            "label": "different",
+            "explanation": "Both offences relate to riots, but Section 193 punishes passive omissions (failing to prevent or report) with a minor fine; Section 195 punishes active violence against officials with imprisonment and a substantial minimum fine."
+        },
+        {
+            "section_a": "Section 191 – Rioting (armed)",
+            "section_b": "Section 189 – Member of unlawful assembly (armed)",
+            "text_a": "Rioting armed with deadly weapon — imprisonment up to five years or fine.",
+            "text_b": "Member of unlawful assembly armed with deadly weapon — imprisonment up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Both punish armed participation but Section 191 requires actual use of force (rioting) while Section 189(4) merely punishes armed membership in the unlawful assembly — reflecting the incremental gravity of actual violence."
+        },
+        {
+            "section_a": "Section 192 – Provoking riot",
+            "section_b": "Section 190 – Common object liability",
+            "text_a": "Provoking riot by illegal act intending or knowing it will cause rioting — if riot occurs: up to one year; if not: up to six months.",
+            "text_b": "Every member of an unlawful assembly guilty of offence committed by any member in prosecution of the common object.",
+            "label": "different",
+            "explanation": "Section 192 targets an external provocateur (not a member of the assembly); Section 190 extends liability to passive internal members of the assembly. Both expand the scope of criminal responsibility for mob violence."
+        },
+        {
+            "section_a": "Section 196 – Promoting enmity",
+            "section_b": "Section 152 (Chapter VII) – Endangering sovereignty/unity",
+            "text_a": "Promoting enmity between religious/racial/language groups — imprisonment up to three years or five years in a place of worship.",
+            "text_b": "Exciting secession, armed rebellion or endangering sovereignty, unity and integrity of India — imprisonment for life or up to seven years.",
+            "label": "different",
+            "explanation": "Section 196 targets communal harmony offences (lower threat, lower penalty); Section 152 targets acts that directly threaten the territorial integrity and constitutional order of India (higher threat, life imprisonment)."
+        },
+        {
+            "section_a": "Section 194 – Affray",
+            "section_b": "Section 191 – Rioting",
+            "text_a": "Affray: two or more persons fighting in a public place — imprisonment up to one month or fine up to one thousand rupees.",
+            "text_b": "Rioting: unlawful assembly (five or more) using force in prosecution of common object — imprisonment up to two years (five years armed).",
+            "label": "different",
+            "explanation": "Affray is an ad hoc street fight between individuals with no organised common object; rioting is an organised collective application of force by an unlawful assembly — attracting vastly higher penalties."
+        },
+        {
+            "section_a": "Section 195 – Assaulting public servant dispersing riot",
+            "section_b": "Section 191 – Rioting itself",
+            "text_a": "Assaulting public servant dispersing riot — imprisonment up to three years and fine not less than twenty-five thousand rupees.",
+            "text_b": "Rioting — imprisonment up to two years or fine or both.",
+            "label": "different",
+            "explanation": "Section 195 (assaulting an officer) carries a higher maximum (three years plus mandatory minimum fine of twenty-five thousand rupees) than simple rioting under Section 191 (two years), reflecting the additional wrong of attacking law enforcement."
+        }
+    ],
+    "evaluation_set": [
+        {
+            "query": "What converts an unlawful assembly into rioting under BNS?",
+            "relevant_section": "Section 191",
+            "relevant_text": "Rioting occurs whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly. The additional element is the actual use of force or violence.",
+            "distractor_section": "Section 189",
+            "distractor_text": "An unlawful assembly is five or more persons with common object to overawe government, resist law, commit mischief, seize property by criminal force etc."
+        },
+        {
+            "query": "Is a passive member of an unlawful assembly guilty if only one member commits violence?",
+            "relevant_section": "Section 190",
+            "relevant_text": "Yes. If an offence is committed by any member of an unlawful assembly in prosecution of the common object, every person who is at the time of the commission a member of the same assembly is guilty of that offence.",
+            "distractor_section": "Section 191",
+            "distractor_text": "Every member of an unlawful assembly is guilty of rioting whenever force or violence is used by any member in prosecution of the common object."
+        },
+        {
+            "query": "What is the punishment for promoting religious enmity inside a mosque or temple?",
+            "relevant_section": "Section 196",
+            "relevant_text": "Whoever commits the offence of promoting enmity between groups in any place of worship or in any assembly engaged in religious worship or religious ceremonies shall be punished with imprisonment up to five years and fine (compared to three years in general).",
+            "distractor_section": "Section 197",
+            "distractor_text": "Imputations prejudicial to national integration committed in a place of worship — imprisonment up to five years and fine."
+        },
+        {
+            "query": "How is affray different from rioting?",
+            "relevant_section": "Section 194 and 191",
+            "relevant_text": "Affray (S.194): two or more persons fighting in a public place, disturbing public peace — imprisonment up to one month. Rioting (S.191): an unlawful assembly of five or more persons using force in prosecution of their common object — imprisonment up to two years (five years if armed). Affray has no common object requirement and requires fewer people.",
+            "distractor_section": "Section 189",
+            "distractor_text": "An unlawful assembly of five or more persons with a common object to overawe government or commit mischief — member punishable with up to six months."
+        },
+        {
+            "query": "Can a landowner be prosecuted if a riot occurs on his land?",
+            "relevant_section": "Section 193",
+            "relevant_text": "Yes. If the landowner or occupier, knowing a riot is being or has been committed, does not give the earliest notice to the nearest police station, and does not use all lawful means in his power to prevent or disperse it, he shall be punishable with fine not exceeding one thousand rupees.",
+            "distractor_section": "Section 191",
+            "distractor_text": "Rioting — every member of the unlawful assembly using force punishable with up to two years or fine."
+        }
+    ]
+}
