@@ -3,14 +3,13 @@ venv/
 __pycache__/
 *.pyc
 
-# Model weights — too large for git (use HuggingFace Hub / releases instead)
+# Large model weights we don't ship (base is re-downloadable; fine_tuned_model is the broken one)
 nomic-embed-text-v1.5-base/
 fine_tuned_model/
-fine_tuned_model_fixed/
 checkpoints/
-*.safetensors
 *.gguf
-*.bin
+
+# NOTE: fine_tuned_model_fixed/ IS tracked, via Git LFS (see .gitattributes)
 
 # Editor / tooling
 .vscode/
